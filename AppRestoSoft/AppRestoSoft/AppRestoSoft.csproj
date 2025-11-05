@@ -67,14 +67,28 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Vista\RegistrarAsistencia.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Datos\ClAsistenciaDatos.cs" />
+    <Compile Include="Datos\ClAsistenciaDiaD.cs" />
     <Compile Include="Datos\ClConexion.cs" />
+    <Compile Include="Logica\ClAsistencia.cs" />
+    <Compile Include="Logica\ClAsistenciaLogica.cs" />
     <Compile Include="Logica\ClUsuarioL.cs" />
+    <Compile Include="Modelo\ClAsistenciaDia.cs" />
+    <Compile Include="Modelo\ClAsistenciaM.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Vista\ClViata.cs" />
+    <Compile Include="Vista\RegistrarAsistencia.aspx.cs">
+      <DependentUpon>RegistrarAsistencia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\RegistrarAsistencia.aspx.designer.cs">
+      <DependentUpon>RegistrarAsistencia.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
