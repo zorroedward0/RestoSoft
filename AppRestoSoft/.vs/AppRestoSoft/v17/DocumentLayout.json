@@ -3,52 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\asus\\desktop\\proyecto\\apprestosoft\\apprestosoft\\vista\\registrarasistencia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\registrarasistencia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clasistencialogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clasistencialogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\vista\\registrarasistencia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\registrarasistencia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clasistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clasistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clasistenciadiad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clasistenciadiad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\modelo\\clasistenciam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\modelo\\clasistenciam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\asus\\desktop\\proyecto\\apprestosoft\\apprestosoft\\vista\\registrarasistencia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\registrarasistencia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\vista\\clviata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\clviata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\modelo\\clasistenciadia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\modelo\\clasistenciadia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\modelo\\clusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\modelo\\clusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\modelo\\clasistenciam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\modelo\\clasistenciam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\modelo\\clasistenciadia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\modelo\\clasistenciadia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clusuariol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clusuariol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clasistencialogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clasistencialogica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clasistenciadiad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clasistenciadiad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clasistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clasistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,35 +58,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ClAsistenciaLogica.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
-              "RelativeToolTip": "AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAwwCEAAAA1AAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "ClUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClUsuario.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Modelo\\ClUsuario.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClUsuario.cs",
+              "RelativeToolTip": "AppRestoSoft\\Modelo\\ClUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T00:00:51.59Z"
+              "WhenOpened": "2025-11-04T01:51:55.827Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ClConexion.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClConexion.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
-              "RelativeToolTip": "AppRestoSoft\\Datos\\ClConexion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACEAAAAAAAAAA==",
+              "Title": "ClViata.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\ClViata.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\ClViata.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\ClViata.cs",
+              "RelativeToolTip": "AppRestoSoft\\Vista\\ClViata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T01:12:31.056Z"
+              "WhenOpened": "2025-11-04T01:55:13.899Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "RegistrarAsistencia.aspx",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\RegistrarAsistencia.aspx",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\RegistrarAsistencia.aspx",
@@ -99,19 +101,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ClAsistenciaDatos.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
-              "RelativeToolTip": "AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:28:07.49Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "RegistrarAsistencia.aspx.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\RegistrarAsistencia.aspx.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\RegistrarAsistencia.aspx.cs",
@@ -119,35 +109,12 @@
               "RelativeToolTip": "AppRestoSoft\\Vista\\RegistrarAsistencia.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:54:32.037Z"
+              "WhenOpened": "2025-11-04T23:54:32.037Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ClAsistenciaDiaD.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
-              "RelativeToolTip": "AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:28:24.932Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ClAsistencia.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistencia.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClAsistencia.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistencia.cs",
-              "RelativeToolTip": "AppRestoSoft\\Logica\\ClAsistencia.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:30:10.281Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "ClAsistenciaM.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClAsistenciaM.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Modelo\\ClAsistenciaM.cs",
@@ -155,23 +122,12 @@
               "RelativeToolTip": "AppRestoSoft\\Modelo\\ClAsistenciaM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:27:49.392Z"
+              "WhenOpened": "2025-11-04T23:27:49.392Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ClViata.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\ClViata.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\ClViata.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\ClViata.cs",
-              "RelativeToolTip": "AppRestoSoft\\Vista\\ClViata.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T01:55:13.899Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
               "Title": "ClAsistenciaDia.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClAsistenciaDia.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Modelo\\ClAsistenciaDia.cs",
@@ -179,11 +135,12 @@
               "RelativeToolTip": "AppRestoSoft\\Modelo\\ClAsistenciaDia.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:27:26.066Z"
+              "WhenOpened": "2025-11-04T23:27:26.066Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 6,
               "Title": "ClUsuarioL.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClUsuarioL.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClUsuarioL.cs",
@@ -191,19 +148,73 @@
               "RelativeToolTip": "AppRestoSoft\\Logica\\ClUsuarioL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T01:54:34.15Z"
+              "WhenOpened": "2025-11-04T01:54:34.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClAsistenciaLogica.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
+              "RelativeToolTip": "AppRestoSoft\\Logica\\ClAsistenciaLogica.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwCEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:00:51.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClAsistencia.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistencia.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClAsistencia.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClAsistencia.cs",
+              "RelativeToolTip": "AppRestoSoft\\Logica\\ClAsistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T23:30:10.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClConexion.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClConexion.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
+              "RelativeToolTip": "AppRestoSoft\\Datos\\ClConexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:12:31.056Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "ClUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClUsuario.cs",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Modelo\\ClUsuario.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClUsuario.cs",
-              "RelativeToolTip": "AppRestoSoft\\Modelo\\ClUsuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABSAAAAAAAAAA==",
+              "Title": "ClAsistenciaDiaD.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
+              "RelativeToolTip": "AppRestoSoft\\Datos\\ClAsistenciaDiaD.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwDAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T01:51:55.827Z"
+              "WhenOpened": "2025-11-04T23:28:24.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClAsistenciaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
+              "RelativeToolTip": "AppRestoSoft\\Datos\\ClAsistenciaDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T23:28:07.49Z",
+              "EditorCaption": ""
             }
           ]
         }
