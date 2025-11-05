@@ -8,7 +8,7 @@ namespace AppRestoSoft.Datos
 {
     public class ClConexion
     {
-        SqlConnection oConex = new SqlConnection("CADENA DE CONEXION SQL MANAGEMENT BD RESTOSOFT");
+        SqlConnection oConex = new SqlConnection("Data Source=.;Initial Catalog=dbRestosoftN;Integrated Security=True;");
 
         public SqlConnection MtAbrirConexion()
         {
