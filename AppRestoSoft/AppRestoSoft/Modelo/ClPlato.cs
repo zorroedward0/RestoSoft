@@ -14,5 +14,6 @@ namespace AppRestoSoft.Modelo
     public string imagen { get; set;}
     public string estado { get; set; }
     public int idPlatoCategoria { get; set; }
+    public bool especial { get; set; }
     }
 }
