@@ -22,7 +22,8 @@ namespace AppRestoSoft.Vista
             string usuario = txtUsuario.Text;
             string contraseña = txtContraseña.Text;
 
-            ClUsuarioL oDatoUsuarioL = new ClUsuarioL();
+            ClClienteL oDatoUsuarioL = new ClClienteL();
+            
             bool login = oDatoUsuarioL.MtLogin(usuario, contraseña);
 
             if (login)
@@ -60,7 +61,7 @@ namespace AppRestoSoft.Vista
 
         protected void btnRegistro_Click(object sender, EventArgs e)
         {
-            ClCliente NuevoRegistro = new ClCliente();
+            Modelo.ClCliente NuevoRegistro = new Modelo.ClCliente();
             NuevoRegistro.nombre = txtNombre.Text;
             NuevoRegistro.apellido = txtApellido.Text;
             NuevoRegistro.telefono = txtTelefono.Text;
