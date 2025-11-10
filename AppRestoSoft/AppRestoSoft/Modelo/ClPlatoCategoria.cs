@@ -8,6 +8,6 @@ namespace AppRestoSoft.Modelo
     public class ClPlatoCategoria
     {
         public int idPlatoCategoria { get; set; }
-        public string categoria { get; set; }
+        public string platoCategoria { get; set; }
     }
 }
