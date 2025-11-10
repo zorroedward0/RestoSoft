@@ -73,8 +73,12 @@
   <ItemGroup>
     <Compile Include="Datos\ClConexion.cs" />
     <Compile Include="Datos\ClClienteD.cs" />
+    <Compile Include="Datos\ClPlatoCategoriaD.cs" />
+    <Compile Include="Datos\ClPlatoD.cs" />
     <Compile Include="Logica\ClUsuarioL.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
+    <Compile Include="Modelo\ClPlato.cs" />
+    <Compile Include="Modelo\ClPlatoCategoria.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Vista\ClViata.cs" />
