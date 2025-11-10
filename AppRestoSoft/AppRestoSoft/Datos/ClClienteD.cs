@@ -39,7 +39,6 @@ namespace AppRestoSoft.Datos
                     oCliente.apellido = tblDatos.Rows[0]["apellido"].ToString();
                     oCliente.telefono = tblDatos.Rows[0]["telefono"].ToString();
                     oCliente.email = tblDatos.Rows[0]["email"].ToString();
-                    oCliente.contraseña = tblDatos.Rows[0]["contraseña"].ToString();
 
                     oCliente.contraseña = null;
                 }
@@ -52,9 +51,9 @@ namespace AppRestoSoft.Datos
         {
             ClConexion oConexion = new ClConexion();
             SqlConnection conexion = oConexion.MtAbrirConexion();
-
+            
             var hashDatos = new PasswordHasher<string>();
-            string hashContraseña = hashDatos.HashPassword(null, Registro.contraseña);
+            string hasContraseña = hashDatos.HashPassword(null, Registro.contraseña); 
 
             string consulta = $"insert into cliente (nombre,apellido,telefono,email,contraseña) values (@nombre,@apellido,@telefono,@email,@contraseña)";
 
@@ -63,7 +62,7 @@ namespace AppRestoSoft.Datos
             registroDatos.Parameters.AddWithValue("@apellido", Registro.apellido);
             registroDatos.Parameters.AddWithValue("@telefono", Registro.telefono);
             registroDatos.Parameters.AddWithValue("@email", Registro.email);
-            registroDatos.Parameters.AddWithValue("@contraseña", hashContraseña);
+            registroDatos.Parameters.AddWithValue("@contraseña", hasContraseña);
 
             int registro = registroDatos.ExecuteNonQuery();
 
