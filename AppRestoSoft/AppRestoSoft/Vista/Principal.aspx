@@ -129,6 +129,35 @@
         </nav>
 
     </form>
+
+
+    <section class="container mb-5">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <asp:Repeater ID="rptPlatos" runat="server" >
+            <ItemTemplate>
+                <div class="col">
+                    <div class="card h-100 bg-black text-white border border-secondary shadow-sm">
+                        <img src='<%# Eval("imagen") ?? "placeholder.jpg" %>' 
+                             class="card-img-top" alt="Curso" 
+                             style="object-fit: cover; height: 200px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title"><%# Eval("nombrePlato") %></h5>
+                            <p><%# Eval("descripcion") %></p>
+                            <p>Precio: $<%# Eval("precio") %></p>
+  
+                        </div>
+                    </div>
+                </div>
+            </ItemTemplate>
+        </asp:Repeater>
+    </div>
+</section>
+
+
+
+
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
