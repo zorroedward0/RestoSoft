@@ -14,8 +14,24 @@ namespace AppRestoSoft.Vista
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
+            if (!IsPostBack)
+            {
+                CargarPlatos();
+            }
         }
+
+
+
+        private void CargarPlatos()
+        {
+            ClPlatoL objPlatoL = new ClPlatoL();
+            List<ClPlato> listaCursos = objPlatoL.MtListarPlatoEspecialL();
+
+            rptPlatos.DataSource = listaCursos;
+            rptPlatos.DataBind();
+        }
+
+
 
         protected void btnIngreso(object sender, EventArgs e)
         {

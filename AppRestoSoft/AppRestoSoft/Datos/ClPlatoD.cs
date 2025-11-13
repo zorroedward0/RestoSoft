@@ -18,7 +18,7 @@ namespace AppRestoSoft.Datos
             string consulta = "insert  into plato (nombre,descripcion,precio,imagen,idPlatoCategoria,disponible,especial) values(@nombre,@descripcion,@precio,@imagen,@idPlatoCategoria,@disponible,@especial)";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
 
-            cmd.Parameters.AddWithValue("@nombre", plato.nombre);
+            cmd.Parameters.AddWithValue("@nombre", plato.nombrePlato);
             cmd.Parameters.AddWithValue("@descripcion", plato.descripcion);
             cmd.Parameters.AddWithValue("@precio", plato.precio);
             cmd.Parameters.AddWithValue("@imagen", plato.imagen);
@@ -39,58 +39,75 @@ namespace AppRestoSoft.Datos
 
         }
 
-        public ClPlato MtListarPlatos()
+
+        public List<ClPlato> MtListarPlatos()
         {
 
             string consulta = $"select p.* from plato as p";
             ClPlato plato = new ClPlato();
 
+            ClConexion oConexion = new ClConexion();
+            List<ClPlato> lista = new List<ClPlato>();
+            SqlConnection con = oConexion.MtAbrirConexion();
 
-            SqlDataAdapter adaptador = new SqlDataAdapter(consulta, oconex.MtAbrirConexion());
+            SqlCommand cmd = new SqlCommand(consulta, con);
+            SqlDataReader dataReader = cmd.ExecuteReader();
 
-            DataTable tblDatos = new DataTable();
-            adaptador.Fill(tblDatos);
-            if (tblDatos.Rows.Count > 0)
+            while (dataReader.Read())
             {
+                lista.Add(new ClPlato
+                {
+                    idPlato = dataReader.GetInt32(0),
+                    nombrePlato = dataReader.GetString(1),
+                    descripcion = dataReader.GetString(2),
+                    precio = dataReader.GetInt32(3),
+                    imagen = dataReader.GetString(4),
+                    estado = dataReader.GetString(5),
+                    idPlatoCategoria = dataReader.GetInt32(6),
+                    especial = dataReader.GetBoolean(7),
+                    disponible = dataReader.GetBoolean(8),
 
-                plato.idPlato = int.Parse(tblDatos.Rows[0]["idPlato"].ToString());
-                plato.nombre = tblDatos.Rows[0]["nombre"].ToString();
-                plato.precio = int.Parse(tblDatos.Rows[0]["precio"].ToString());
-                plato.imagen = tblDatos.Rows[0]["imagen"].ToString();
-                plato.precio = int.Parse(tblDatos.Rows[0]["precio"].ToString());
-                plato.descripcion = tblDatos.Rows[0]["descripcion"].ToString();
-                plato.disponible = Convert.ToBoolean(tblDatos.Rows[0]["disponible"].ToString());
-                plato.idPlatoCategoria = int.Parse(tblDatos.Rows[0]["idPlatoCategoria"].ToString());
+                });
             }
-            return plato;
+
+            dataReader.Close();
+            oConexion.MtCerrarConexion();
+            return lista;
         }
 
 
 
-        public ClPlato MtListarPlatosEspeciales()
+        public List<ClPlato> MtListarPlatosEspeciales()
         {
 
             string consulta = $"select p.* from plato as p where especial = 1 ";
             ClPlato plato = new ClPlato();
 
+            ClConexion oConexion = new ClConexion();
+            List<ClPlato> lista = new List<ClPlato>();
+            SqlConnection con = oConexion.MtAbrirConexion();
 
-            SqlDataAdapter adaptador = new SqlDataAdapter(consulta, oconex.MtAbrirConexion());
+            SqlCommand cmd = new SqlCommand(consulta, con);
+            SqlDataReader dataReader = cmd.ExecuteReader();
 
-            DataTable tblDatos = new DataTable();
-            adaptador.Fill(tblDatos);
-            if (tblDatos.Rows.Count > 0)
+            while (dataReader.Read())
             {
+                ClPlato platos = new ClPlato();
+                lista.Add(platos);
+                platos.idPlato = dataReader.GetInt32(0);
+                platos.nombrePlato = dataReader.GetString(1);
+                platos.descripcion = dataReader.GetString(2);
+                platos.precio = dataReader.GetDecimal(3);
+                platos.imagen = dataReader.GetString(4);
+                platos.especial = dataReader.GetBoolean(5);
+                platos.disponible = dataReader.GetBoolean(6);
+                //platos.idPlatoCategoria = dataReader.GetInt32(7);
 
-                plato.idPlato = int.Parse(tblDatos.Rows[0]["idPlato"].ToString());
-                plato.nombre = tblDatos.Rows[0]["nombre"].ToString();
-                plato.precio = int.Parse(tblDatos.Rows[0]["precio"].ToString());
-                plato.imagen = tblDatos.Rows[0]["imagen"].ToString();
-                plato.precio = int.Parse(tblDatos.Rows[0]["precio"].ToString());
-                plato.descripcion = tblDatos.Rows[0]["descripcion"].ToString();
-                plato.disponible = Convert.ToBoolean(tblDatos.Rows[0]["disponible"].ToString());
-                plato.idPlatoCategoria = int.Parse(tblDatos.Rows[0]["idPlatoCategoria"].ToString());
             }
-            return plato;
+
+            dataReader.Close();
+            oConexion.MtCerrarConexion();
+            return lista;
         }
 
 
@@ -99,7 +116,7 @@ namespace AppRestoSoft.Datos
             string consulta = $"update plato set nombre = @nombre,descripcion= @descripcion,precio= @precio,imagen= @imagen,estado= @estado,idPlatoCategoria= idPlatoCategoria,especial=@especial,disponible=@disponible";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
 
-            cmd.Parameters.AddWithValue("@nombre", plato.nombre);
+            cmd.Parameters.AddWithValue("@nombre", plato.nombrePlato);
             cmd.Parameters.AddWithValue("@descripcion", plato.descripcion);
             cmd.Parameters.AddWithValue("@precio", plato.precio);
             cmd.Parameters.AddWithValue("@imagen", plato.imagen);
@@ -125,7 +142,7 @@ namespace AppRestoSoft.Datos
         {
             string consulta = $"delete from plato as p where p.nombre=@nombre ";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
-            cmd.Parameters.AddWithValue("@nombre", plato.nombre);
+            cmd.Parameters.AddWithValue("@nombre", plato.nombrePlato);
             int resultado = cmd.ExecuteNonQuery();
             oconex.MtCerrarConexion();
             if (resultado > 0)

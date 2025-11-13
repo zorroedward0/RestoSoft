@@ -8,9 +8,9 @@ namespace AppRestoSoft.Modelo
     public class ClPlato
     {
         public int idPlato { get; set; }
-        public string nombre { get; set; }
+        public string nombrePlato { get; set; }
         public string descripcion { get; set; }
-        public int precio { get; set; }
+        public decimal precio { get; set; }
         public string imagen { get; set; }
         public string estado { get; set; }
         public int idPlatoCategoria { get; set; }
