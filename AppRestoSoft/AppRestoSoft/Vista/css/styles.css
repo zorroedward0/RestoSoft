@@ -1,0 +1,114 @@
+﻿/* base */
+.custom-navbar {
+    padding: 8px 14px;
+    min-height: 56px;
+}
+
+/* --- Mantener iconos SIEMPRE arriba a la derecha --- */
+.icons-group {
+    position: absolute;
+    right: 10px;
+    top: 6px;
+    z-index: 2000; /* encima del collapse */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Evitar que el collapse choque con los iconos */
+@media (max-width: 992px) {
+    #navbarContent {
+        width: 100%;
+        margin-top: 50px; /* se separa de los iconos */
+    }
+}
+
+/* iconos */
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    position: relative;
+}
+
+/* Badges */
+.notify-badge {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    font-size: 0.65rem;
+    padding: 3px 5px;
+    border-radius: 999px;
+}
+
+/* Foto usuario */
+.user-photo {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+}
+
+
+/* icon button wrapper */
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+/* badges: usarlas relativas al icon-btn para que no salgan del viewport */
+.notify-badge {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    transform: none; /* no usar translate que colocaba fuera en pantallas muy pequeñas */
+    font-size: 0.65rem;
+    padding: 3px 6px;
+    border-radius: 999px;
+}
+
+/* nav links (colapsable) */
+.custom-navbar .nav-link {
+    color: #333;
+    padding: 6px 10px;
+}
+
+    /* hover */
+    .custom-navbar .nav-link:hover {
+        background: #f3f3f3;
+        border-radius: 6px;
+    }
+
+/* adaptar tamaño de iconos en pantallas pequeñas */
+@media (max-width: 576px) {
+    .icon-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+    .user-photo {
+        width: 28px;
+        height: 28px;
+    }
+
+    .icons-group .nav-link {
+        padding: 6px;
+    }
+    /* ocultar el texto del usuario en pantallas muy chicas (solo avatar) */
+    .icons-group .d-none.d-lg-inline {
+        display: none !important;
+    }
+}
+
+/* evitar que badges empujen el ancho */
+.navbar .container-fluid {
+    overflow: visible;
+}
