@@ -16,7 +16,17 @@ namespace AppRestoSoft.Vista
         {
             if (!IsPostBack)
             {
-                CargarPlatos();
+
+                if (Session["UsuarioLogueado"] != null)
+                {
+                    
+                }
+                else
+                {
+                    btnSesion.Visible = false;
+                }
+
+                    CargarPlatos();
             }
         }
 
@@ -39,13 +49,14 @@ namespace AppRestoSoft.Vista
             string contraseña = txtContraseña.Text;
 
             ClClienteL oDatoUsuarioL = new ClClienteL();
-            
+
             bool login = oDatoUsuarioL.MtLogin(usuario, contraseña);
 
             if (login)
             {
                 btnLogin.Visible = false;
                 btnRegister.Visible = false;
+                btnSesion.Visible = true;
                 lblMensaje.Text = "Bienvenido";
                 string script = @"Swal.fire({
                 icon: 'success',
@@ -95,6 +106,23 @@ namespace AppRestoSoft.Vista
                 ClientScript.RegisterStartupScript(this.GetType(), "Registrado",
                 "Swal.fire({ icon: 'success', title: 'Registrado', text: 'Se ha Registrado Correctamente, Bienvenido....', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
             }
+        }
+        protected void btnSesion_Click(object sender, EventArgs e)
+        {
+            Session.Clear();
+            Session.Abandon();
+            string script = @"Swal.fire({
+                icon: 'success',
+                title: 'Session Cerrada',
+                showConfirmButton: false,
+                timer: 1000
+                }).then(() => {
+                var modal = bootstrap.Modal.getInstance(document.getElementById('login'));
+                if (modal) modal.hide();
+                window.location.href = 'Principal.aspx'});";
+            ScriptManager.RegisterStartupScript(this, GetType(), "Sesion Cerrada", script, true);
+
+
         }
     }
 }
