@@ -1,114 +1,249 @@
-﻿/* base */
-.custom-navbar {
-    padding: 8px 14px;
-    min-height: 56px;
+﻿
+html, body {
+    height: 100%;
+    background: #f4f6f9;
+    color: #0f172a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    margin: 0;
+    padding: 0;
 }
 
-/* --- Mantener iconos SIEMPRE arriba a la derecha --- */
-.icons-group {
+
+.layout-container {
+    display: flex;
+    align-items: flex-start;
+    min-height: calc(100vh - 56px);
+}
+
+
+.top-navbar {
+    min-height: 56px;
+    padding: 8px 14px;
+    background-color: #0f172a;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+
+.navbar-title {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+
+.top-navbar .nav-link {
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 10px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+
+    .top-navbar .nav-link:hover {
+        color: #000000;
+        background: #ffffff;
+    }
+
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1) grayscale(1) brightness(1);
+}
+
+
+.icon-group {
     position: absolute;
     right: 10px;
     top: 6px;
-    z-index: 2000; /* encima del collapse */
+    z-index: 2000;
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
 }
 
-/* Evitar que el collapse choque con los iconos */
-@media (max-width: 992px) {
-    #navbarContent {
-        width: 100%;
-        margin-top: 50px; /* se separa de los iconos */
-    }
-}
-
-/* iconos */
-.icon-btn {
+.icon-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 38px;
     height: 38px;
     border-radius: 8px;
+    background-color: #ffffffe0;
+    color: #000000;
     position: relative;
+    transition: background 0.25s ease, color 0.25s ease;
 }
 
-/* Badges */
-.notify-badge {
+    .icon-button:hover {
+        background-color: #ffffff;
+        color: #0f172a;
+    }
+
+
+
+@media (max-width: 992px) {
+    #navbarMenu {
+        margin-top: 0 !important;
+    }
+}
+
+
+.top-navbar {
+    position: relative;
+    min-height: 56px;
+    padding: 8px 14px;
+    background-color: #0f172a;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+
+.icon-group {
     position: absolute;
-    top: 2px;
-    right: 2px;
-    font-size: 0.65rem;
-    padding: 3px 5px;
-    border-radius: 999px;
-}
-
-/* Foto usuario */
-.user-photo {
-    width: 32px;
-    height: 32px;
-    object-fit: cover;
-}
-
-
-/* icon button wrapper */
-.icon-btn {
-    display: inline-flex;
+    right: 10px;
+    top: 6px;
+    z-index: 2000;
+    display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
-    position: relative;
-    width: 40px;
-    height: 40px;
-    border-radius: 8px;
+    gap: 8px;
+    white-space: nowrap;
 }
 
-/* badges: usarlas relativas al icon-btn para que no salgan del viewport */
-.notify-badge {
+
+.top-navbar .dropdown-menu {
+    position: absolute;
+    right: 0;
+    left: auto;
+    z-index: 3000;
+    transform: translateY(8px);
+}
+
+
+@media (max-width: 992px) {
+    #navbarMenu {
+        width: 100%;
+        margin-top: 50px;
+    }
+}
+
+
+.badge-alert {
     position: absolute;
     top: 6px;
     right: 6px;
-    transform: none; /* no usar translate que colocaba fuera en pantallas muy pequeñas */
     font-size: 0.65rem;
     padding: 3px 6px;
     border-radius: 999px;
 }
 
-/* nav links (colapsable) */
-.custom-navbar .nav-link {
-    color: #333;
-    padding: 6px 10px;
+
+.user-photo {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
-    /* hover */
-    .custom-navbar .nav-link:hover {
-        background: #f3f3f3;
-        border-radius: 6px;
+
+@media (max-width: 992px) {
+    #navbarMenu {
+        width: 100%;
+        margin-top: 50px;
+    }
+}
+
+
+.sidebar {
+    width: 250px;
+    min-height: 100%;
+    background-color: #1e293b;
+    color: #cbd5e1;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    padding: 16px;
+    position: relative;
+    z-index: 1000;
+}
+
+.sidebar-title {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 16px;
+    padding-left: 10px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-item {
+    margin-bottom: 8px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+    .sidebar-link i {
+        font-size: 1rem;
+        width: 20px;
+        text-align: center;
     }
 
-/* adaptar tamaño de iconos en pantallas pequeñas */
-@media (max-width: 576px) {
-    .icon-btn {
-        width: 36px;
-        height: 36px;
+    .sidebar-link:hover {
+        background-color: #334155;
+        color: #ffffff;
+    }
+
+    .sidebar-link.active {
+        background-color: #3b82f6;
+        color: #ffffff;
+    }
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #f4f6f9;
+    color: #0f172a;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+        padding: 12px;
+    }
+
+    .sidebar-title {
+        font-size: 1rem;
+    }
+
+    .sidebar-link {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+
+    .icon-button {
+        width: 34px;
+        height: 34px;
     }
 
     .user-photo {
         width: 28px;
         height: 28px;
     }
-
-    .icons-group .nav-link {
-        padding: 6px;
-    }
-    /* ocultar el texto del usuario en pantallas muy chicas (solo avatar) */
-    .icons-group .d-none.d-lg-inline {
-        display: none !important;
-    }
-}
-
-/* evitar que badges empujen el ancho */
-.navbar .container-fluid {
-    overflow: visible;
 }
