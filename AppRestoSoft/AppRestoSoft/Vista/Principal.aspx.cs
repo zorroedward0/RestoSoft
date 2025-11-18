@@ -14,6 +14,17 @@ namespace AppRestoSoft.Vista
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+            if (!IsPostBack)
+            {
+                if (Session["UsuarioLogueado"] != null)
+                {
+
+                }
+                else
+                {
+                    btnSesion.Visible = false;
+                }
+            }
 
         }
 
@@ -30,6 +41,7 @@ namespace AppRestoSoft.Vista
             {
                 btnLogin.Visible = false;
                 btnRegister.Visible = false;
+                btnSesion.Visible = true;
                 lblMensaje.Text = "Bienvenido";
                 string script = @"Swal.fire({
                 icon: 'success',
@@ -49,11 +61,9 @@ namespace AppRestoSoft.Vista
                 string script = @"Swal.fire({
                 icon: 'error',
                 title: 'Usuario o contraseña incorrectos',
-                text: 'Usuario o Contraseña INCORRECTOS',
                 confirmButtonText: 'Aceptar',
                 confirmButtonColor: '#007BFF'
                 }).then(() => {
-                var modal = new bootstrap.Modal(document.getElementById('login'));
                 modal.show();});";
                 ScriptManager.RegisterStartupScript(this, GetType(), "LoginFallido", script, true);
             }
@@ -61,7 +71,7 @@ namespace AppRestoSoft.Vista
 
         protected void btnRegistro_Click(object sender, EventArgs e)
         {
-            Modelo.ClCliente NuevoRegistro = new Modelo.ClCliente();
+            ClCliente NuevoRegistro = new ClCliente();
             NuevoRegistro.nombre = txtNombre.Text;
             NuevoRegistro.apellido = txtApellido.Text;
             NuevoRegistro.telefono = txtTelefono.Text;
@@ -78,7 +88,25 @@ namespace AppRestoSoft.Vista
 
                 ClientScript.RegisterStartupScript(this.GetType(), "Registrado",
                 "Swal.fire({ icon: 'success', title: 'Registrado', text: 'Se ha Registrado Correctamente, Bienvenido....', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+          
             }
+        }
+        protected void btnSesion_Click(object sender,EventArgs e)
+        {
+            Session.Clear();
+            Session.Abandon();
+            string script = @"Swal.fire({
+                icon: 'success',
+                title: 'Session Cerrada',
+                showConfirmButton: false,
+                timer: 1000
+                }).then(() => {
+                var modal = bootstrap.Modal.getInstance(document.getElementById('login'));
+                if (modal) modal.hide();
+                window.location.href = 'Principal.aspx'});";
+            ScriptManager.RegisterStartupScript(this, GetType(), "Sesion Cerrada", script, true);
+
+
         }
     }
 }
