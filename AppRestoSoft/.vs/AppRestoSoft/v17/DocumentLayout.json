@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\zorro\\onedrive\\documents\\git proyecto\\apprestosoft\\apprestosoft\\vista\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\vista\\administracion.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\administracion.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clplatod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,24 +58,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "styles.css",
-              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\css\\styles.css",
-              "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\css\\styles.css",
-              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\css\\styles.css",
-              "RelativeToolTip": "AppRestoSoft\\Vista\\css\\styles.css",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-16T18:44:02.354Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Administracion.Master",
               "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Administracion.Master",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\Administracion.Master",
@@ -87,7 +74,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Administracion.Master.cs",
               "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Administracion.Master.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\Administracion.Master.cs",
@@ -99,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "AdminPage.aspx",
               "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\AdminPage.aspx",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\AdminPage.aspx",
@@ -159,15 +146,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "ClPlatoL.cs",
               "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClPlatoL.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClPlatoL.cs",
               "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClPlatoL.cs",
               "RelativeToolTip": "AppRestoSoft\\Logica\\ClPlatoL.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAEwBgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-12T23:12:41.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\css\\styles.css",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\css\\styles.css",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\css\\styles.css",
+              "RelativeToolTip": "AppRestoSoft\\Vista\\css\\styles.css",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-16T18:44:02.354Z",
               "EditorCaption": ""
             },
             {
