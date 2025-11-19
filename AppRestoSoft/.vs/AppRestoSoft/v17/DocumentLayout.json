@@ -1,37 +1,45 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\",
+  "WorkspaceRootPath": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\vista\\principal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\zorro\\onedrive\\documents\\git proyecto\\apprestosoft\\apprestosoft\\vista\\adminpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\adminpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\zorro\\onedrive\\documents\\git proyecto\\apprestosoft\\apprestosoft\\vista\\administracion.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\administracion.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\zorro\\onedrive\\documents\\git proyecto\\apprestosoft\\apprestosoft\\vista\\principal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\principal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|c:\\users\\jeyco\\onedrive\\escritorio\\restosoft\\apprestosoft\\apprestosoft\\vista\\principal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\vista\\principal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\vista\\principal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\logica\\clclientel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clclientel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clclientel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\modelo\\clplato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\modelo\\clplato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\modelo\\clplato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\logica\\clplatol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\datos\\clplatod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clplatod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clplatod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\apprestosoft\\datos\\clcliented.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\apprestosoft\\datos\\clcliented.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A25B207B-CA89-41EE-823D-D7C6986905A7}|AppRestoSoft\\AppRestoSoft.csproj|solutionrelative:apprestosoft\\datos\\clcliented.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,19 +50,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AdminPage.aspx",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\AdminPage.aspx",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\AdminPage.aspx",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\AdminPage.aspx",
+              "RelativeToolTip": "AppRestoSoft\\Vista\\AdminPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-19T21:56:02.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Administracion.Master",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Administracion.Master",
+              "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\Administracion.Master",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Administracion.Master",
+              "RelativeToolTip": "AppRestoSoft\\Vista\\Administracion.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-19T21:54:50.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Principal.aspx",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\Principal.aspx",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx",
               "RelativeToolTip": "AppRestoSoft\\Vista\\Principal.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -63,24 +93,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Principal.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Vista\\Principal.aspx.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Vista\\Principal.aspx.cs",
               "RelativeToolTip": "AppRestoSoft\\Vista\\Principal.aspx.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAYwCAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T01:36:21.685Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T01:36:21.685Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "ClPlatoL.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Logica\\ClPlatoL.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClPlatoL.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClPlatoL.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Logica\\ClPlatoL.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClPlatoL.cs",
               "RelativeToolTip": "AppRestoSoft\\Logica\\ClPlatoL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -88,11 +117,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "ClPlato.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClPlato.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClPlato.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Modelo\\ClPlato.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClPlato.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Modelo\\ClPlato.cs",
               "RelativeToolTip": "AppRestoSoft\\Modelo\\ClPlato.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -100,11 +129,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "ClClienteL.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Logica\\ClClienteL.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClClienteL.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Logica\\ClClienteL.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Logica\\ClClienteL.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Logica\\ClClienteL.cs",
               "RelativeToolTip": "AppRestoSoft\\Logica\\ClClienteL.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAiwBYAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -112,11 +141,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "ClConexion.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClConexion.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClConexion.cs",
               "RelativeToolTip": "AppRestoSoft\\Datos\\ClConexion.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAAEwAsAAACLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -124,11 +153,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "ClPlatoD.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Datos\\ClPlatoD.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClPlatoD.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClPlatoD.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Datos\\ClPlatoD.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClPlatoD.cs",
               "RelativeToolTip": "AppRestoSoft\\Datos\\ClPlatoD.cs",
               "ViewState": "AgIAAF8AAAAAAAAAAAAEwG4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -136,11 +165,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "ClClienteD.cs",
-              "DocumentMoniker": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Datos\\ClClienteD.cs",
+              "DocumentMoniker": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClClienteD.cs",
               "RelativeDocumentMoniker": "AppRestoSoft\\Datos\\ClClienteD.cs",
-              "ToolTip": "C:\\Users\\jeyco\\OneDrive\\Escritorio\\RestoSoft\\AppRestoSoft\\AppRestoSoft\\Datos\\ClClienteD.cs",
+              "ToolTip": "C:\\Users\\zorro\\OneDrive\\Documents\\Git Proyecto\\AppRestoSoft\\AppRestoSoft\\Datos\\ClClienteD.cs",
               "RelativeToolTip": "AppRestoSoft\\Datos\\ClClienteD.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAmwCsAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
