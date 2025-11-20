@@ -123,6 +123,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Vista\AdminPage.aspx" />
+    <Content Include="Vista\asistencia.aspx" />
     <Content Include="Vista\css\styles.css" />
     <Content Include="Vista\EstadoMesa.aspx" />
     <Content Include="Vista\Imagenes\Mesa.png" />
@@ -134,16 +135,22 @@
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Datos\ClAsistenciaD.cs" />
     <Compile Include="Datos\ClConexion.cs" />
     <Compile Include="Datos\ClClienteD.cs" />
+    <Compile Include="Datos\ClEmpleadoD.cs" />
     <Compile Include="Datos\ClMesasD.cs" />
     <Compile Include="Datos\ClPlatoD.cs" />
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
+    <Compile Include="Logica\ClAsistenciaL.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Logica\ClPlatoL.cs" />
     <Compile Include="Logica\Pagocs.cs" />
+    <Compile Include="Modelo\ClAsistenciaDiaM.cs" />
+    <Compile Include="Modelo\ClAsistenciaM.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
+    <Compile Include="Modelo\ClEmpleadoM.cs" />
     <Compile Include="Modelo\ClMesa.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
@@ -162,6 +169,13 @@
     </Compile>
     <Compile Include="Vista\AdminPage.aspx.designer.cs">
       <DependentUpon>AdminPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\asistencia.aspx.cs">
+      <DependentUpon>asistencia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\asistencia.aspx.designer.cs">
+      <DependentUpon>asistencia.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\EstadoMesa.aspx.cs">
       <DependentUpon>EstadoMesa.aspx</DependentUpon>
