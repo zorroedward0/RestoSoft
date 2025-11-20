@@ -129,6 +129,8 @@
     <Content Include="Vista\Imagenes\Mesas.png" />
     <Content Include="Vista\PedidosMesas.aspx" />
     <Content Include="Vista\Principal.aspx" />
+    <Content Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx" />
+    <Content Include="Vista\pruebasbasPago\WebForm1.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -140,6 +142,7 @@
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Logica\ClPlatoL.cs" />
+    <Compile Include="Logica\Pagocs.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
     <Compile Include="Modelo\ClMesa.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
@@ -187,6 +190,20 @@
     </Compile>
     <Compile Include="Vista\Principal.aspx.designer.cs">
       <DependentUpon>Principal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx.cs">
+      <DependentUpon>PlatoVistaCosina.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx.designer.cs">
+      <DependentUpon>PlatoVistaCosina.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\pruebasbasPago\WebForm1.aspx.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\pruebasbasPago\WebForm1.aspx.designer.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
