@@ -129,6 +129,11 @@
     <Content Include="Vista\Imagenes\Mesa.png" />
     <Content Include="Vista\Imagenes\Mesas.png" />
     <Content Include="Vista\PedidosMesas.aspx" />
+    <Content Include="Vista\platos\ajiaco.jpg" />
+    <Content Include="Vista\platos\cocido.jpg" />
+    <Content Include="Vista\platos\cuchuco.jpg" />
+    <Content Include="Vista\platos\mazamorra.jpg" />
+    <Content Include="Vista\platos\paisa.jpg" />
     <Content Include="Vista\Principal.aspx" />
     <Content Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx" />
     <Content Include="Vista\pruebasbasPago\WebForm1.aspx" />
