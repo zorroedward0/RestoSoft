@@ -288,3 +288,16 @@ html, body {
     padding: 10px 20px;
     font-size: 16px;
 }
+.principal-cards {
+    background: linear-gradient(135deg, #f5e6a1, #d4af37);
+    border: none;
+    color: #2c2c2c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .principal-cards:hover {
+        transform: scale(1.03);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    }
+
