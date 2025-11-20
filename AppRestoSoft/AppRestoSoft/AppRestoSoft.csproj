@@ -124,18 +124,24 @@
   <ItemGroup>
     <Content Include="Vista\AdminPage.aspx" />
     <Content Include="Vista\css\styles.css" />
+    <Content Include="Vista\EstadoMesa.aspx" />
     <Content Include="Vista\Imagenes\Mesa.png" />
+    <Content Include="Vista\Imagenes\Mesas.png" />
+    <Content Include="Vista\PedidosMesas.aspx" />
     <Content Include="Vista\Principal.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Datos\ClConexion.cs" />
     <Compile Include="Datos\ClClienteD.cs" />
+    <Compile Include="Datos\ClMesasD.cs" />
     <Compile Include="Datos\ClPlatoD.cs" />
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
+    <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Logica\ClPlatoL.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
+    <Compile Include="Modelo\ClMesa.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
@@ -154,6 +160,27 @@
     <Compile Include="Vista\AdminPage.aspx.designer.cs">
       <DependentUpon>AdminPage.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Vista\EstadoMesa.aspx.cs">
+      <DependentUpon>EstadoMesa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\EstadoMesa.aspx.designer.cs">
+      <DependentUpon>EstadoMesa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\PedidoMesa.Master.cs">
+      <DependentUpon>PedidoMesa.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\PedidoMesa.Master.designer.cs">
+      <DependentUpon>PedidoMesa.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\PedidosMesas.aspx.cs">
+      <DependentUpon>PedidosMesas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\PedidosMesas.aspx.designer.cs">
+      <DependentUpon>PedidosMesas.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Vista\Principal.aspx.cs">
       <DependentUpon>Principal.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -165,6 +192,7 @@
   <ItemGroup>
     <None Include="packages.config" />
     <Content Include="Vista\Administracion.Master" />
+    <Content Include="Vista\PedidoMesa.Master" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
