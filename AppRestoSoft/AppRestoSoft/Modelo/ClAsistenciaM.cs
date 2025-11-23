@@ -8,8 +8,9 @@ namespace asistenciaN.Modelo
     public class ClAsistenciaM
     {
         public int idAsistencia { get; set; }
-        public string fechaInicio { get; set; }
-        public string fechaFin { get; set; }
+        public string dia { get; set; }
+        public TimeSpan horaLlegada { get; set; }
+        public TimeSpan? horaSalida { get; set; }
         public int idEmpleado { get; set; }
     }
 }

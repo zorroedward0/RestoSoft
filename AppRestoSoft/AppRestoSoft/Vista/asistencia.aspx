@@ -6,29 +6,75 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title>Registro de Asistencia</title>
+<link rel="stylesheet" href="Css/styles.css" />
+
 </head>
 <body>
+<form id="form1" runat="server">
 
-    <form id="form1" runat="server">
-        <div>
-            <h2>Control de asistencia</h2>
+    <div class="container">
 
-<label>Documento del Empleado</label>
-<asp:TextBox ID="txtDocumento" runat="server" CssClass="form-control"></asp:TextBox>
-<br />
+        <h2>Control de asistencia</h2>
 
-<asp:Button ID="btnEntrada" runat="server" 
-    Text="Registrar Entrada" CssClass="btn btn-success" 
-    OnClick="btnEntrada_Click" />
+        <label>Documento del Empleado</label>
+        <asp:TextBox ID="txtDocumento" runat="server" AutoPostBack="true"
+            OnTextChanged="txtdocumento_TextChanged" CssClass="form-control"></asp:TextBox>
 
-<asp:Button ID="btnSalida" runat="server" 
-    Text="Registrar Salida" CssClass="btn btn-danger" 
-    OnClick="btnSalida_Click" />
+        <div class="datos-container">
 
-<br /><br />
+            <div class="dato-col nombre">
+                <label>Nombre:</label>
+                <asp:Label ID="lblNombre" runat="server" CssClass="Nombre"></asp:Label>
+            </div>
 
-<asp:Label ID="lblMensaje" runat="server" ForeColor="Green"></asp:Label>
+            <div class="dato-col apellido">
+                <label>Apellido:</label>
+                <asp:Label ID="lblApellido" runat="server" CssClass="Apellido"></asp:Label>
+            </div>
+
+            <div class="dato-col documento">
+                <label>Documento:</label>
+                <asp:Label ID="lblDocumento" runat="server" CssClass="Documento"></asp:Label>
+            </div>
+
+            <div class="dato-col telefono">
+                <label>Teléfono:</label>
+                <asp:Label ID="lblTelefono" runat="server" CssClass="Telefono"></asp:Label>
+            </div>
+
+            <div class="dato-col correo">
+                <label>Correo:</label>
+                <asp:Label ID="lblCorreo" runat="server" CssClass="Correo"></asp:Label>
+            </div>
+
+            <div class="dato-col estado">
+                <label>Estado:</label>
+                <asp:Label ID="lblEstado" runat="server" CssClass="Estado"></asp:Label>
+            </div>
+
+
         </div>
-    </form>
+
+        <asp:Button ID="btnAsistencia" runat="server" 
+            Text="Registrar Entrada" 
+            CssClass="btnAsistencia" 
+            OnClick="btnAsistencia_Click" />
+
+        <asp:Label ID="lblMensaje" runat="server" CssClass="mensaje"></asp:Label>
+
+    </div>
+    <div class="datos-container">
+    ...
+</div>
+
+    <asp:Image ID="imgEmpleado" runat="server" CssClass="foto" Visible="True" GenerateEmptyAlternateText="True" />
+
+    
+
+    
+
+</form>
+
+<script src="Asistencia.js"></script>
 </body>
 </html>
