@@ -131,6 +131,8 @@
     <Content Include="Vista\css\styles.css" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
     <Content Include="Vista\PedidoPlatos.aspx" />
+    <Content Include="Vista\css\asistencia.css" />
+    <Content Include="Vista\EstadoMesa.aspx" />
     <Content Include="Vista\Imagenes\alexander.jpg" />
     <Content Include="Vista\Imagenes\carlos.jpg" />
     <Content Include="Vista\Imagenes\diana.jpg" />
@@ -138,6 +140,8 @@
     <Content Include="Vista\Imagenes\martin.jpg" />
     <Content Include="Vista\Imagenes\Mesa.png" />
     <Content Include="Vista\Imagenes\Mesas.png" />
+    <Content Include="Vista\js\Crud-Menu.js" />
+    <Content Include="Vista\MenuPlatos.aspx" />
     <Content Include="Vista\PedidosMesas.aspx" />
     <Content Include="Vista\platos\ajiaco.jpg" />
     <Content Include="Vista\platos\cocido.jpg" />
@@ -215,6 +219,13 @@
     <Compile Include="Vista\PedidoPlatos.aspx.designer.cs">
       <DependentUpon>PedidoPlatos.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Vista\MenuPlatos.aspx.cs">
+      <DependentUpon>MenuPlatos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\MenuPlatos.aspx.designer.cs">
+      <DependentUpon>MenuPlatos.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Vista\PedidoMesa.Master.cs">
       <DependentUpon>PedidoMesa.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -262,7 +273,9 @@
       <DependentUpon>Web.config</DependentUpon>
     </None>
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <Folder Include="Vista\uploads\" />
+  </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
