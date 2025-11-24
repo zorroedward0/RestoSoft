@@ -68,10 +68,12 @@ namespace asistenciaN.Datos
 
             SqlCommand cmd = new SqlCommand(sql, conexion.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@id", idAsistencia);
-            conexion.MtCerrarConexion();
+            
             bool result = cmd.ExecuteNonQuery() > 0;
+            conexion.MtCerrarConexion();
             return result;
 
         }
     }
+    
 }
