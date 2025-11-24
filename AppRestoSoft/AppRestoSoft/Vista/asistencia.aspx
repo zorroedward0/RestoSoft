@@ -6,7 +6,7 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title>Registro de Asistencia</title>
-<link rel="stylesheet" href="Css/styles.css" />
+<link href="css\asistencia.css" rel="stylesheet" />
 
 </head>
 <body>

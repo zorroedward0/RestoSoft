@@ -15,14 +15,14 @@ namespace AppRestoSoft.Datos
         public int MtRegistrarPlato(ClPlato plato)
         {
 
-            string consulta = "insert  into plato (nombre,descripcion,precio,imagen,idPlatoCategoria,disponible,especial) values(@nombre,@descripcion,@precio,@imagen,@idPlatoCategoria,@disponible,@especial)";
+            string consulta = "insert  into plato (nombrePlato,descripcion,precio,imagen,disponible,especial) values(@nombrePlato,@descripcion,@precio,@imagen,@disponible,@especial)";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
 
-            cmd.Parameters.AddWithValue("@nombre", plato.nombrePlato);
+            cmd.Parameters.AddWithValue("@nombrePlato", plato.nombrePlato);
             cmd.Parameters.AddWithValue("@descripcion", plato.descripcion);
             cmd.Parameters.AddWithValue("@precio", plato.precio);
             cmd.Parameters.AddWithValue("@imagen", plato.imagen);
-            cmd.Parameters.AddWithValue("@idPlatoCategoria", plato.idPlatoCategoria);
+            //cmd.Parameters.AddWithValue("@idPlatoCategoria", plato.idPlatoCategoria);
             cmd.Parameters.AddWithValue("@disponible", plato.disponible);
             cmd.Parameters.AddWithValue("@especial", plato.especial);
 
@@ -43,31 +43,80 @@ namespace AppRestoSoft.Datos
         public List<ClPlato> MtListarPlatos()
         {
 
-            string consulta = $"select p.* from plato as p";
+            string consulta = $"select * from plato ";
             ClPlato plato = new ClPlato();
 
             ClConexion oConexion = new ClConexion();
             List<ClPlato> lista = new List<ClPlato>();
-            SqlConnection con = oConexion.MtAbrirConexion();
 
-            SqlCommand cmd = new SqlCommand(consulta, con);
+
+            SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
             SqlDataReader dataReader = cmd.ExecuteReader();
 
             while (dataReader.Read())
             {
-                lista.Add(new ClPlato
+                ClPlato platos = new ClPlato();
+                lista.Add(platos);
+                if (dataReader.IsDBNull(0))
                 {
-                    idPlato = dataReader.GetInt32(0),
-                    nombrePlato = dataReader.GetString(1),
-                    descripcion = dataReader.GetString(2),
-                    precio = dataReader.GetInt32(3),
-                    imagen = dataReader.GetString(4),
-                    estado = dataReader.GetString(5),
-                    idPlatoCategoria = dataReader.GetInt32(6),
-                    especial = dataReader.GetBoolean(7),
-                    disponible = dataReader.GetBoolean(8),
+                    platos.idPlato = 0;
+                }
+                else
+                {
+                    platos.idPlato = dataReader.GetInt32(0);
+                }
 
-                });
+                if (dataReader.IsDBNull(1))
+                {
+                    platos.nombrePlato = "sin nombre";
+                }
+                else
+                {
+                    platos.nombrePlato = dataReader.GetString(1);
+                }
+
+                if (dataReader.IsDBNull(2))
+                {
+                    platos.descripcion = "sin descripcion";
+                }
+                else
+                {
+                    platos.descripcion = dataReader.GetString(2);
+                }
+                if (dataReader.IsDBNull(3))
+                {
+                    platos.precio = 0;
+                }
+                else
+                {
+                    platos.precio = dataReader.GetInt32(3);
+                }
+                if (dataReader.IsDBNull(4))
+                {
+                    platos.imagen = "imagenpredeterminada.jpg";
+                }
+                else
+                {
+                    platos.imagen = dataReader.GetString(4);
+                }
+                if (dataReader.IsDBNull(5))
+                {
+                    platos.especial = false;
+                }
+                else
+                {
+                    platos.especial = dataReader.GetBoolean(5);
+                }
+                if (dataReader.IsDBNull(6))
+                {
+                    platos.disponible = true;
+                }
+                else
+                {
+                    platos.disponible = dataReader.GetBoolean(6);
+                }
+                //platos.idPlatoCategoria = dataReader.GetInt32(7);
+
             }
 
             dataReader.Close();
@@ -113,15 +162,15 @@ namespace AppRestoSoft.Datos
 
         public int MtEditarPlato(ClPlato plato)
         {
-            string consulta = $"update plato set nombre = @nombre,descripcion= @descripcion,precio= @precio,imagen= @imagen,estado= @estado,idPlatoCategoria= idPlatoCategoria,especial=@especial,disponible=@disponible";
+            string consulta = $"update plato set nombrePlato = @nombre,descripcion= @descripcion,precio= @precio,imagen= @imagen,especial=@especial,disponible=@disponible where idplato= @idPlato";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
-
+            cmd.Parameters.AddWithValue("@idPlato", plato.idPlato);
             cmd.Parameters.AddWithValue("@nombre", plato.nombrePlato);
             cmd.Parameters.AddWithValue("@descripcion", plato.descripcion);
             cmd.Parameters.AddWithValue("@precio", plato.precio);
             cmd.Parameters.AddWithValue("@imagen", plato.imagen);
-            cmd.Parameters.AddWithValue("@estado", plato.estado);
-            cmd.Parameters.AddWithValue("@idPlatoCategoria", plato.idPlatoCategoria);
+            //cmd.Parameters.AddWithValue("@estado", plato.estado);
+            //cmd.Parameters.AddWithValue("@idPlatoCategoria", plato.idPlatoCategoria);
             cmd.Parameters.AddWithValue("@especial", plato.especial);
             cmd.Parameters.AddWithValue("@disponible", plato.disponible);
 
@@ -140,9 +189,9 @@ namespace AppRestoSoft.Datos
 
         public int MtEliminarPlato(ClPlato plato)
         {
-            string consulta = $"delete from plato as p where p.nombre=@nombre ";
+            string consulta = $"delete from plato where plato.idPlato=@idPlato ";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
-            cmd.Parameters.AddWithValue("@nombre", plato.nombrePlato);
+            cmd.Parameters.AddWithValue("@idPlato", plato.idPlato);
             int resultado = cmd.ExecuteNonQuery();
             oconex.MtCerrarConexion();
             if (resultado > 0)

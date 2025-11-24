@@ -16,7 +16,7 @@ namespace AppRestoSoft.Vista
 
         protected void btnModificarMenu_Click(object sender, EventArgs e)
         {
-
+            Response.Redirect("MenuPlatos.aspx");
         }
     }
 }
