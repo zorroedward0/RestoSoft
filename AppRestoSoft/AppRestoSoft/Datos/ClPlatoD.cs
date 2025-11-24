@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Data;
+using System.Data.Common;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
@@ -186,7 +187,7 @@ namespace AppRestoSoft.Datos
                 platos.imagen = dataReader.GetString(4);
                 platos.especial = dataReader.GetBoolean(5);
                 platos.disponible = dataReader.GetBoolean(6);
-                //platos.idPlatoCategoria = dataReader.GetInt32(7);
+                platos.idPlatoCategoria = dataReader.GetInt32(7);
 
             }
 
