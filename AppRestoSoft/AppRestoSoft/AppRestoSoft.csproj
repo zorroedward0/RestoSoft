@@ -74,6 +74,9 @@
     <Reference Include="Microsoft.Extensions.Primitives, Version=9.0.0.10, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.Extensions.Primitives.9.0.10\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
     </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
     <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
       <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
     </Reference>
@@ -124,8 +127,10 @@
   <ItemGroup>
     <Content Include="Vista\AdminPage.aspx" />
     <Content Include="Vista\asistencia.aspx" />
+    <Content Include="Vista\ConfirmacionPago.aspx" />
     <Content Include="Vista\css\styles.css" />
-    <Content Include="Vista\EstadoMesa.aspx" />
+    <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
+    <Content Include="Vista\PedidoPlatos.aspx" />
     <Content Include="Vista\Imagenes\alexander.jpg" />
     <Content Include="Vista\Imagenes\carlos.jpg" />
     <Content Include="Vista\Imagenes\diana.jpg" />
@@ -138,10 +143,12 @@
     <Content Include="Vista\platos\cocido.jpg" />
     <Content Include="Vista\platos\cuchuco.jpg" />
     <Content Include="Vista\platos\mazamorra.jpg" />
+    <Content Include="Vista\platos\NoImagen.png" />
     <Content Include="Vista\platos\paisa.jpg" />
     <Content Include="Vista\Principal.aspx" />
     <Content Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx" />
     <Content Include="Vista\pruebasbasPago\WebForm1.aspx" />
+    <Content Include="Vista\TipoPagos.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -186,12 +193,27 @@
     <Compile Include="Vista\asistencia.aspx.designer.cs">
       <DependentUpon>asistencia.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Vista\EstadoMesa.aspx.cs">
-      <DependentUpon>EstadoMesa.aspx</DependentUpon>
+    <Compile Include="Vista\ConfirmacionPago.aspx.cs">
+      <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Vista\EstadoMesa.aspx.designer.cs">
-      <DependentUpon>EstadoMesa.aspx</DependentUpon>
+    <Compile Include="Vista\ConfirmacionPago.aspx.designer.cs">
+      <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\TipoPagos.aspx.cs">
+      <DependentUpon>TipoPagos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\TipoPagos.aspx.designer.cs">
+      <DependentUpon>TipoPagos.aspx</DependentUpon>
+    </Compile>
+    <Content Include="Vista\css\styleJeycom.css" />
+    <Compile Include="Vista\PedidoPlatos.aspx.cs">
+      <DependentUpon>PedidoPlatos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\PedidoPlatos.aspx.designer.cs">
+      <DependentUpon>PedidoPlatos.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\PedidoMesa.Master.cs">
       <DependentUpon>PedidoMesa.Master</DependentUpon>
