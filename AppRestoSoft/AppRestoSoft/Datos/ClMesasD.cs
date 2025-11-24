@@ -28,6 +28,7 @@ namespace AppRestoSoft.Datos
                 oMesas.numeroMesa = int.Parse(recorrer["numeroMesa"].ToString());
                 oMesas.capacidad = int.Parse(recorrer["capacidad"].ToString());
                 oMesas.estado = int.Parse(recorrer["estado"].ToString());
+                
 
                 listarMesas.Add(oMesas);
             }

@@ -19,14 +19,14 @@ namespace AppRestoSoft.Vista
 
                 if (Session["UsuarioLogueado"] != null)
                 {
-                    
+
                 }
                 else
                 {
                     btnSesion.Visible = false;
                 }
 
-                    CargarPlatos();
+                CargarPlatos();
             }
         }
 
@@ -124,5 +124,6 @@ namespace AppRestoSoft.Vista
 
 
         }
+      
     }
-}
+    }

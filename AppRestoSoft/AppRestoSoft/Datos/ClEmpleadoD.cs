@@ -31,7 +31,11 @@ namespace asistenciaN.Datos
                         idEmpleado = Convert.ToInt32(dr["idEmpleado"]),
                         documento = dr["documento"].ToString(),
                         nombre = dr["nombre"].ToString(),
-                        apellido = dr["apellido"].ToString()
+                        apellido = dr["apellido"].ToString(),
+                        telefono = dr["telefono"].ToString(),
+                        email = dr["email"].ToString(),
+                        estado = dr["estado"].ToString(),
+                        foto = dr["foto"].ToString()
                     };
                 }
             }
