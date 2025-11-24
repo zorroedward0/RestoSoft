@@ -1,5 +1,6 @@
 ﻿using AppRestoSoft.Modelo;
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -116,12 +117,47 @@ namespace AppRestoSoft.Datos
                     platos.disponible = dataReader.GetBoolean(6);
                 }
                 //platos.idPlatoCategoria = dataReader.GetInt32(7);
+                ClPlato platos = new ClPlato();
+                lista.Add(platos);
+                platos.idPlato = dataReader.GetInt32(0);
+                platos.nombrePlato = dataReader.GetString(1);
+                platos.descripcion = dataReader.GetString(2);
+                platos.precio = dataReader.IsDBNull(3) ? 0 : dataReader.GetDecimal(3);
+                platos.imagen = dataReader.IsDBNull(4) ? "/Vista/platos/NoImagen.png" : dataReader.GetString(4);
+                platos.especial = dataReader.IsDBNull(5) ? false : dataReader.GetBoolean(5);
+                platos.disponible = dataReader.IsDBNull(6) ? false : dataReader.GetBoolean(6);
 
             }
 
             dataReader.Close();
             oConexion.MtCerrarConexion();
             return lista;
+        }
+
+        public List<ClPlato> MtListarPlatosCategorias(int idPlatoCategoria)
+        {
+            List<ClPlato> listarPlatosCategorias = new List<ClPlato>();
+
+            string consulta = "select * from plato where  idPlatoCategoria = @idPlatoCategoria";
+
+            SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
+            cmd.Parameters.AddWithValue("@idPlatoCategoria", idPlatoCategoria);
+            SqlDataReader dataReader = cmd.ExecuteReader();
+            while (dataReader.Read())
+            {
+                ClPlato platos = new ClPlato();
+                listarPlatosCategorias.Add(platos);
+                platos.idPlato = dataReader.GetInt32(0);
+                platos.nombrePlato = dataReader.GetString(1);
+                platos.descripcion = dataReader.GetString(2);
+                platos.precio = dataReader.IsDBNull(3) ? 0 : dataReader.GetDecimal(3);
+                platos.imagen = dataReader.IsDBNull(4) ? "/Vista/platos/NoImagen.png" : dataReader.GetString(4);
+                platos.especial = dataReader.IsDBNull(5) ? false : dataReader.GetBoolean(5);
+                platos.disponible = dataReader.IsDBNull(6) ? false : dataReader.GetBoolean(6);
+            }
+            dataReader.Close();
+            oconex.MtCerrarConexion();
+            return listarPlatosCategorias;
         }
 
 

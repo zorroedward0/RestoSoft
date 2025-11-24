@@ -219,47 +219,6 @@ html, body {
         height: 28px;
     }
 }
-/*CSS DE PEDIDOS MESAS*/
-
-.Pedidos {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 20px;
-    background-color: #f4f4f4;
-    border-bottom: 2px solid #ddd;
-    position: relative;
-}
-
-.TituloPedidos {
-    margin: 0;
-    font-size: clamp(1.2rem, 3vw, 2rem);
-    font-weight: bold;
-    text-align: center;
-}
-
-.EstadoDisponible {
-    color: green;
-}
-
-.EstadoNoDisponible {
-    color: red;
-}
-
-.volver {
-    position: absolute;
-    left: 20px;
-    display: flex;
-    align-items: center;
-}
-
-.boton {
-    background-color: transparent;
-    border: none;
-    color: black;
-    padding: 10px 20px;
-    font-size: 16px;
-}
 .principal-cards {
     background: linear-gradient(135deg, #f5e6a1, #d4af37);
     border: none;
@@ -273,6 +232,52 @@ html, body {
         box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
     }
 
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f4f7;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.form-asistencia {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 380px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
 .btn-custom {
     background-color: #1e293b;
     display:flex;

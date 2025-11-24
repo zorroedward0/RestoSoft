@@ -468,3 +468,5 @@ C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoS
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppResto.6367476F.Up2Date
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.pdb
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml

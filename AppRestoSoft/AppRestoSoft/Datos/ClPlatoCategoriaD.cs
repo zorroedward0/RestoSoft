@@ -49,23 +49,27 @@ namespace AppRestoSoft.Datos
                 return 0;
             }
         }
-        public ClPlatoCategoria MtListarPlatoCategoria()
+        public List<ClPlatoCategoria> MtListarPlatoCategoria()
         {
+            List<ClPlatoCategoria> listarCategorias = new List<ClPlatoCategoria>();
 
-            string consulta = $"select pc.platoCategoria from platoCategoria as pc";
-            ClPlatoCategoria platoC = new ClPlatoCategoria();
+            string consulta = $"select * from platoCategoria";
+            
 
 
             SqlDataAdapter adaptador = new SqlDataAdapter(consulta, oconex.MtAbrirConexion());
 
             DataTable tblDatos = new DataTable();
             adaptador.Fill(tblDatos);
-            if (tblDatos.Rows.Count > 0)
+            foreach (DataRow recorrer in tblDatos.Rows)
             {
+                ClPlatoCategoria platoC = new ClPlatoCategoria();
+                platoC.idPlatoCategoria = int.Parse(recorrer["idPlatoCategoria"].ToString());
+                platoC.platoCategoria = recorrer["platoCategoria"].ToString();
 
-                platoC.platoCategoria = tblDatos.Rows[0]["platoCategoria"].ToString();
+                listarCategorias.Add(platoC);
             }
-            return platoC;
+            return listarCategorias;
         }
 
         public int MtEliminarPlatoCategoria(ClPlatoCategoria platoC)
