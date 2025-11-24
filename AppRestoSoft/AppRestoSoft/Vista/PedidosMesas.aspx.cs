@@ -66,15 +66,8 @@ namespace AppRestoSoft.Vista
             oEstado.estado = 0;
 
             oMesas.MtEstadoMesas(oEstado);
-
+            Response.Redirect("PedidoPlatos.aspx?mesa=" + numeroMesa);
             cargarMesas();
-        }
-        protected void Click_btnInfo(object sender, EventArgs e)
-        {
-            Button btnEstado = (Button)sender;
-            int numeroMesa = int.Parse(btnEstado.CommandArgument);
-
-            Response.Redirect("EstadoMesa.aspx?mesa=" + numeroMesa);
         }
 
     }

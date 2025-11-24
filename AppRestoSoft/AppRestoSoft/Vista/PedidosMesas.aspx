@@ -10,7 +10,6 @@
                     <div class="col-md-3 mb-4">
                         <div class="card h-100">
                             <h5 class="card-title">Numero Mesa:<%# Eval("numeroMesa") %></h5>
-                            <asp:Button ID="btnInfo" class="btn btn-dark text-white" runat="server" Text="Info" OnClick="Click_btnInfo" CommandArgument='<%# Eval("numeroMesa") %>' />
                             <asp:Image runat="server"
                                 ImageUrl="~/Vista/Imagenes/mesas.png"
                                 CssClass="card-img-top" />

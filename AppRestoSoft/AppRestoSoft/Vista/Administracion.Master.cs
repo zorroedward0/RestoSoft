@@ -1,4 +1,5 @@
-﻿using System;
+﻿using asistenciaN.Modelo;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
@@ -11,7 +12,17 @@ namespace AppRestoSoft.Vista
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+            ClEmpleadoM emp = Session["UsuarioActual"] as ClEmpleadoM;
 
+            if (emp != null)
+            {
+                lblNameUser.Text = emp.nombre;
+                imgUser.ImageUrl = emp.foto;
+            }
+            else
+            {
+                Response.Redirect("~/Login.aspx");
+            }
         }
     }
 }
