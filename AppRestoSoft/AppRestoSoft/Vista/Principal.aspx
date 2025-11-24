@@ -126,7 +126,9 @@
 
                                             <div class="d-grid">
                                                 <asp:Button ID="btnRegistrar" runat="server" Text="Registrarse" OnClick="btnRegistro_Click" CssClass="btn btn-dark text-white" UseSubmitBehavior="false" /><br />
+                                             
                                             </div>
+                                            
 
 
                                             <asp:Label ID="lblMensaje2" runat="server" Text=""></asp:Label>

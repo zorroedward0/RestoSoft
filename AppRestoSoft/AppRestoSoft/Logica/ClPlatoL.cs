@@ -16,10 +16,7 @@ namespace AppRestoSoft.Logica
             ClPlatoD objCursoD = new ClPlatoD();
             List<ClPlato> listaPlatos = objCursoD.MtListarPlatosEspeciales();
 
-            return listaPlatos;
-
-           
+            return listaPlatos;  
         }
-
     }
 }

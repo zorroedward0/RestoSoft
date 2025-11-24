@@ -108,6 +108,7 @@
     <Reference Include="System.Core" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Mobile" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Web" />
@@ -141,10 +142,15 @@
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
+    <Compile Include="Datos\ClPedidoD.cs" />
+    <Compile Include="Logica\ClPedidoL.cs" />
     <Compile Include="Logica\ClPlatoL.cs" />
     <Compile Include="Logica\Pagocs.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
+    <Compile Include="Modelo\ClDetallePedido.cs" />
     <Compile Include="Modelo\ClMesa.cs" />
+    <Compile Include="Modelo\ClPedido.cs" />
+    <Compile Include="Modelo\ClPedidoCocina.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />

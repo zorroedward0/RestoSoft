@@ -11,5 +11,7 @@ namespace AppRestoSoft.Modelo
         public int numeroMesa {  get; set; }
         public int capacidad { get; set; }
         public int estado {  get; set; }
+       
+
     }
 }

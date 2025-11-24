@@ -1,4 +1,6 @@
-﻿using System;
+﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Modelo;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
@@ -14,7 +16,7 @@ namespace AppRestoSoft.Logica
             if (!decimal.TryParse(montot, out decimal monto) || monto <= 0)
                 return "El monto ingresado no es válido.";
 
-            return $"Pago registrado correctamente: {metodo} por ${monto}";
+            return $"Pago registrado correctamente: {metodo} por ${monto}";
 
         }
     }

@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Data.Common;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
@@ -58,14 +59,14 @@ namespace AppRestoSoft.Datos
                 lista.Add(new ClPlato
                 {
                     idPlato = dataReader.GetInt32(0),
-                    nombrePlato = dataReader.GetString(1),
-                    descripcion = dataReader.GetString(2),
-                    precio = dataReader.GetInt32(3),
-                    imagen = dataReader.GetString(4),
-                    estado = dataReader.GetString(5),
-                    idPlatoCategoria = dataReader.GetInt32(6),
-                    especial = dataReader.GetBoolean(7),
-                    disponible = dataReader.GetBoolean(8),
+                    nombrePlato = dataReader.IsDBNull(1) ? "" : dataReader.GetString(1),
+                    descripcion = dataReader.IsDBNull(2) ? "" : dataReader.GetString(2),
+                    precio = dataReader.IsDBNull(3) ? 0 : dataReader.GetDecimal(3),
+                    imagen = dataReader.IsDBNull(4) ? null : dataReader.GetString(4),
+                    especial = dataReader.IsDBNull(5) ? false : dataReader.GetBoolean(5),
+                    disponible = dataReader.IsDBNull(6) ? false : dataReader.GetBoolean(6),
+                    idPlatoCategoria = dataReader.IsDBNull(7) ? 0 : dataReader.GetInt32(7)
+
 
                 });
             }
@@ -101,7 +102,7 @@ namespace AppRestoSoft.Datos
                 platos.imagen = dataReader.GetString(4);
                 platos.especial = dataReader.GetBoolean(5);
                 platos.disponible = dataReader.GetBoolean(6);
-                //platos.idPlatoCategoria = dataReader.GetInt32(7);
+                platos.idPlatoCategoria = dataReader.GetInt32(7);
 
             }
 
