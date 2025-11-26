@@ -95,7 +95,7 @@ namespace AppRestoSoft.Datos
                 }
                 if (dataReader.IsDBNull(4))
                 {
-                    platos.imagen = "imagenpredeterminada.jpg";
+                    platos.imagen = "/Vista/platos/NoImagen.png";
                 }
                 else
                 {
@@ -118,15 +118,7 @@ namespace AppRestoSoft.Datos
                     platos.disponible = dataReader.GetBoolean(6);
                 }
                 //platos.idPlatoCategoria = dataReader.GetInt32(7);
-                ClPlato platos = new ClPlato();
-                lista.Add(platos);
-                platos.idPlato = dataReader.GetInt32(0);
-                platos.nombrePlato = dataReader.GetString(1);
-                platos.descripcion = dataReader.GetString(2);
-                platos.precio = dataReader.IsDBNull(3) ? 0 : dataReader.GetDecimal(3);
-                platos.imagen = dataReader.IsDBNull(4) ? "/Vista/platos/NoImagen.png" : dataReader.GetString(4);
-                platos.especial = dataReader.IsDBNull(5) ? false : dataReader.GetBoolean(5);
-                platos.disponible = dataReader.IsDBNull(6) ? false : dataReader.GetBoolean(6);
+         
 
             }
 
@@ -150,8 +142,8 @@ namespace AppRestoSoft.Datos
                 listarPlatosCategorias.Add(platos);
                 platos.idPlato = dataReader.GetInt32(0);
                 platos.nombrePlato = dataReader.GetString(1);
-                platos.descripcion = dataReader.GetString(2);
-                platos.precio = dataReader.IsDBNull(3) ? 0 : dataReader.GetDecimal(3);
+                platos.descripcion = dataReader.IsDBNull(2) ? "" : dataReader.GetString(2);
+                platos.precio = dataReader.IsDBNull(3) ? 0 : dataReader.GetInt32(3);
                 platos.imagen = dataReader.IsDBNull(4) ? "/Vista/platos/NoImagen.png" : dataReader.GetString(4);
                 platos.especial = dataReader.IsDBNull(5) ? false : dataReader.GetBoolean(5);
                 platos.disponible = dataReader.IsDBNull(6) ? false : dataReader.GetBoolean(6);
@@ -183,7 +175,7 @@ namespace AppRestoSoft.Datos
                 platos.idPlato = dataReader.GetInt32(0);
                 platos.nombrePlato = dataReader.GetString(1);
                 platos.descripcion = dataReader.GetString(2);
-                platos.precio = dataReader.GetDecimal(3);
+                platos.precio = dataReader.GetInt32(3);
                 platos.imagen = dataReader.GetString(4);
                 platos.especial = dataReader.GetBoolean(5);
                 platos.disponible = dataReader.GetBoolean(6);

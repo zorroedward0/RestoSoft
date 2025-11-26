@@ -124,6 +124,10 @@ namespace AppRestoSoft.Vista
 
 
         }
-      
+
+        protected void pageAdmin_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("AdminPage.aspx");
+        }
     }
     }

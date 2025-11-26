@@ -53,6 +53,9 @@
                         Reserva    
                         <img src="Imagenes/Mesa.png" alt="Mesa" style="width: 24px; height: 24px; margin-right: 5px;" /></button>
                 </div>
+                <div>
+                    <asp:Button ID="pageAdmin" runat="server" Text="Menu platos" CssClass="btn btn-success" OnClick="pageAdmin_Click" />
+                </div>
 
                 <div class="modal fade" id="Login" tabindex="-1" role="dialog" aria-labelledby="Iniciotext" aria-hidden="true">
                     <div class="modal-dialog" role="document">
@@ -140,9 +143,9 @@
 
                                             <div class="d-grid">
                                                 <asp:Button ID="btnRegistrar" runat="server" Text="Registrarse" OnClick="btnRegistro_Click" CssClass="btn btn-dark text-white" UseSubmitBehavior="false" /><br />
-                                             
+
                                             </div>
-                                            
+
 
 
                                             <asp:Label ID="lblMensaje2" runat="server" Text=""></asp:Label>
@@ -219,7 +222,7 @@
       allowfullscreen=""
       loading="lazy"
       referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
+            </iframe>
         </div>
     </div>
     <div class="reseñas-seccion">
@@ -227,7 +230,7 @@
         <p>Conoce lo que dicen nuestros clientes sobre La Guaca Café Restaurante.</p>
         <a href="https://www.google.com/maps/place/La+Guaca+Caf%C3%A9+Restaurante+R%C3%A1quira/@5.538,-73.617,17z/data=!4m7!3m6!1s0x8e41d32fc21add5d:0x72158ed52ead3e0b!8m2!3d5.538!4d-73.617!9m1!1b1"
             target="_blank" class="btn-reseñas">Ver reseñas en Google Maps ⭐
-  </a>
+        </a>
     </div>
 
     <div class="carrusel-testimonios">
@@ -253,26 +256,26 @@
         </div>
     </div>
     <footer class="pie-pagina">
-  <div class="contenedor-footer">
-    <div class="info-contacto">
-      <h3>Contáctanos</h3>
-      <p><strong>Teléfono:</strong> +57 310 123 4567</p>
-      <p><strong>Correo:</strong> RestauranteLaGuaca@gmail.com</p>
-      <p><strong>Dirección:</strong> Calle 5 #12-34, Raquira, Boyacá</p>
-    </div>
+        <div class="contenedor-footer">
+            <div class="info-contacto">
+                <h3>Contáctanos</h3>
+                <p><strong>Teléfono:</strong> +57 310 123 4567</p>
+                <p><strong>Correo:</strong> RestauranteLaGuaca@gmail.com</p>
+                <p><strong>Dirección:</strong> Calle 5 #12-34, Raquira, Boyacá</p>
+            </div>
 
-    <div class="redes-sociales">
-      <h3>Síguenos</h3>
-      <a href="link" target="_blank">Facebook</a>
-      <a href="link" target="_blank">Instagram</a>
-    </div>
+            <div class="redes-sociales">
+                <h3>Síguenos</h3>
+                <a href="link" target="_blank">Facebook</a>
+                <a href="link" target="_blank">Instagram</a>
+            </div>
 
-    <div class="copyright">
-      <p>&copy; 2025 Restaurante La Guaca Tradicional. </p>
-    </div>
-  </div>
-</footer>
- 
+            <div class="copyright">
+                <p>&copy; 2025 Restaurante La Guaca Tradicional. </p>
+            </div>
+        </div>
+    </footer>
+
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -280,12 +283,12 @@
         const track = document.querySelector(".carrusel-track");
         let items = document.querySelectorAll(".carrusel-item");
 
-        
+
         track.innerHTML += track.innerHTML;
         items = document.querySelectorAll(".carrusel-item");
 
         let index = 0;
-        const total = items.length / 2; 
+        const total = items.length / 2;
 
         function actualizarCarrusel() {
             items.forEach(img => img.classList.remove("active"));
@@ -300,7 +303,7 @@
             if (index >= total) {
                 index = 0;
 
-                
+
                 track.style.transition = "none";
                 actualizarCarrusel();
 

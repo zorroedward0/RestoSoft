@@ -1,6 +1,7 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Vista/Administracion.Master" AutoEventWireup="true" CodeBehind="AdminPage.aspx.cs" Inherits="AppRestoSoft.Vista.AdminPage" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <link href="css\stylesAdminPage.css" rel="stylesheet" />
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <div class="layout-container">
@@ -14,11 +15,14 @@
                     </div>
 
                     <div class="sidebar-button">
-                        <asp:Button ID="Button1" runat="server" Text="Funcion1" CssClass="btn-custom" OnClick="btnModificarMenu_Click" />
+                        <asp:Button ID="btnMesas" runat="server" Text="Mesas" CssClass="btn-custom" OnClick="btnMesas_Click" />
                     </div>
 
                     <div class="sidebar-button">
-                        <asp:Button ID="Button2" runat="server" Text="Funcion2" CssClass="btn-custom" OnClick="btnModificarMenu_Click" />
+                        <asp:Button ID="btnAsistencia" runat="server" Text="Asistencia" CssClass="btn-custom" OnClick="btnAsistencia_Click" />
+                    </div>
+                    <div class="sidebar-button">
+                        <asp:Button ID="btnEnviarCocina" runat="server" Text="Asistencia" CssClass="btn-custom" OnClick="btnEnviarCocina_Click" />
                     </div>
 
                 </div>
