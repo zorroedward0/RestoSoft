@@ -130,6 +130,7 @@
     <Content Include="Vista\asistencia.aspx" />
     <Content Include="Vista\ConfirmacionPago.aspx" />
     <Content Include="Vista\css\styles.css" />
+    <Content Include="Vista\css\stylesAdminPage.css" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
     <Content Include="Vista\PedidoPlatos.aspx" />
     <Content Include="Vista\css\asistencia.css" />
@@ -143,6 +144,17 @@
     <Content Include="Vista\Imagenes\Mesas.png" />
     <Content Include="Vista\js\Crud-Menu.js" />
     <Content Include="Vista\MenuPlatos.aspx" />
+    <Content Include="Vista\Logo\entrada.jpg" />
+    <Content Include="Vista\Logo\foto.jpg" />
+    <Content Include="Vista\Logo\fotoFachada.jpg" />
+    <Content Include="Vista\Logo\Logo.jpg" />
+    <Content Include="Vista\Logo\prueba1.jpg" />
+    <Content Include="Vista\Logo\prueba2.jpg" />
+    <Content Include="Vista\Logo\prueba3.jpg" />
+    <Content Include="Vista\Logo\prueba4.jpg" />
+    <Content Include="Vista\Logo\prueba5.jpg" />
+    <Content Include="Vista\Logo\prueba6.jpg" />
+    <Content Include="Vista\Logo\salon.jpg" />
     <Content Include="Vista\PedidosMesas.aspx" />
     <Content Include="Vista\platos\ajiaco.jpg" />
     <Content Include="Vista\platos\cocido.jpg" />
@@ -150,10 +162,13 @@
     <Content Include="Vista\platos\mazamorra.jpg" />
     <Content Include="Vista\platos\NoImagen.png" />
     <Content Include="Vista\platos\paisa.jpg" />
+    <Content Include="Vista\platos\picada.jpg" />
     <Content Include="Vista\Principal.aspx" />
     <Content Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx" />
     <Content Include="Vista\pruebasbasPago\WebForm1.aspx" />
     <Content Include="Vista\TipoPagos.aspx" />
+    <Content Include="Vista\RegisEmpleado.aspx" />
+    <Content Include="Vista\RgEmpleado.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -166,6 +181,7 @@
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
     <Compile Include="Logica\ClAsistenciaL.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
+    <Compile Include="Logica\ClEmpleadoL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Datos\ClPedidoD.cs" />
     <Compile Include="Logica\ClPedidoL.cs" />
@@ -174,12 +190,14 @@
     <Compile Include="Modelo\ClAsistenciaM.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
     <Compile Include="Modelo\ClDetallePedido.cs" />
-    <Compile Include="Modelo\ClEmpleadoM.cs" />
+    <Compile Include="Modelo\ClEmpleado.cs" />
+    <Compile Include="Modelo\ClEmpleadoRol.cs" />
     <Compile Include="Modelo\ClMesa.cs" />
     <Compile Include="Modelo\ClPedido.cs" />
     <Compile Include="Modelo\ClPedidoCocina.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
+    <Compile Include="Modelo\ClRol.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Vista\Administracion.Master.cs">
@@ -266,6 +284,20 @@
     </Compile>
     <Compile Include="Vista\pruebasbasPago\WebForm1.aspx.designer.cs">
       <DependentUpon>WebForm1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\RegisEmpleado.aspx.cs">
+      <DependentUpon>RegisEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\RegisEmpleado.aspx.designer.cs">
+      <DependentUpon>RegisEmpleado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\RgEmpleado.aspx.cs">
+      <DependentUpon>RgEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\RgEmpleado.aspx.designer.cs">
+      <DependentUpon>RgEmpleado.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>

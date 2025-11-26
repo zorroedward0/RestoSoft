@@ -62,8 +62,8 @@
                 country: "co",
                 lang: "es",
                 external: "false",
-                response: "https://marcy-aerogenic-shanika.ngrok-free.dev/Vista/ConfirmacionPago.aspx",
-                confirmation: "https://marcy-aerogenic-shanika.ngrok-free.dev/Vista/ConfirmacionPago.aspx",
+                response: "https://unliterary-unwordably-denzel.ngrok-free.dev/Vista/ConfirmacionPago.aspx",
+                confirmation: "https://unliterary-unwordably-denzel.ngrok-free.dev/Vista/ConfirmacionPago.aspx",
                 extra1: document.getElementById("hfNumeroMesa").value, 
                 methodsDisable: ["SP"]
             });

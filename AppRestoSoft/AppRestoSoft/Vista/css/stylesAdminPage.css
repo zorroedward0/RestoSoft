@@ -1,0 +1,55 @@
+﻿/* Contenedor general */
+.layout-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background-color: #000; /* Fondo negro */
+    color: #fff;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-title {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Contenedor de botones */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Botones ASP.NET */
+.btn-custom {
+    width: 100%;
+    padding: 12px;
+    background-color: #1c1c1c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+    /* Hover */
+    .btn-custom:hover {
+        background-color: #333;
+    }
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
