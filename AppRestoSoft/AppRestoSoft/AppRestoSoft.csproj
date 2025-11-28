@@ -195,6 +195,7 @@
     <Content Include="Vista\css\stylesAdminPage.css" />
     <Content Include="Vista\css\stylesReservas.css" />
     <Content Include="Vista\Imagenes\MesaFav.png" />
+    <Content Include="Vista\InventarioInsumos.aspx" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
     <Content Include="Vista\OpcionesMesas.aspx" />
     <Content Include="Vista\PedidoPlatos.aspx" />
@@ -241,6 +242,9 @@
     <Compile Include="Datos\ClConexion.cs" />
     <Compile Include="Datos\ClClienteD.cs" />
     <Compile Include="Datos\ClEmpleadoD.cs" />
+    <Compile Include="Datos\ClInsumoD.cs" />
+    <Compile Include="Datos\ClInventarioD.cs" />
+    <Compile Include="Datos\ClInventarioDetalleD.cs" />
     <Compile Include="Datos\ClMesasD.cs" />
     <Compile Include="Datos\ClPedidoCosinaD.cs" />
     <Compile Include="Datos\ClPlatoD.cs" />
@@ -250,6 +254,8 @@
     <Compile Include="Logica\ClAsistenciaL.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClEmpleadoL.cs" />
+    <Compile Include="Logica\ClInsumoL.cs" />
+    <Compile Include="Logica\ClInventarioL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Datos\ClPedidoD.cs" />
     <Compile Include="Logica\ClPedidoL.cs" />
@@ -260,6 +266,9 @@
     <Compile Include="Modelo\ClDetallePedido.cs" />
     <Compile Include="Modelo\ClEmpleado.cs" />
     <Compile Include="Modelo\ClEmpleadoRol.cs" />
+    <Compile Include="Modelo\ClInsumo.cs" />
+    <Compile Include="Modelo\ClInventario.cs" />
+    <Compile Include="Modelo\ClInventarioDetalle.cs" />
     <Compile Include="Modelo\ClMesa.cs" />
     <Compile Include="Modelo\ClPedido.cs" />
     <Compile Include="Modelo\ClPedidoCocina.cs" />
@@ -267,6 +276,7 @@
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
     <Compile Include="Modelo\ClReserva.cs" />
+    <Compile Include="Modelo\ClProovedor.cs" />
     <Compile Include="Modelo\ClRol.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -324,6 +334,13 @@
     </Compile>
     <Compile Include="Vista\OpcionesMesas.aspx.designer.cs">
       <DependentUpon>OpcionesMesas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\InventarioInsumos.aspx.cs">
+      <DependentUpon>InventarioInsumos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\InventarioInsumos.aspx.designer.cs">
+      <DependentUpon>InventarioInsumos.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\TipoPagos.aspx.cs">
       <DependentUpon>TipoPagos.aspx</DependentUpon>
