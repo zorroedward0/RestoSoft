@@ -131,6 +131,7 @@
     <Content Include="Vista\ConfirmacionPago.aspx" />
     <Content Include="Vista\css\styles.css" />
     <Content Include="Vista\css\stylesAdminPage.css" />
+    <Content Include="Vista\InventarioInsumos.aspx" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
     <Content Include="Vista\PedidoPlatos.aspx" />
     <Content Include="Vista\css\asistencia.css" />
@@ -176,12 +177,17 @@
     <Compile Include="Datos\ClConexion.cs" />
     <Compile Include="Datos\ClClienteD.cs" />
     <Compile Include="Datos\ClEmpleadoD.cs" />
+    <Compile Include="Datos\ClInsumoD.cs" />
+    <Compile Include="Datos\ClInventarioD.cs" />
+    <Compile Include="Datos\ClInventarioDetalleD.cs" />
     <Compile Include="Datos\ClMesasD.cs" />
     <Compile Include="Datos\ClPlatoD.cs" />
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
     <Compile Include="Logica\ClAsistenciaL.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClEmpleadoL.cs" />
+    <Compile Include="Logica\ClInsumoL.cs" />
+    <Compile Include="Logica\ClInventarioL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Datos\ClPedidoD.cs" />
     <Compile Include="Logica\ClPedidoL.cs" />
@@ -192,11 +198,15 @@
     <Compile Include="Modelo\ClDetallePedido.cs" />
     <Compile Include="Modelo\ClEmpleado.cs" />
     <Compile Include="Modelo\ClEmpleadoRol.cs" />
+    <Compile Include="Modelo\ClInsumo.cs" />
+    <Compile Include="Modelo\ClInventario.cs" />
+    <Compile Include="Modelo\ClInventarioDetalle.cs" />
     <Compile Include="Modelo\ClMesa.cs" />
     <Compile Include="Modelo\ClPedido.cs" />
     <Compile Include="Modelo\ClPedidoCocina.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
+    <Compile Include="Modelo\ClProovedor.cs" />
     <Compile Include="Modelo\ClRol.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -227,6 +237,13 @@
     </Compile>
     <Compile Include="Vista\ConfirmacionPago.aspx.designer.cs">
       <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\InventarioInsumos.aspx.cs">
+      <DependentUpon>InventarioInsumos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\InventarioInsumos.aspx.designer.cs">
+      <DependentUpon>InventarioInsumos.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\TipoPagos.aspx.cs">
       <DependentUpon>TipoPagos.aspx</DependentUpon>
