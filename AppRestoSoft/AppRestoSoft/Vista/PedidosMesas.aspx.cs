@@ -56,12 +56,12 @@ namespace AppRestoSoft.Vista
         }
         protected void Click_btnEstado(object sender, EventArgs e)
         {
-            Button btnEstado = (Button)sender;
+            Button btnSeleccinar = (Button)sender;
 
             ClMesasD oMesas = new ClMesasD();
             ClMesa oEstado = new ClMesa();
 
-            int numeroMesa = int.Parse(btnEstado.CommandArgument);
+            int numeroMesa = int.Parse(btnSeleccinar.CommandArgument);
             oEstado.numeroMesa = numeroMesa;
             oEstado.estado = 0;
 
