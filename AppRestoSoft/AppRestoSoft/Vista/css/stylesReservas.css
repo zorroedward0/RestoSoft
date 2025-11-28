@@ -1,0 +1,96 @@
+﻿
+
+
+/* Centrado total */
+.page-reserva-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px; /* evita que choque en móviles */
+}
+
+/* Card principal */
+.card-page-reserva {
+    width: 100%;
+    max-width: 500px; /* tamaño medio */
+    padding: 25px;
+    border-radius: 18px;
+    background-color: #111; /* negro más elegante */
+    color: #fff;
+}
+
+/* Títulos */
+.title-page-reserva {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.text-page-reserva {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Inputs */
+.input-reserva {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #1a1a1a;
+    color: #fff;
+    outline: none;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    opacity: 1;
+}
+
+/* Cards de mesas */
+.mesa-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.mesa-img {
+    height: 120px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.div-card-body {
+    padding: 10px;
+    background-color: aliceblue
+}
+
+/* Botón reservar */
+.btn-page-reserva {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+}
+
+    .btn-page-reserva:hover {
+        background-color: #218838;
+    }
+
+.btn-selecionar-reserva {
+    background-color: #111;
+    color: #fff;
+}
+
+    .btn-selecionar-reserva:hover {
+        background-color: #fff;
+        color: #111;
+    }

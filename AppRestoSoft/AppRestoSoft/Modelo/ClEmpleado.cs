@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+
+namespace asistenciaN.Modelo
+{
+    public class ClEmpleado
+    {
+        public int idEmpleado { get; set; }
+        public string nombre { get; set; }
+        public string apellido { get; set; }
+        public string documento { get; set; }
+        public string telefono { get; set; }
+        public string email { get; set; }
+        public string contraseña { get; set; }
+        public string estado { get; set; }
+        public string foto { get; set; }
+        public int idRol {  get; set; }
+    }
+}

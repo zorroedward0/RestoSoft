@@ -1,4 +1,5 @@
 ﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
 using Newtonsoft.Json;
 using System;
@@ -133,6 +134,10 @@ namespace AppRestoSoft.Vista
 
                 oEstado.numeroMesa = numeroMesa;
                 oEstado.estado = 1;
+
+                ClPedidoD oPedidoD = new ClPedidoD();
+
+                oPedidoD.MtCambiarEstadoPedidoPorMesa(numeroMesa, 6);
 
                 oMesas.MtEstadoMesas(oEstado);
             }

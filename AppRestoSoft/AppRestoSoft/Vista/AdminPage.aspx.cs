@@ -18,5 +18,21 @@ namespace AppRestoSoft.Vista
         {
             Response.Redirect("MenuPlatos.aspx");
         }
+
+        protected void btnMesas_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("PedidosMesas.aspx");
+
+        }
+
+        protected void btnAsistencia_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("asistencia.aspx");
+        }
+
+        protected void btnEnviarCocina_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("/Vista/pruebasbasPago/WebForm1.aspx");
+        }
     }
 }

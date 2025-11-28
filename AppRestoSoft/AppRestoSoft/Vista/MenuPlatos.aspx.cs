@@ -48,13 +48,13 @@ namespace AppRestoSoft.Vista
 
             string imagenUrl = hfImagen.Value ?? string.Empty;
 
-            if (fuImagenNuevaC.HasFile)
+            if (fuImagenNueva.HasFile)
             {
-                var file = fuImagenNuevaC.PostedFile;
+                var file = fuImagenNueva.PostedFile;
                 string fileName = System.IO.Path.GetFileName(file.FileName);
                 string savePath = Server.MapPath("uploads/" + fileName);
 
-                int tam = fuImagenNuevaC.PostedFile.ContentLength;
+                int tam = fuImagenNueva.PostedFile.ContentLength;
                 int limite = 5000000;
 
                 if (tam > limite)

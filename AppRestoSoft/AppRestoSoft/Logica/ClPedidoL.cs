@@ -11,6 +11,14 @@ namespace AppRestoSoft.Logica
     {
         ClPedidoD datos = new ClPedidoD();
 
+
+
+            return datos.CrearPedido(numeroMesa, observaciones);
+        }
+        public void InsertarDetalle(int idPedido, int idPlato, int cantidad)
+        {
+            datos.InsertarDetalle(idPedido, idPlato, cantidad);
+        }
         public List<ClPedidoCocina> ListarCocina()
         {
             return datos.ListarCocina();
