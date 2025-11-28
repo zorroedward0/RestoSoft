@@ -74,7 +74,6 @@ C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Syste
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Numerics.Vectors.dll
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Runtime.CompilerServices.Unsafe.dll
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Threading.Tasks.Extensions.dll
-C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.ValueTuple.dll
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.Bcl.AsyncInterfaces.xml
@@ -91,7 +90,6 @@ C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Syste
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Numerics.Vectors.xml
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Runtime.CompilerServices.Unsafe.xml
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Threading.Tasks.Extensions.xml
-C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.ValueTuple.xml
 C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.csproj.AssemblyReference.cache
 C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.csproj.CoreCompileInputs.cache
 C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.dll
@@ -472,3 +470,26 @@ C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newto
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\MessagePack.Annotations.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\MessagePack.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Protocols.MessagePack.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Features.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Collections.Immutable.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.IO.Pipelines.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Text.Encodings.Web.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Text.Json.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\MessagePack.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\MessagePack.Annotations.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Connections.Abstractions.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Common.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Protocols.MessagePack.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Features.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.pdb
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Collections.Immutable.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.IO.Pipelines.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Text.Encodings.Web.xml
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\System.Text.Json.xml

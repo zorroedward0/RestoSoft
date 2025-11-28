@@ -17,6 +17,7 @@
                                 <asp:Label ID="lblEstado" runat="server" Text=""></asp:Label>
                                 <p class="card-text">Capacidad:<%# Eval("capacidad") %></p>
                                 <asp:Button ID="btnEstado" class="btn btn-success" runat="server" Text="Seleccionar" OnClick="Click_btnEstado" CommandArgument='<%# Eval("numeroMesa") %>' />
+                                <asp:Button ID="btnExtra" class="btn btn-secondary mt-2" runat="server" Text="Opciones Mesa" OnClick="btnExtra_Click" CommandArgument='<%# Eval("numeroMesa") %>' />
                             </div>
                         </div>
                     </div>
