@@ -48,5 +48,6 @@ namespace AppRestoSoft.Datos
             cmd.ExecuteNonQuery();
             oConex.MtCerrarConexion();
         }
+
     }
 }

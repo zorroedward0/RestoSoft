@@ -49,9 +49,14 @@
                             <asp:Button ID="btnSesion" runat="server" Text="Cerrar Sesión" CssClass="text-dark dropdown-item" OnClick="btnSesion_Click" />
                         </ul>
                     </div>
-                    <button class="btn rounded text-dark" style="background-color: #e0e0e0;" type="button">
-                        Reserva    
-                        <img src="Imagenes/Mesa.png" alt="Mesa" style="width: 24px; height: 24px; margin-right: 5px;" /></button>
+                   <button runat="server" id="btnReserva" onserverclick="btnReserva_Click"
+        class="btn rounded text-dark" style="background-color: #e0e0e0;" type="button">
+    Reserva
+    <img src="Imagenes/Mesa.png" alt="Mesa" style="width: 24px; height: 24px; margin-right: 5px;" />
+</button>
+
+         
+
                 </div>
                 <div>
                     <asp:Button ID="pageAdmin" runat="server" Text="Menu platos" CssClass="btn btn-success" OnClick="pageAdmin_Click" />
