@@ -51,7 +51,7 @@ namespace AppRestoSoft.Vista.pruebabasPago
 
         protected void btnInforme_Click(object sender, EventArgs e)
         {
-            Response.Redirect("Vista/Cosina/Reporte.aspx");
+            Response.Redirect("Reporte.aspx");
         }
     }
 
