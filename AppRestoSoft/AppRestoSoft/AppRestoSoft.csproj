@@ -131,6 +131,8 @@
     <Content Include="Vista\ConfirmacionPago.aspx" />
     <Content Include="Vista\css\styles.css" />
     <Content Include="Vista\css\stylesAdminPage.css" />
+    <Content Include="Vista\css\stylesReservas.css" />
+    <Content Include="Vista\Imagenes\MesaFav.png" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
     <Content Include="Vista\PedidoPlatos.aspx" />
     <Content Include="Vista\css\asistencia.css" />
@@ -166,6 +168,7 @@
     <Content Include="Vista\Principal.aspx" />
     <Content Include="Vista\pruebasbasPago\PlatoVistaCosina.aspx" />
     <Content Include="Vista\pruebasbasPago\WebForm1.aspx" />
+    <Content Include="Vista\ReservacionMesas.aspx" />
     <Content Include="Vista\TipoPagos.aspx" />
     <Content Include="Vista\RegisEmpleado.aspx" />
     <Content Include="Vista\RgEmpleado.aspx" />
@@ -179,6 +182,7 @@
     <Compile Include="Datos\ClMesasD.cs" />
     <Compile Include="Datos\ClPlatoD.cs" />
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
+    <Compile Include="Datos\ClReservaD.cs" />
     <Compile Include="Logica\ClAsistenciaL.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClEmpleadoL.cs" />
@@ -197,6 +201,7 @@
     <Compile Include="Modelo\ClPedidoCocina.cs" />
     <Compile Include="Modelo\ClPlato.cs" />
     <Compile Include="Modelo\ClPlatoCategoria.cs" />
+    <Compile Include="Modelo\ClReserva.cs" />
     <Compile Include="Modelo\ClRol.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -227,6 +232,13 @@
     </Compile>
     <Compile Include="Vista\ConfirmacionPago.aspx.designer.cs">
       <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\ReservacionMesas.aspx.cs">
+      <DependentUpon>ReservacionMesas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\ReservacionMesas.aspx.designer.cs">
+      <DependentUpon>ReservacionMesas.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\TipoPagos.aspx.cs">
       <DependentUpon>TipoPagos.aspx</DependentUpon>
