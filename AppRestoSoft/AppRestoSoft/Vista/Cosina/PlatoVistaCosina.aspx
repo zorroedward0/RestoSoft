@@ -39,23 +39,23 @@
             border-radius: 10px;
         }
 
-        .gridview th {
-            background: #333;
-            color: #fff;
-            padding: 12px;
-            font-size: 15px;
-        }
+            .gridview th {
+                background: #333;
+                color: #fff;
+                padding: 12px;
+                font-size: 15px;
+            }
 
-        .gridview td {
-            background: #fafafa;
-            padding: 10px;
-            text-align: center;
-            border-bottom: 1px solid #ddd;
-        }
+            .gridview td {
+                background: #fafafa;
+                padding: 10px;
+                text-align: center;
+                border-bottom: 1px solid #ddd;
+            }
 
-        .gridview tr:hover td {
-            background: #f0f0f0;
-        }
+            .gridview tr:hover td {
+                background: #f0f0f0;
+            }
 
         /* --- BOTONES --- */
         .btn-warning, .btn-success {
@@ -73,76 +73,50 @@
             background: #f0ad4e;
         }
 
-        .btn-warning:hover {
-            background: #ed9c28;
-        }
+            .btn-warning:hover {
+                background: #ed9c28;
+            }
 
         .btn-success {
             background: #5cb85c;
         }
 
-        .btn-success:hover {
-            background: #449d44;
-        }
+            .btn-success:hover {
+                background: #449d44;
+            }
     </style>
 
 </head>
 <body>
-
     <form id="form1" runat="server">
-
         <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
-
         <div class="contenedor">
-
             <asp:UpdatePanel ID="upCocina" runat="server">
                 <ContentTemplate>
-
                     <h2>Pedidos en Cocina</h2>
-
-                    <asp:GridView 
-                        ID="gvCocina" 
-                        runat="server" 
-                        AutoGenerateColumns="false" 
-                        CssClass="gridview"
+                    <asp:GridView ID="gvCocina" runat="server" AutoGenerateColumns="False"
                         OnRowCommand="gvCocina_RowCommand">
 
                         <Columns>
 
                             <asp:BoundField DataField="Mesa" HeaderText="Mesa" />
                             <asp:BoundField DataField="Plato" HeaderText="Plato" />
-                            <asp:BoundField DataField="Cantidad" HeaderText="Cantidad" />
+                            <asp:BoundField DataField="Observaciones" HeaderText="Cant." />
                             <asp:BoundField DataField="Estado" HeaderText="Estado" />
 
-                            <asp:TemplateField HeaderText="Acción">
+                            <asp:TemplateField HeaderText="Acciones">
                                 <ItemTemplate>
-
-                                    <asp:Button runat="server" Text="Preparar"
-                                        CommandName="Preparar"
-                                        CommandArgument='<%# Eval("idDetallePedido") %>'
-                                        CssClass="btn-warning" />
-
-                                    <asp:Button runat="server" Text="Listo"
-                                        CommandName="Listo"
-                                        CommandArgument='<%# Eval("idDetallePedido") %>'
-                                        CssClass="btn-success" />
-
+                                    <asp:Button ID="btnPreparar" runat="server" Text="Preparar" CommandName="Preparar" CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-warning" OnClick="btnPreparar_Click"/>
+                                    <asp:Button ID="btnListo" runat="server" Text="Listo" CommandName="Listo" CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-success" />
+                                    <asp:Button ID="btnInforme" runat="server" Text="Preparar" CommandName="Preparar"
+    CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-warning" OnClick="btnInforme_Click" />
                                 </ItemTemplate>
                             </asp:TemplateField>
-
                         </Columns>
-
                     </asp:GridView>
-
-                    <asp:Timer ID="tmActualizar" runat="server"
-                        Interval="5000"
-                        OnTick="tmActualizar_Tick" />
-
                 </ContentTemplate>
             </asp:UpdatePanel>
-
         </div>
-
     </form>
 </body>
 </html>

@@ -10,7 +10,7 @@ namespace AppRestoSoft.Modelo
         public int idDetallePedido { get; set; }
         public string Mesa { get; set; }
         public string Plato { get; set; }
-        public int Cantidad { get; set; }
+        public string Observaciones { get; set; }
         public string Estado { get; set; }
     }
 }

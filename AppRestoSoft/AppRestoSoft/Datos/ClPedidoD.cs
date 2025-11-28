@@ -20,18 +20,22 @@ namespace AppRestoSoft.Logica
 
             string sql = @"
         SELECT 
-    M.numeroMesa AS Mesa,
-    P.nombrePlato AS Plato,
-    DP.cantidad AS Cantidad,
-    DP.estado AS Estado,
-    DP.idDetallePedido AS idDetallePedido
-FROM detallePedido DP
-INNER JOIN pedido PE ON DP.idPedido = PE.idPedido
-INNER JOIN pedidoMesa PM ON PM.idPedido = PE.idPedido
-INNER JOIN mesa M ON M.idMesa = PM.idMesa
-INNER JOIN plato P ON DP.idPlato = P.idPlato
-WHERE DP.estado IN ('PENDIENTE', 'PREPARANDO')
-ORDER BY M.idMesa, DP.idDetallePedido";
+    m.numeroMesa AS Mesa,
+    pl.nombrePlato AS Plato,
+    p.observaciones AS Observaciones, 
+    ep.estadoPedido AS Estado
+FROM pedido p
+INNER JOIN pedidoMesa pm 
+    ON pm.idPedido = p.idPedido
+INNER JOIN mesa m 
+    ON m.idMesa = pm.idMesa
+INNER JOIN detallePedido dp 
+    ON dp.idPedido = p.idPedido
+INNER JOIN plato pl 
+    ON pl.idPlato = dp.idPlato
+INNER JOIN estadoPedido ep 
+    ON ep.idEstadoPedido = p.idEstadoPedido
+ORDER BY m.numeroMesa, p.idPedido";
 
             SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             SqlDataReader dr = cmd.ExecuteReader();
@@ -42,7 +46,7 @@ ORDER BY M.idMesa, DP.idDetallePedido";
                 {
                     Mesa = dr.IsDBNull(0) ? "" : dr.GetInt32(0).ToString(),
                     Plato = dr.IsDBNull(1) ? "" : dr.GetString(1),
-                    Cantidad = dr.IsDBNull(2) ? 0 : dr.GetInt32(2),
+                    Observaciones = dr["Observaciones"] == DBNull.Value ? "" : dr["Observaciones"].ToString(),
                     Estado = dr.IsDBNull(3) ? "PENDIENTE" : dr.GetString(3),
                     idDetallePedido = dr.IsDBNull(4) ? 0 : dr.GetInt32(4)
                 });
