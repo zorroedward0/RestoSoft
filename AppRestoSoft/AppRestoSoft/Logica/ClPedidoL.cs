@@ -9,11 +9,10 @@ namespace AppRestoSoft.Logica
 {
     public class ClPedidoL
     {
-
         ClPedidoD datos = new ClPedidoD();
 
-        public int CrearPedido(int numeroMesa, string observaciones)
-        {
+
+
             return datos.CrearPedido(numeroMesa, observaciones);
         }
         public void InsertarDetalle(int idPedido, int idPlato, int cantidad)
@@ -24,9 +23,12 @@ namespace AppRestoSoft.Logica
         {
             return datos.ListarCocina();
         }
+
         public bool CambiarEstadoDetalle(int idDetalle, string estado)
         {
             return datos.CambiarEstadoDetalle(idDetalle, estado);
         }
+
+        
     }
 }

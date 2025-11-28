@@ -12,6 +12,7 @@ namespace AppRestoSoft.Modelo
         public string observaciones { get; set; }
         public int idEmpleado { get; set; }
         public int idCliente { get; set; }
+        public int idEstadoPedido { get; set; }
         public List<ClDetallePedido> Detalles { get; set; }
 
     }

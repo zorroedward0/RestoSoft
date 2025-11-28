@@ -12,6 +12,9 @@ namespace AppRestoSoft.Vista
 {
     public partial class Principal : System.Web.UI.Page
     {
+        public int idUsuario = 0;
+        public string nombreUsuarioQ = "";
+        public string apellidoUsuarioQ = "";
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
@@ -19,7 +22,6 @@ namespace AppRestoSoft.Vista
 
                 if (Session["UsuarioLogueado"] != null)
                 {
-
                 }
                 else
                 {
@@ -27,6 +29,15 @@ namespace AppRestoSoft.Vista
                 }
 
                 CargarPlatos();
+            }
+
+            if (Session["UsuarioLogueado"] != null)
+            {
+
+                idUsuario = (int)HttpContext.Current.Session["idUsuario"];
+                nombreUsuarioQ = HttpContext.Current.Session["nombre"].ToString();
+                apellidoUsuarioQ = HttpContext.Current.Session["apellido"].ToString();
+
             }
         }
 
@@ -128,6 +139,37 @@ namespace AppRestoSoft.Vista
         protected void pageAdmin_Click(object sender, EventArgs e)
         {
             Response.Redirect("AdminPage.aspx");
+        }
+
+        protected void btnReserva_Click(object sender, EventArgs e)
+        {
+            if (idUsuario == 0 || nombreUsuarioQ == "" || apellidoUsuarioQ == "")
+            {
+                string scriptLogin = @"
+Swal.fire({
+    title: 'Inicia sesión',
+    text: 'Debes iniciar sesión para hacer una reserva.',
+    icon: 'warning',
+    confirmButtonText: 'Ir al login',
+    didOpen: (popup) => {
+        popup.style.borderStyle = 'solid';
+        popup.style.borderColor = '#000000';
+        popup.style.borderWidth = '3px';
+        popup.style.borderRadius = '50px';
+        popup.style.boxShadow = '0 0 15px rgba(0,0,0,0.3)';
+    }
+}).then(() => {
+    var Login = new bootstrap.Modal(document.getElementById('Login'));
+    Login.show();
+});";
+
+                ScriptManager.RegisterStartupScript(this, GetType(), "abrirLoginModal", scriptLogin, true);
+            }
+            else
+            {
+                Response.Redirect("ReservacionMesas.aspx?idUsuario=" + idUsuario + "&nombreUsuario=" + nombreUsuarioQ + "&apellidoUsuario=" + apellidoUsuarioQ);
+            }
+
         }
     }
     }

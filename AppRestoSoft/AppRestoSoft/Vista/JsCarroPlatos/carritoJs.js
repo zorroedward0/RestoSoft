@@ -55,6 +55,7 @@ function mostrarCarrito() {
         `;
 
         let total = 0;
+
         carrito.forEach(p => {
             const subtotal = p.precio * p.cantidad;
             total += subtotal;
@@ -64,12 +65,25 @@ function mostrarCarrito() {
                     <td><img src="${p.imagen}" width="60" /></td>
                     <td>${p.nombre}</td>
                     <td>$${p.precio.toFixed(2)}</td>
+
                     <td>
                         <button class="btn btn-sm btn-outline-light" onclick="cambiarCantidad('${p.id}', -1)">-</button>
+
                         <span class="mx-2">${p.cantidad}</span>
+
                         <button class="btn btn-sm btn-outline-light" onclick="cambiarCantidad('${p.id}', 1)">+</button>
+
+                       
+                        <input type="hidden" name="id_${p.id}" value="${p.id}">
+                        <input type="hidden" name="nombre_${p.id}" value="${p.nombre}">
+                        <input type="hidden" name="precio_${p.id}" value="${p.precio}">
+                        <input type="hidden" name="cantidad_${p.id}" value="${p.cantidad}">
+                        <input type="hidden" name="subtotal_${p.id}" value="${subtotal}">
+                        <input type="hidden" name="imagen_${p.id}" value="${p.imagen}">
                     </td>
+
                     <td>$${subtotal.toFixed(2)}</td>
+
                     <td>
                         <button class="btn btn-sm btn-danger" onclick="eliminarDelCarrito('${p.id}')">X</button>
                     </td>
@@ -86,12 +100,16 @@ function mostrarCarrito() {
 
     document.getElementById("listaCarrito").innerHTML = html;
 }
+
+
+
 function cambiarCantidad(id, delta) {
     let carrito = obtenerCarrito();
     let producto = carrito.find(p => p.id === id);
     if (!producto) return;
 
     producto.cantidad += delta;
+
     if (producto.cantidad <= 0) {
         carrito = carrito.filter(p => p.id !== id);
     }
@@ -99,6 +117,12 @@ function cambiarCantidad(id, delta) {
     guardarCarrito(carrito);
     actualizarContador();
     mostrarCarrito();
+
+
+    const inputCantidad = document.querySelector(`input[name="cantidad_${id}"]`);
+    if (inputCantidad) {
+        inputCantidad.value = producto.cantidad;
+    }
 }
 
 function eliminarDelCarrito(id) {

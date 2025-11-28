@@ -472,5 +472,5 @@ C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newto
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
-C:\Users\Asus\Desktop\Git Proyecto RESTOSOFT\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
-C:\Users\Asus\Desktop\Git Proyecto RESTOSOFT\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml

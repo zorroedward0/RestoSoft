@@ -1,4 +1,5 @@
 ﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
 using System;
 using System.Collections.Generic;
@@ -72,21 +73,54 @@ namespace AppRestoSoft.Vista
 
         }
 
-        protected void btnPagar_Click(object sender, EventArgs e)
+        protected void btnGenerarPedido_Click(object sender, EventArgs e)
         {
 
             string totalP = valorTotalCarrito.Text;
             string valorLimpio = totalP.Replace(".", "");
 
-            Random rnd = new Random();
-            int n = 3;
-            int min = (int)Math.Pow(10, n - 1);
-            int max = (int)Math.Pow(10, n);
-            int numero = rnd.Next(min, max);
+            int idEmpleado = 1;
+            int idCliente = 1;
+
+            ClPedidoD oPedidoD = new ClPedidoD();
+
+            int idPedido = oPedidoD.CrearPedido(idEmpleado, idCliente);
 
 
-            Response.Redirect("TipoPagos.aspx?total=" + totalP + "&idCliente="+ "&mesa=" + hfNumeroMesa.Value);
+            if (idPedido > 0)
+            {
+                ClMesasD oMesasD = new ClMesasD();
 
+                int numeroMesa = int.Parse(hfNumeroMesa.Value);
+                List<ClMesa> mesas = oMesasD.MtInfoEstadoMesas(numeroMesa);
+
+                ClMesa mesa = mesas.FirstOrDefault();
+
+                int idMesa = mesa.idMesa;
+
+
+                oPedidoD.CrearPedidoMesa(idMesa, idPedido);
+
+
+                foreach (string key in Request.Form.Keys)
+                {
+                    if (key.StartsWith("id_"))
+                    {
+                        int idPlato = int.Parse(Request.Form[key]);
+                        int cantidad = int.Parse(Request.Form["cantidad_" + idPlato]);
+                        string nombre = Request.Form["nombre_" + idPlato];
+                        string precio = Request.Form["precio_" + idPlato];
+                        string subtotal = Request.Form["subtotal_" + idPlato];
+
+                        oPedidoD.CrearDetallePedido(idPedido, idPlato, cantidad);
+                    }
+                }
+
+            }
+            else
+            {
+                
+            }
 
 
 
