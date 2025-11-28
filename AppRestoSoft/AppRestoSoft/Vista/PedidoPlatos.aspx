@@ -87,7 +87,7 @@
                     <asp:TextBox ID="valorTotalCarrito" runat="server"  name="valorTotalCarrito" ClientIDMode="Static" Style="display: none"></asp:TextBox>
 
                     <div class="text-end mt-3">
-                        <asp:Button ID="btnPagar" runat="server" Text="Pagar" CssClass="btn btn-success" OnClick="btnPagar_Click" />
+                        <asp:Button ID="btnGenerarPedido" runat="server" Text="GenerarPedido" CssClass="btn btn-success" OnClick="btnGenerarPedido_Click" />
                     </div>
                     <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
                 </div>
@@ -95,7 +95,7 @@
         </div>
     </div>
 
-    <asp:Button ID="btnDisponible" class="btn btn-dark text-white" runat="server" Text="Disponible" OnClick="Click_btnDisponible" />
+    <asp:Button ID="btnDisponible" class="btn btn-dark text-white" runat="server" Text="Cancelar" OnClick="Click_btnDisponible" />
     <asp:HiddenField ID="hfNumeroMesa" runat="server" />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="JsCarroPlatos/carritoJs.js"></script>

@@ -70,5 +70,11 @@ namespace AppRestoSoft.Vista
             cargarMesas();
         }
 
+        protected void btnExtra_Click(object sender, EventArgs e)
+        {
+            Button btnEstado = (Button)sender;
+            int numeroMesa = int.Parse(btnEstado.CommandArgument);
+            Response.Redirect("OpcionesMesas.aspx?mesa=" + numeroMesa); 
+        }
     }
 }

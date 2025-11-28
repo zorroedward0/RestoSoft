@@ -67,14 +67,11 @@ namespace AppRestoSoft.Vista
 
             ClPedidoD pedidoD = new ClPedidoD();
 
-            int idPedido = pedidoD.CrearPedido(
-                int.Parse(ddlMesa.SelectedValue),
-                txtObs.Text
-            );
+
 
             foreach (var item in listaTemporal)
             {
-                pedidoD.InsertarDetalle(idPedido, item.idPlato, item.cantidad);
+
             }
 
             ClMesasD mesas = new ClMesasD();

@@ -77,7 +77,7 @@
 }
 
 .cardItem {
-    flex: 0 1 180px; /* ancho fijo para las cards */
+    flex: 0 1 180px;
 }
 
 .tamañoCard {
@@ -91,4 +91,51 @@
     height: 130px;
     object-fit: cover;
     border-radius: 8px;
+}
+
+
+.mesa-card {
+    background: #121212;
+    border: 1px solid #2d2d2d;
+    transition: transform 0.2s ease-in-out;
+}
+
+    .mesa-card:hover {
+        transform: scale(1.01);
+    }
+
+.table-gradient {
+    background: linear-gradient(90deg, #222, #444);
+    color: #fff;
+}
+
+.estado-pill {
+    font-size: 15px;
+    padding: 7px 14px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.mesa-btn {
+    min-width: 180px;
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: 14px !important;
+    font-weight: 600;
+    transition: 0.2s ease-in-out;
+}
+
+    .mesa-btn:hover {
+        transform: scale(1.08);
+    }
+
+@media (max-width: 500px) {
+    .mesa-btn {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+.mesa-titulo {
+    color: #fff !important;
 }
