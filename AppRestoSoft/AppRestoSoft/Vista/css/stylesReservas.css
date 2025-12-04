@@ -69,6 +69,10 @@ input[type="time"]::-webkit-calendar-picker-indicator {
     padding: 10px;
     background-color: aliceblue
 }
+.body-card-reserva {
+    padding: 10px;
+    background-color: darkkhaki
+}
 
 /* Botón reservar */
 .btn-page-reserva {

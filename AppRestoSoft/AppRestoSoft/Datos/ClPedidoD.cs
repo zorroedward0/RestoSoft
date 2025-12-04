@@ -48,7 +48,6 @@ ORDER BY m.numeroMesa, p.idPedido";
                     Plato = dr.IsDBNull(1) ? "" : dr.GetString(1),
                     Observaciones = dr["Observaciones"] == DBNull.Value ? "" : dr["Observaciones"].ToString(),
                     Estado = dr.IsDBNull(3) ? "PENDIENTE" : dr.GetString(3),
-                    idDetallePedido = dr.IsDBNull(4) ? 0 : dr.GetInt32(4)
                 });
             }
 
