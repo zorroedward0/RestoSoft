@@ -68,6 +68,38 @@
         <asp:HiddenField ID="hfMesaSeleccionada" runat="server" />
         <asp:HiddenField ID="hfIdusuario" runat="server" />
 
+
+        <div class="page-reserva-container">
+     <div class="card-page-reserva card bg-dark text-white shadow-lg">
+
+         <asp:Panel ID="Panel1" runat="server" CssClass="reserva">
+             <div class="row g-3 justify-content-center">
+                   <h3>Mis Reservas</h3>
+                 <asp:Repeater ID="rptReservas" runat="server">
+                     <ItemTemplate>
+                         <div class="col-6 col-md-4">
+                             <div class="card mesa-card shadow-sm">
+                               
+                                 <img src='imagenes\Mesas.png'
+                                     class="card-img-top mesa-img" />
+
+                                 <div class="div-card-body body-card-reserva text-center">
+                                     <strong>Fecha:</strong> <%# Eval("fecha", "{0:yyyy-MM-dd}") %><br />
+                                     <strong>Hora:</strong> <%# Eval("hora") %><br />
+                                     <strong>Mesa:</strong> <%# Eval("idMesa") %><br />
+
+                                 </div>
+
+                             </div>
+                         </div>
+                     </ItemTemplate>
+                 </asp:Repeater>
+             </div>
+         </asp:Panel>
+     </div>
+ </div>
+
+            <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
          <script>
              function setMesaSeleccionada(btn) {
                  var idMesa = btn.getAttribute("data-id");

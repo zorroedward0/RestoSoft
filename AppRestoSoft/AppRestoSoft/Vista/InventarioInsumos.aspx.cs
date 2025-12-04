@@ -30,66 +30,8 @@ namespace gestionInventario.Vista
             rptInsumos.DataBind();
         }
 
-        /* ============================================================
-         *                 BOTÓN CONFIRMAR ENTRADA
-         * ============================================================ */
-        protected void btnConfirmarEntrada_Click(object sender, EventArgs e)
-        {
-            int idInsumo = 0;
-            int.TryParse(hfIdInsumoEntrada.Value, out idInsumo);
-
-            int cantidad = 0;
-            int.TryParse(txtCantidadEntrada.Text, out cantidad);
-
-            int proveedor = Convert.ToInt32(txtProveedorEntrada.Text ?? string.Empty);
-
-            if (idInsumo == 0 || cantidad <= 0)
-            {
-                return;
-            }
-
-            ClInsumo mov = new ClInsumo();
-            mov.idInsumo = idInsumo;
-            mov.cantidadActual = cantidad;
-            mov.idProovedor = proveedor;
-
-            ClInsumoL obj = new ClInsumoL();
-            obj.MtRegistrarInsumoL(mov);
-
-            CargarInsumos();
-        }
 
 
-        /* ============================================================
-         *                 BOTÓN CONFIRMAR SALIDA
-         * ============================================================ */
-        protected void btnConfirmarSalida_Click(object sender, EventArgs e)
-        {
-            int idInsumo = 0;
-            int.TryParse(hfIdInsumoSalida.Value, out idInsumo);
-
-            int cantidad = 0;
-            int.TryParse(txtCantidadSalida.Text, out cantidad);
-
-            if (idInsumo == 0 || cantidad <= 0)
-            {
-                return;
-            }
-
-            ClInsumo mov = new ClInsumo();
-            mov.idInsumo = idInsumo;
-            mov.cantidadActual = cantidad;
-
-            ClInsumoL obj = new ClInsumoL();
-            obj.MtEditarInsumoL(mov);
-
-            CargarInsumos();
-        }
-
-
-        /* ============================================================
-         *                 BOTÓN CONFIRMAR AJUSTE
-         * ============================================================ */
         protected void btnConfirmarAjuste_Click(object sender, EventArgs e)
         {
             int idInsumo = 0;

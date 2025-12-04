@@ -25,7 +25,7 @@
                         <asp:Button ID="btnEnviarCocina" runat="server" Text="Listado Cocina" CssClass="btn-custom" OnClick="btnEnviarCocina_Click" />
                     </div>
                     <div class="sidebar-button">
-                        <asp:Button ID="btnInventario" runat="server" Text="inventario" CssClass="btn-custom" OnClick="btnEnviarInventario_Click" />
+                        <asp:Button ID="btnEnviarInventario" runat="server" Text="inventario" CssClass="btn-custom" OnClick="btnEnviarInventario_Click" />
                     </div>
 
                 </div>

@@ -86,7 +86,7 @@
                 <asp:TextBox ID="txtCantidadEntrada" runat="server" CssClass="form-control" TextMode="Number"></asp:TextBox>
             </div>
             <div class="modal-footer">
-                <asp:Button ID="btnConfirmarEntrada" runat="server" Text="Confirmar" CssClass="btn btn-success" OnClick="btnConfirmarEntrada_Click"/>
+                <asp:Button ID="btnConfirmarEntrada" runat="server" Text="Confirmar" CssClass="btn btn-success" />
                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
             </div>
         </div>
@@ -110,7 +110,7 @@
                         <asp:TextBox ID="txtCantidadSalida" runat="server" CssClass="form-control" TextMode="Number"></asp:TextBox>
                     </div>
                     <div class="modal-footer">
-                        <asp:Button ID="btnConfirmarSalida" runat="server" Text="Confirmar" CssClass="btn btn-danger" OnClick="btnConfirmarSalida_Click"/>
+                        <asp:Button ID="btnConfirmarSalida" runat="server" Text="Confirmar" CssClass="btn btn-danger" />
                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
                     </div>
                 </div>

@@ -34,5 +34,10 @@ namespace AppRestoSoft.Vista
         {
             Response.Redirect("/Vista/Cosina/PlatoVistaCosina.aspx");
         }
+
+        protected void btnEnviarInventario_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("/Vista/InventarioInsumos.aspx");
+        }
     }
 }

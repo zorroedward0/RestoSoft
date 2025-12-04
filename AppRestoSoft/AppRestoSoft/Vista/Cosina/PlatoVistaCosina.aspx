@@ -106,16 +106,17 @@
 
                             <asp:TemplateField HeaderText="Acciones">
                                 <ItemTemplate>
-                                    <asp:Button ID="btnPreparar" runat="server" Text="Preparar" CommandName="Preparar" CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-warning" OnClick="btnPreparar_Click"/>
+                                    <asp:Button ID="btnPreparar" runat="server" Text="Preparar" CommandName="Preparar" CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-warning" OnClick="btnPreparar_Click" />
                                     <asp:Button ID="btnListo" runat="server" Text="Listo" CommandName="Listo" CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-success" />
-                                    <asp:Button ID="btnInforme" runat="server" Text="Ver Informe" CommandName="Preparar"
-    CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-warning" OnClick="btnInforme_Click" />
+
                                 </ItemTemplate>
                             </asp:TemplateField>
                         </Columns>
                     </asp:GridView>
                 </ContentTemplate>
             </asp:UpdatePanel>
+            <asp:Button ID="btnInforme" runat="server" Text="Ver Informe" CommandName="Preparar"
+                CommandArgument='<%# Eval("idDetallePedido") %>' CssClass="btn-warning" OnClick="btnInforme_Click" />
         </div>
     </form>
 </body>

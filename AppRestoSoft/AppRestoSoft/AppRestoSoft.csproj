@@ -200,7 +200,6 @@
     <Content Include="Vista\OpcionesMesas.aspx" />
     <Content Include="Vista\PedidoPlatos.aspx" />
     <Content Include="Vista\css\asistencia.css" />
-    <Content Include="Vista\EstadoMesa.aspx" />
     <Content Include="Vista\Imagenes\alexander.jpg" />
     <Content Include="Vista\Imagenes\carlos.jpg" />
     <Content Include="Vista\Imagenes\diana.jpg" />

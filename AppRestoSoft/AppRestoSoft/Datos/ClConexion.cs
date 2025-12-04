@@ -9,7 +9,7 @@ namespace AppRestoSoft.Datos
 {
     public class ClConexion
     {
-        SqlConnection oConex = new SqlConnection("Data Source=.;Initial Catalog=dbRestosoftN;Integrated Security=True;");
+        SqlConnection oConex = new SqlConnection("Data Source=JEYCOM;Initial Catalog=dbRestosoftN;User ID=proyecto;Password=jhon;");
         //Data Source = JULIAN\SQLEXPRESS;Initial Catalog = dbRestosoftN; Integrated Security = True;
         public SqlConnection MtAbrirConexion()
         {
