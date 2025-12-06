@@ -7,11 +7,12 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
+
 namespace AppRestoSoft.Vista.pruebabasPago
 {
     public partial class PuntoVistaCosina : System.Web.UI.Page
     {
-        ClPedidoL logica = new ClPedidoL();
+        
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)

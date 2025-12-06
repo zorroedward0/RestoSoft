@@ -1,117 +1,148 @@
-﻿using gestionInventario.Modelo;
+﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Logica;
+using gestionInventario.Datos;
+using gestionInventario.Logica;
+using gestionInventario.Modelo;
 using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Web;
+using System.Data;
+using System.Data.SqlClient;
 using System.Web.UI;
 using System.Web.UI.WebControls;
-using gestionInventario.Logica;
 
 namespace gestionInventario.Vista
 {
     public partial class InventarioInsumos : System.Web.UI.Page
     {
+        ClInsumoL oInsumoL = new ClInsumoL();
+
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
             {
-                CargarInsumos();
+
+                cargarInsumos();
+
+                DataTable dtProveedores = ObtenerProveedores();
+                ddlProveedorEntrada.DataSource = dtProveedores;
+                ddlProveedorEntrada.DataTextField = "nombre";
+                ddlProveedorEntrada.DataValueField = "idProovedor";
+                ddlProveedorEntrada.DataBind();
+
+                ddlProveedorEntrada.Items.Insert(0, new ListItem("Seleccione un proveedor", ""));
+
+                DataTable dtProveedoresEditar = ObtenerProveedores();
+                ddlInsumoEditar.DataSource = dtProveedoresEditar;
+                ddlInsumoEditar.DataTextField = "nombre";
+                ddlInsumoEditar.DataValueField = "idProovedor";
+                ddlInsumoEditar.DataBind();
+
+                ddlInsumoEditar.Items.Insert(0, new ListItem("Seleccione un proveedor", ""));
+
+
+
+
+
             }
-            CargarInsumos();
-
         }
-
-        private void CargarInsumos()
+        protected string MostrarEstado(object estado)
         {
-            ClInsumoL objInsumoL = new ClInsumoL();
-            List<ClInsumo> lista = objInsumoL.MtListarInsumosL();
-
-            rptInsumos.DataSource = lista;
-            rptInsumos.DataBind();
+            if (estado == DBNull.Value) return " Disponible";
+            return Convert.ToInt32(estado) == 1 ? "Disponible" : "No disponible";
         }
 
-        /* ============================================================
-         *                 BOTÓN CONFIRMAR ENTRADA
-         * ============================================================ */
+        private DataTable ObtenerProveedores()
+        {
+            ClConexion oConex = new ClConexion();
+            SqlConnection cn = oConex.MtAbrirConexion();
+
+            string query = "SELECT idProovedor,nombre FROM proovedor";
+            SqlDataAdapter da = new SqlDataAdapter(query, cn);
+            DataTable dt = new DataTable();
+            da.Fill(dt);
+
+            oConex.MtCerrarConexion();
+            return dt;
+        }
+
+
+
+        public void cargarInsumos()
+        {
+            DataTable dt = oInsumoL.MtListarInsumos();
+
+            if (dt != null)
+            {
+                rptInsumos.DataSource = dt;
+                rptInsumos.DataBind();
+            }
+
+        }
+
+
         protected void btnConfirmarEntrada_Click(object sender, EventArgs e)
         {
-            int idInsumo = 0;
-            int.TryParse(hfIdInsumoEntrada.Value, out idInsumo);
+            int cantidad = int.Parse(txtCantidadEntrada.Text);
+            string nombreInsumo = txtNombreEntrada.Text;
+            string UnidadMedida = txtUnidadEntrada.Text;
+            bool estado = false;
+            bool.TryParse(ddlEstado.SelectedValue, out estado);
 
-            int cantidad = 0;
-            int.TryParse(txtCantidadEntrada.Text, out cantidad);
 
-            int proveedor = Convert.ToInt32(txtProveedorEntrada.Text ?? string.Empty);
+            int proveedor = Convert.ToInt32(ddlProveedorEntrada.SelectedValue);
+            ClInsumo objInsumo = new ClInsumo();
+            objInsumo.cantidadActual = cantidad.ToString();
+            objInsumo.unidadMedida = UnidadMedida;
+            objInsumo.nombre = nombreInsumo;
+            objInsumo.idProovedor = proveedor;
+            objInsumo.estado = estado;
 
-            if (idInsumo == 0 || cantidad <= 0)
-            {
-                return;
-            }
 
-            ClInsumo mov = new ClInsumo();
-            mov.idInsumo = idInsumo;
-            mov.cantidadActual = cantidad;
-            mov.idProovedor = proveedor;
+            bool resultado = oInsumoL.MtEntrarInsumo(objInsumo);
 
-            ClInsumoL obj = new ClInsumoL();
-            obj.MtRegistrarInsumoL(mov);
+            ClientScript.RegisterStartupScript(this.GetType(), "msg",
+                $"alert('{resultado}');", true);
 
-            CargarInsumos();
+            cargarInsumos();
         }
 
 
-        /* ============================================================
-         *                 BOTÓN CONFIRMAR SALIDA
-         * ============================================================ */
         protected void btnConfirmarSalida_Click(object sender, EventArgs e)
         {
-            int idInsumo = 0;
-            int.TryParse(hfIdInsumoSalida.Value, out idInsumo);
-
-            int cantidad = 0;
-            int.TryParse(txtCantidadSalida.Text, out cantidad);
-
-            if (idInsumo == 0 || cantidad <= 0)
-            {
-                return;
-            }
-
-            ClInsumo mov = new ClInsumo();
-            mov.idInsumo = idInsumo;
-            mov.cantidadActual = cantidad;
+            int id = int.Parse(hfIdInsumoSalida.Value);
 
             ClInsumoL obj = new ClInsumoL();
-            obj.MtEditarInsumoL(mov);
 
-            CargarInsumos();
+            bool eliminado = obj.MtSacarInsumo(id);
+
+            if (eliminado)
+            {
+
+            }
+
+            cargarInsumos();
         }
 
 
-        /* ============================================================
-         *                 BOTÓN CONFIRMAR AJUSTE
-         * ============================================================ */
         protected void btnConfirmarAjuste_Click(object sender, EventArgs e)
         {
-            int idInsumo = 0;
-            int.TryParse(hfIdInsumoAjuste.Value, out idInsumo);
+            int idInsumo = int.Parse(hfIdInsumoAjuste.Value);
+            string nombre = txtNombreAjuste.Text;
+            string unidadMedida = txtUnidadAjuste.Text;
+            string cantidadActual = txtNuevoStock.Text;
+            bool estado = txtEstadoAjuste.SelectedValue == "true";
+            int idProovedor = Convert.ToInt32(ddlInsumoEditar.SelectedValue);
 
-            int nuevoStock = 0;
-            int.TryParse(txtNuevoStock.Text, out nuevoStock);
 
-            if (idInsumo == 0 || nuevoStock < 0)
-            {
-                return;
-            }
 
-            ClInsumo insumo = new ClInsumo();
-            insumo.idInsumo = idInsumo;
-            insumo.cantidadActual = nuevoStock;
+            string resultado = oInsumoL.MtAjustarInsumo(idInsumo, nombre, unidadMedida, cantidadActual, estado, idProovedor);
 
-            ClInsumoL obj = new ClInsumoL();
-            obj.MtEditarInsumoL(insumo);
+            ClientScript.RegisterStartupScript(this.GetType(), "msg",
+                $"alert('{resultado}');", true);
 
-            CargarInsumos();
-
+            cargarInsumos();
         }
+
+      
     }
 }
