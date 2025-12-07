@@ -6,6 +6,7 @@ using System.Linq;
 using System.Web;
 using AppRestoSoft.Datos;
 using AppRestoSoft.Logica;
+using AppRestoSoft.Modelo;
 
 namespace gestionInventario.Datos
 {
@@ -36,6 +37,7 @@ namespace gestionInventario.Datos
                 return false;
             }
         }
+
 
         
         public void MtRegistrarDetalle(SqlConnection cn, SqlTransaction tx, ClInventarioDetalle det)

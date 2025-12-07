@@ -1,20 +1,6 @@
 ﻿function abrirModalCrear(btn) {
 
 
-    document.getElementById(txtNombrePlatoCId).value = "";
-    document.getElementById(txtDescripcionCId).value = "";
-    document.getElementById(txtPrecioCId).value = "";
-
-
-    document.getElementById(ddlEspecialCId).value = false;
-    document.getElementById(ddlDisponibleCId).value = false;
-
-
-    var imgPreview = document.getElementById(imgPreviewCId);
-    imgPreview.src = "/img/default.png";
-
-
-
 
     var modal = new bootstrap.Modal(document.getElementById("modalCrear"));
     modal.show();

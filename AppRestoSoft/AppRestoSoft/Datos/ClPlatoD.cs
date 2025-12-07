@@ -172,14 +172,64 @@ namespace AppRestoSoft.Datos
             {
                 ClPlato platos = new ClPlato();
                 lista.Add(platos);
-                platos.idPlato = dataReader.GetInt32(0);
-                platos.nombrePlato = dataReader.GetString(1);
-                platos.descripcion = dataReader.GetString(2);
-                platos.precio = dataReader.GetInt32(3);
-                platos.imagen = dataReader.GetString(4);
-                platos.especial = dataReader.GetBoolean(5);
-                platos.disponible = dataReader.GetBoolean(6);
-                platos.idPlatoCategoria = dataReader.GetInt32(7);
+                if (dataReader.IsDBNull(0))
+                {
+                    platos.idPlato = 0;
+                }
+                else
+                {
+                    platos.idPlato = dataReader.GetInt32(0);
+                }
+
+                if (dataReader.IsDBNull(1))
+                {
+                    platos.nombrePlato = "sin nombre";
+                }
+                else
+                {
+                    platos.nombrePlato = dataReader.GetString(1);
+                }
+
+                if (dataReader.IsDBNull(2))
+                {
+                    platos.descripcion = "sin descripcion";
+                }
+                else
+                {
+                    platos.descripcion = dataReader.GetString(2);
+                }
+                if (dataReader.IsDBNull(3))
+                {
+                    platos.precio = 10;
+                }
+                else
+                {
+                    platos.precio = dataReader.GetInt32(3);
+                }
+                if (dataReader.IsDBNull(4))
+                {
+                    platos.imagen = "/Vista/platos/NoImagen.png";
+                }
+                else
+                {
+                    platos.imagen = dataReader.GetString(4);
+                }
+                if (dataReader.IsDBNull(5))
+                {
+                    platos.especial = false;
+                }
+                else
+                {
+                    platos.especial = dataReader.GetBoolean(5);
+                }
+                if (dataReader.IsDBNull(6))
+                {
+                    platos.disponible = true;
+                }
+                else
+                {
+                    platos.disponible = dataReader.GetBoolean(6);
+                }
 
             }
 

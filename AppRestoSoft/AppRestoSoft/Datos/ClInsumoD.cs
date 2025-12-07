@@ -1,11 +1,12 @@
-﻿using gestionInventario.Modelo;
+﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Logica;
+using AppRestoSoft.Modelo;
+using gestionInventario.Modelo;
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
-using AppRestoSoft.Datos;
-using AppRestoSoft.Logica;
 
 namespace gestionInventario.Datos
 {
@@ -13,142 +14,105 @@ namespace gestionInventario.Datos
     {
 
 
-        public ClConexion oConex = new ClConexion();
-        public int MtRegistrarInsumo(ClInsumo insumo)
+        ClConexion oConex = new ClConexion();
+
+        public bool MtCrearInsumo(string nombre, string unidadMedida, int cantidad, decimal costo, int idProveedor)
         {
-            string consulta = @"INSERT INTO Insumo 
-            (nombre, unidadMedida, cantidadActual, costoUnitario, stock, estado, idProovedor)
-            VALUES (@nombre, @unidad, @cantidad, @costo, @stock, @estado, @idProovedor)";
+            ClConexion oConex = new ClConexion();
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
+            SqlConnection cn = oConex.MtAbrirConexion();
+            cn.Open();
 
-            cmd.Parameters.AddWithValue("@nombre", insumo.nombre);
-            cmd.Parameters.AddWithValue("@unidad", insumo.unidadMedida);
-            cmd.Parameters.AddWithValue("@cantidad", insumo.cantidadActual);
-            cmd.Parameters.AddWithValue("@costo", insumo.costoUnitario);
-            cmd.Parameters.AddWithValue("@stock", insumo.stock);
-            cmd.Parameters.AddWithValue("@estado", insumo.estado);
-            cmd.Parameters.AddWithValue("@idProovedor", insumo.idProovedor);
+            string query = @"INSERT INTO insumo
+            (nombre, unidadMedida, cantidadActual, costoUnitario, estado, idProveedor)
+            VALUES (@nombre, @unidadMedida, @cantidad, @costo, 1, @idProveedor)";
 
-            int resultado = cmd.ExecuteNonQuery();
+            SqlCommand cmd = new SqlCommand(query, cn);
+
+            cmd.Parameters.AddWithValue("@nombre", nombre);
+            cmd.Parameters.AddWithValue("@unidadMedida", unidadMedida);
+            cmd.Parameters.AddWithValue("@cantidad", cantidad);
+            cmd.Parameters.AddWithValue("@costo", costo);
+            cmd.Parameters.AddWithValue("@idProveedor", idProveedor);
+
+            int filas = cmd.ExecuteNonQuery();
+
             oConex.MtCerrarConexion();
 
-            return resultado > 0 ? resultado : 0;
+            return filas > 0;
         }
-
-
-        public int MtEditarInsumo(ClInsumo insumo)
+        public bool MtEntrarInsumo(int idInsumo, int cantidad)
         {
-            string consulta = @"UPDATE inventarioDetalle
-SET cantidad = @cantidad
-WHERE idInsumo = @id;
-";
+            ClConexion oConex = new ClConexion();
+            SqlConnection cn = oConex.MtAbrirConexion();
+            cn.Open();
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
+            string query = @"UPDATE insumo
+                     SET cantidadActual = cantidadActual + @cantidad
+                     WHERE idInsumo = @idInsumo";
 
-            cmd.Parameters.AddWithValue("@id", insumo.idInsumo);
-            cmd.Parameters.AddWithValue("@cantidad", insumo.cantidadActual);
+            SqlCommand cmd = new SqlCommand(query, cn);
 
-            int resultado = cmd.ExecuteNonQuery();
+            cmd.Parameters.AddWithValue("@cantidad", cantidad);
+            cmd.Parameters.AddWithValue("@idInsumo", idInsumo);
+
+            int filas = cmd.ExecuteNonQuery();
+
             oConex.MtCerrarConexion();
 
-            return resultado > 0 ? resultado : 0;
+            return filas > 0;
         }
-
-
-        public int MtEliminarInsumo(ClInsumo insumo)
+        public bool MtSacarInsumo(int idInsumo, int cantidad)
         {
-            string consulta = "DELETE FROM Insumo WHERE idInsumo=@id";
+            ClConexion oConex = new ClConexion();
+            SqlConnection cn = oConex.MtAbrirConexion();
+            cn.Open();
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
-            cmd.Parameters.AddWithValue("@id", insumo.idInsumo);
+            string query = @"UPDATE insumo
+                     SET cantidadActual = cantidadActual - @cantidad
+                     WHERE idInsumo = @idInsumo";
 
-            int resultado = cmd.ExecuteNonQuery();
+            SqlCommand cmd = new SqlCommand(query, cn);
+
+            cmd.Parameters.AddWithValue("@cantidad", cantidad);
+            cmd.Parameters.AddWithValue("@idInsumo", idInsumo);
+
+            int filas = cmd.ExecuteNonQuery();
+
             oConex.MtCerrarConexion();
 
-            return resultado > 0 ? resultado : 0;
+            return filas > 0;
         }
-
 
         public List<ClInsumo> MtListarInsumos()
         {
+            string consulta = "SELECT * FROM insumo";
+            ClConexion oConexion = new ClConexion();
             List<ClInsumo> lista = new List<ClInsumo>();
 
-            string consulta = @"
-    SELECT 
-        i.idInsumo,
-        i.nombre,
-        i.unidadMedida,
-        i.cantidadActual,
-        i.costoUnitario,
-        i.stock,
-        i.estado,
-        i.idProovedor,
-        p.nombre AS NombreProveedor
-    FROM insumo  i
-    INNER JOIN proovedor p 
-        ON i.idProovedor = p.idProovedor";
+            SqlCommand cmd = new SqlCommand(consulta, oConexion.MtAbrirConexion());
+            SqlDataReader dataReader = cmd.ExecuteReader();
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
-            SqlDataReader dr = cmd.ExecuteReader();
-
-            while (dr.Read())
+            while (dataReader.Read())
             {
                 ClInsumo insumo = new ClInsumo();
-
-                insumo.idInsumo = dr.GetInt32(0);
-                insumo.nombre = dr.IsDBNull(1) ? "" : dr.GetString(1);
-                insumo.unidadMedida = dr.IsDBNull(2) ? "" : dr.GetString(2);
-                insumo.cantidadActual = dr.IsDBNull(3) ? 0 : dr.GetDecimal(3);
-                insumo.costoUnitario = dr.IsDBNull(4) ? 0 : dr.GetDecimal(4);
-                insumo.stock = dr.IsDBNull(5) ? 0 : Convert.ToDecimal(dr["stock"]);
-                insumo.estado = dr.IsDBNull(6) ? false : dr.GetBoolean(6);
-                insumo.idProovedor = dr.IsDBNull(7) ? 0 : dr.GetInt32(7);
-                insumo.nombreProovedor = dr.GetString(8);
-
                 lista.Add(insumo);
+
+                insumo.idInsumo = dataReader.IsDBNull(0) ? 0 : dataReader.GetInt32(0);
+                insumo.nombre = dataReader.IsDBNull(1) ? "Sin nombre" : dataReader.GetString(1);
+                insumo.unidadMedida = dataReader.IsDBNull(2) ? "No definida" : dataReader.GetString(2);
+                insumo.cantidadActual = dataReader.IsDBNull(3) ? "0" : dataReader.GetString(3);
+                insumo.estado = dataReader.IsDBNull(4) ? false : dataReader.GetBoolean(4);
+                insumo.idProovedor = dataReader.IsDBNull(5) ? 0 : dataReader.GetInt32(5);
             }
 
-            dr.Close();
-            oConex.MtCerrarConexion();
+            dataReader.Close();
+            oConexion.MtCerrarConexion();
 
             return lista;
         }
 
-
-        public decimal MtObtenerStockActual(int idInsumo)
-        {
-            string sql = "SELECT stock FROM insumo WHERE idInsumo = @id";
-            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
-            cmd.Parameters.AddWithValue("@id", idInsumo);
-
-            object result = cmd.ExecuteScalar();
-            oConex.MtCerrarConexion();
-
-            return result != null ? Convert.ToDecimal(result) : 0;
-        }
-
-
-        public bool MtActualizarStock(int idInsumo, decimal nuevoStock)
-        {
-            try
-            {
-                string sql = "UPDATE insumo SET stock = @stock WHERE idInsumo = @id";
-                SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
-
-                cmd.Parameters.AddWithValue("@stock", nuevoStock);
-                cmd.Parameters.AddWithValue("@id", idInsumo);
-
-                cmd.ExecuteNonQuery();
-                oConex.MtCerrarConexion();
-
-                return true;
-            }
-            catch
-            {
-                return false;
-            }
-        }
+        
 
 
     }
