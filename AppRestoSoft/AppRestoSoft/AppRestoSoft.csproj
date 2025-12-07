@@ -93,6 +93,9 @@
     <Reference Include="Microsoft.Extensions.Primitives, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.Extensions.Primitives.10.0.0\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
     </Reference>
+    <Reference Include="Microsoft.NET.StringTools, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.NET.StringTools.17.6.3\lib\net472\Microsoft.NET.StringTools.dll</HintPath>
+    </Reference>
     <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
     </Reference>
@@ -110,9 +113,6 @@
     </Reference>
     <Reference Include="Microsoft.ReportViewer.WebForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.NET.StringTools, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.NET.StringTools.17.6.3\lib\net472\Microsoft.NET.StringTools.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.SqlServer.Server, Version=1.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.SqlServer.Server.1.0.0\lib\net46\Microsoft.SqlServer.Server.dll</HintPath>
@@ -197,13 +197,9 @@
     <Content Include="Vista\Imagenes\MesaFav.png" />
     <Content Include="Vista\InventarioInsumos.aspx" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
-    <Content Include="Vista\JsInventario\Inventario.js" />
-    <Content Include="Vista\JsInventario\JsProveedor.js" />
-    <Content Include="Vista\MenuProveedores.aspx" />
     <Content Include="Vista\OpcionesMesas.aspx" />
     <Content Include="Vista\PedidoPlatos.aspx" />
     <Content Include="Vista\css\asistencia.css" />
-    <Content Include="Vista\EstadoMesa.aspx" />
     <Content Include="Vista\Imagenes\alexander.jpg" />
     <Content Include="Vista\Imagenes\carlos.jpg" />
     <Content Include="Vista\Imagenes\diana.jpg" />
@@ -252,17 +248,17 @@
     <Compile Include="Datos\ClPedidoCosinaD.cs" />
     <Compile Include="Datos\ClPlatoD.cs" />
     <Compile Include="Datos\ClPlatoCategoriaD.cs" />
-    <Compile Include="Datos\ClProveedorD.cs" />
     <Compile Include="Datos\ClReporteD.cs" />
     <Compile Include="Datos\ClReservaD.cs" />
     <Compile Include="Logica\ClAsistenciaL.cs" />
     <Compile Include="Logica\ClClienteL.cs" />
     <Compile Include="Logica\ClEmpleadoL.cs" />
     <Compile Include="Logica\ClInsumoL.cs" />
+    <Compile Include="Logica\ClInventarioL.cs" />
     <Compile Include="Logica\ClMesaL.cs" />
     <Compile Include="Datos\ClPedidoD.cs" />
+    <Compile Include="Logica\ClPedidoL.cs" />
     <Compile Include="Logica\ClPlatoL.cs" />
-    <Compile Include="Logica\ClProveedorL.cs" />
     <Compile Include="Logica\ClReporteL.cs" />
     <Compile Include="Modelo\ClAsistenciaM.cs" />
     <Compile Include="Modelo\ClCliente.cs" />
@@ -323,13 +319,6 @@
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>DataSet1.xsd</DependentUpon>
-    </Compile>
-    <Compile Include="Vista\MenuProveedores.aspx.cs">
-      <DependentUpon>MenuProveedores.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Vista\MenuProveedores.aspx.designer.cs">
-      <DependentUpon>MenuProveedores.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\ReservacionMesas.aspx.cs">
       <DependentUpon>ReservacionMesas.aspx</DependentUpon>

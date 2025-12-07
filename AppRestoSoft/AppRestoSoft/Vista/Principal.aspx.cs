@@ -15,13 +15,49 @@ namespace AppRestoSoft.Vista
         public int idUsuario = 0;
         public string nombreUsuarioQ = "";
         public string apellidoUsuarioQ = "";
+
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
             {
 
+
+                if (Session["swalLogin"] != null)
+                {
+                    ScriptManager.RegisterStartupScript(this, GetType(), "SwalLogin",
+                        Session["swalLogin"].ToString(), true);
+                    Session.Remove("swalLogin");
+                }
+
+                if (Session["swalLoginError"] != null)
+                {
+                    ScriptManager.RegisterStartupScript(this, GetType(), "SwalLoginError",
+                        Session["swalLoginError"].ToString(), true);
+                    Session.Remove("swalLoginError");
+                }
+
+                if (Session["swalCerrarSesion"] != null)
+                {
+                    ScriptManager.RegisterStartupScript(this, GetType(), "SwalCerrarSesion",
+                        Session["swalCerrarSesion"].ToString(), true);
+                    Session.Remove("swalCerrarSesion");
+                    Session.Clear();
+                    Session.Abandon();
+                }
+
+                if (Session["swalRegistro"] != null)
+                {
+                    ScriptManager.RegisterStartupScript(this, GetType(), "SwalRegistro",
+                        Session["swalRegistro"].ToString(), true);
+                    Session.Remove("swalRegistro");
+                }
+
                 if (Session["UsuarioLogueado"] != null)
                 {
+
+                    btnLogin.Visible = false;
+                    btnRegister.Visible = false;
+                    btnSesion.Visible = true;
                 }
                 else
                 {
@@ -30,18 +66,14 @@ namespace AppRestoSoft.Vista
 
                 CargarPlatos();
             }
-
             if (Session["UsuarioLogueado"] != null)
             {
-
-                idUsuario = (int)HttpContext.Current.Session["idUsuario"];
-                nombreUsuarioQ = HttpContext.Current.Session["nombre"].ToString();
-                apellidoUsuarioQ = HttpContext.Current.Session["apellido"].ToString();
-
+                idUsuario = (int)Session["idUsuario"];
+                nombreUsuarioQ = Session["nombre"].ToString();
+                apellidoUsuarioQ = Session["apellido"].ToString();
             }
+
         }
-
-
 
         private void CargarPlatos()
         {
@@ -52,48 +84,55 @@ namespace AppRestoSoft.Vista
             rptPlatos.DataBind();
         }
 
-
-
         protected void btnIngreso(object sender, EventArgs e)
         {
             string usuario = txtUsuario.Text;
             string contraseña = txtContraseña.Text;
 
             ClClienteL oDatoUsuarioL = new ClClienteL();
-
             bool login = oDatoUsuarioL.MtLogin(usuario, contraseña);
 
             if (login)
             {
-                btnLogin.Visible = false;
-                btnRegister.Visible = false;
-                btnSesion.Visible = true;
-                lblMensaje.Text = "Bienvenido";
-                string script = @"Swal.fire({
-                icon: 'success',
-                title: 'Sesión iniciada correctamente',
-                showConfirmButton: false,
-                timer: 1000
-                }).then(() => {
-                var modal = bootstrap.Modal.getInstance(document.getElementById('login'));
-                if (modal) modal.hide();
-});";
-                ScriptManager.RegisterStartupScript(this, GetType(), "LoginExitoso", script, true);
+                string script = @"
+                    document.body.classList.remove('modal-open');
+                    document.querySelectorAll('.modal-backdrop').forEach(e => e.remove());
 
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Sesión iniciada',
+                        text: 'Bienvenido nuevamente',
+                        background: '#ffffff',
+                        color: '#000000',
+                        timer: 1800,
+                        showConfirmButton: false,
+                        customClass: { popup: 'swal2-rounded swal2-elevation' }
+                    });
+                ";
+
+                Session["swalLogin"] = script;
+                Response.Redirect("Principal.aspx");
             }
             else
             {
-                lblMensaje.Text = "Contraseña Incorrecta";
-                string script = @"Swal.fire({
-                icon: 'error',
-                title: 'Usuario o contraseña incorrectos',
-                text: 'Usuario o Contraseña INCORRECTOS',
-                confirmButtonText: 'Aceptar',
-                confirmButtonColor: '#007BFF'
-                }).then(() => {
-                var modal = new bootstrap.Modal(document.getElementById('login'));
-                modal.show();});";
-                ScriptManager.RegisterStartupScript(this, GetType(), "LoginFallido", script, true);
+                string script = @"
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Datos incorrectos',
+                        text: 'El usuario o la contraseña no coinciden',
+                        background: '#ffffff',
+                        color: '#000000',
+                        confirmButtonText: 'Intentar nuevamente',
+                        confirmButtonColor: '#000000',
+                        customClass: { popup: 'swal2-rounded swal2-elevation' }
+                    }).then(() => {
+                        var modal = new bootstrap.Modal(document.getElementById('login'));
+                        modal.show();
+                    });
+                ";
+
+                Session["swalLoginError"] = script;
+                Response.Redirect("Principal.aspx");
             }
         }
 
@@ -109,31 +148,44 @@ namespace AppRestoSoft.Vista
             ClClienteD oUsuarioD = new ClClienteD();
             bool registrado = oUsuarioD.MtRegistro(NuevoRegistro);
 
-            lblMensaje2.Text = "Registrado Satisfactoriamente";
-
             if (registrado)
             {
+                string script = @"
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Registrado',
+                        text: 'Se ha registrado correctamente. Bienvenido.',
+                        background: '#ffffff',
+                        color: '#000000',
+                        timer: 1800,
+                        showConfirmButton: false,
+                        customClass: { popup: 'swal2-rounded swal2-elevation' }
+                    });
+                ";
 
-                ClientScript.RegisterStartupScript(this.GetType(), "Registrado",
-                "Swal.fire({ icon: 'success', title: 'Registrado', text: 'Se ha Registrado Correctamente, Bienvenido....', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+                Session["swalRegistro"] = script;
+                Response.Redirect("Principal.aspx");
             }
         }
+
         protected void btnSesion_Click(object sender, EventArgs e)
         {
-            Session.Clear();
-            Session.Abandon();
-            string script = @"Swal.fire({
-                icon: 'success',
-                title: 'Session Cerrada',
-                showConfirmButton: false,
-                timer: 1000
+            string script = @"
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Sesión cerrada',
+                    background: '#ffffff',
+                    color: '#000000',
+                    timer: 1500,
+                    showConfirmButton: false,
+                    customClass: { popup: 'swal2-rounded swal2-elevation' }
                 }).then(() => {
-                var modal = bootstrap.Modal.getInstance(document.getElementById('login'));
-                if (modal) modal.hide();
-                window.location.href = 'Principal.aspx'});";
-            ScriptManager.RegisterStartupScript(this, GetType(), "Sesion Cerrada", script, true);
+                    window.location.href = 'Principal.aspx?logout=1';
+                });
+            ";
 
-
+            Session["swalCerrarSesion"] = script;
+            Response.Redirect("Principal.aspx");
         }
 
         protected void pageAdmin_Click(object sender, EventArgs e)
@@ -146,30 +198,35 @@ namespace AppRestoSoft.Vista
             if (idUsuario == 0 || nombreUsuarioQ == "" || apellidoUsuarioQ == "")
             {
                 string scriptLogin = @"
-Swal.fire({
-    title: 'Inicia sesión',
-    text: 'Debes iniciar sesión para hacer una reserva.',
-    icon: 'warning',
-    confirmButtonText: 'Ir al login',
-    didOpen: (popup) => {
-        popup.style.borderStyle = 'solid';
-        popup.style.borderColor = '#000000';
-        popup.style.borderWidth = '3px';
-        popup.style.borderRadius = '50px';
-        popup.style.boxShadow = '0 0 15px rgba(0,0,0,0.3)';
-    }
-}).then(() => {
-    var Login = new bootstrap.Modal(document.getElementById('Login'));
-    Login.show();
-});";
+                    Swal.fire({
+                        title: 'Inicia sesión',
+                        text: 'Debes iniciar sesión para hacer una reserva.',
+                        icon: 'warning',
+                        confirmButtonText: 'Ir al login',
+                        didOpen: (popup) => {
+                            popup.style.borderStyle = 'solid';
+                            popup.style.borderColor = '#000000';
+                            popup.style.borderWidth = '3px';
+                            popup.style.borderRadius = '50px';
+                            popup.style.boxShadow = '0 0 15px rgba(0,0,0,0.3)';
+                        }
+                    }).then(() => {
+                        var Login = new bootstrap.Modal(document.getElementById('Login'));
+                        Login.show();
+                    });
+                ";
 
-                ScriptManager.RegisterStartupScript(this, GetType(), "abrirLoginModal", scriptLogin, true);
+                ScriptManager.RegisterStartupScript(this, GetType(), "abrirLoginModal",
+                    scriptLogin, true);
             }
             else
             {
-                Response.Redirect("ReservacionMesas.aspx?idUsuario=" + idUsuario + "&nombreUsuario=" + nombreUsuarioQ + "&apellidoUsuario=" + apellidoUsuarioQ);
+                Response.Redirect(
+                    "ReservacionMesas.aspx?idUsuario=" + idUsuario +
+                    "&nombreUsuario=" + nombreUsuarioQ +
+                    "&apellidoUsuario=" + apellidoUsuarioQ
+                );
             }
-
         }
     }
-    }
+}

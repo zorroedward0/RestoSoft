@@ -39,7 +39,7 @@ namespace AppRestoSoft.Datos
         public List<ClReserva> MtListarReservas(int idCliente)
         {
             List<ClReserva> listarReservas = new List<ClReserva>();
-               
+
             string consulta = "select reserva.fecha,reserva.hora,reserva.idCliente, reserva.idMesa from reserva where idCliente = @idCliente";
 
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
@@ -53,7 +53,7 @@ namespace AppRestoSoft.Datos
                 reserva.hora = dataReader.GetTimeSpan(1);
                 reserva.idCliente = dataReader.IsDBNull(2) ? 0 : dataReader.GetInt32(2);
                 reserva.idMesa = dataReader.IsDBNull(3) ? 0 : dataReader.GetInt32(3);
-                
+
             }
             dataReader.Close();
             oconex.MtCerrarConexion();
@@ -61,4 +61,5 @@ namespace AppRestoSoft.Datos
         }
 
     }
+
 }

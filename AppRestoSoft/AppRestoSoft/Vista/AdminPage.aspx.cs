@@ -32,7 +32,12 @@ namespace AppRestoSoft.Vista
 
         protected void btnEnviarCocina_Click(object sender, EventArgs e)
         {
-            Response.Redirect("/Vista/pruebasbasPago/WebForm1.aspx");
+            Response.Redirect("/Vista/Cosina/PlatoVistaCosina.aspx");
+        }
+
+        protected void btnEnviarInventario_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("/Vista/InventarioInsumos.aspx");
         }
     }
 }

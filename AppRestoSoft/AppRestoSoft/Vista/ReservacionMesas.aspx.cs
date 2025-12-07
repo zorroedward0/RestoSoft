@@ -11,8 +11,8 @@ namespace AppRestoSoft.Vista
 {
     public partial class ReservacionMesas : System.Web.UI.Page
     {
-
-
+       
+    
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
@@ -22,11 +22,10 @@ namespace AppRestoSoft.Vista
                 hfIdusuario.Value = Request.QueryString["idUsuario"];
                 string nombre = Request.QueryString["nombreUsuario"];
                 string apellido = Request.QueryString["apellidoUsuario"];
-                txtNombreUsuario.Text = nombre + " " + apellido;
+                txtNombreUsuario.Text = nombre +" "+ apellido;
             }
             cargarReservas();
         }
-
         protected void cargarReservas()
         {
             int idClientec = Convert.ToInt32(hfIdusuario.Value);
@@ -61,7 +60,7 @@ namespace AppRestoSoft.Vista
             ClReservaD oReserva = new ClReservaD();
             oReserva.MtRegistrarReserva(reserva);
 
-   string script = @"Swal.fire({
+            string script = @"Swal.fire({
                 icon: 'success',
                 title: 'Se ha creado la reserva correctamente',
                 showConfirmButton: false,
@@ -70,7 +69,7 @@ namespace AppRestoSoft.Vista
                 var modal = bootstrap.Modal.getInstance(document.getElementById('login'));
                 if (modal) modal.hide();
 });";
-                ScriptManager.RegisterStartupScript(this, GetType(), "LoginExitoso", script, true);
+            ScriptManager.RegisterStartupScript(this, GetType(), "LoginExitoso", script, true);
 
 
         }
