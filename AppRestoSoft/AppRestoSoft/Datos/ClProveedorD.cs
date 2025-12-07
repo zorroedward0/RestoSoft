@@ -120,36 +120,23 @@ namespace AppRestoSoft.Datos
         }
         public bool MtEliminarProveedor(int idProveedor)
         {
+            MtDesasociarInsumosProveedor(idProveedor);
             ClConexion oConex = new ClConexion();
             SqlConnection cn = oConex.MtAbrirConexion();
-
-            string deleteInsumos = @"DELETE FROM insumo 
-                             WHERE idProovedor = @idProovedor";
-
-            SqlCommand cmdInsumos = new SqlCommand(deleteInsumos, cn);
-            cmdInsumos.Parameters.AddWithValue("@idProovedor", idProveedor);
-            cmdInsumos.ExecuteNonQuery();
-
-            string deleteProveedor = @"DELETE FROM proovedor
-                               WHERE idProovedor = @idProovedor";
-
-            SqlCommand cmdProveedor = new SqlCommand(deleteProveedor, cn);
-            cmdProveedor.Parameters.AddWithValue("@idProovedor", idProveedor);
-
-            int filas = cmdProveedor.ExecuteNonQuery();
-
+            string consulta = "delete from proovedor where idProovedor = @id";
+            SqlCommand cmd = new SqlCommand(consulta, cn);
+            cmd.Parameters.AddWithValue("@id", idProveedor);
+            int filas = cmd.ExecuteNonQuery();
             oConex.MtCerrarConexion();
-
             return filas > 0;
         }
-
 
         public bool MtEditarProveedor(ClProovedor proveedor)
         {
             string consulta = "update proovedor set nombre = @nombre, telefono = @telefono, email = @correo where idProovedor = @idProovedor";
 
             SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
-            cmd.Parameters.AddWithValue("@idProovedor", proveedor.idProovedor);   
+            cmd.Parameters.AddWithValue("@idProovedor", proveedor.idProovedor);
             cmd.Parameters.AddWithValue("@nombre", proveedor.nombre);
             cmd.Parameters.AddWithValue("@telefono", proveedor.telefono);
             cmd.Parameters.AddWithValue("@correo", proveedor.email);
@@ -231,10 +218,10 @@ namespace AppRestoSoft.Datos
                     proveedor.email = dataReader.GetString(3);
                 }
             }
-                oConex.MtCerrarConexion();
-            
-                return proveedor;
-            
+            oConex.MtCerrarConexion();
+
+            return proveedor;
+
         }
         public string MtObtenerNombreProveedor(int idProveedor)
         {
@@ -252,6 +239,36 @@ namespace AppRestoSoft.Datos
 
             return resultado?.ToString();
         }
+        public bool MtDesasociarInsumosProveedor(int idProveedor)
+        {
+            ClConexion oConex = new ClConexion();
+            SqlConnection cn = oConex.MtAbrirConexion();
+            string consulta = "update insumo set idProovedor = NULL where idProovedor = @id";
+            SqlCommand cmd = new SqlCommand(consulta, cn);
+            cmd.Parameters.AddWithValue("@id", idProveedor);
+            int filas = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+            return filas >= 0;
+        }
+        public DataTable MtListarProveedores()
+        {
+            ClConexion oConex = new ClConexion();
+            SqlConnection cn = oConex.MtAbrirConexion();
 
+            string query = @"
+            SELECT 
+                p.idProovedor,
+                p.nombre
+                FROM proovedor p";
+
+            DataTable dt = new DataTable();
+
+            using (SqlDataAdapter da = new SqlDataAdapter(query, cn))
+            {
+                da.Fill(dt);
+            }
+
+            return dt;
+        }
     }
 }

@@ -4,7 +4,6 @@ using gestionInventario.Datos;
 using gestionInventario.Logica;
 using gestionInventario.Modelo;
 using System;
-using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Web.UI;
@@ -20,35 +19,21 @@ namespace gestionInventario.Vista
         {
             if (!IsPostBack)
             {
-
                 cargarInsumos();
 
-                DataTable dtProveedores = ObtenerProveedores();
-                ddlProveedorEntrada.DataSource = dtProveedores;
+                DataTable dt = ObtenerProveedores();
+                ddlProveedorEntrada.DataSource = dt;
                 ddlProveedorEntrada.DataTextField = "nombre";
                 ddlProveedorEntrada.DataValueField = "idProovedor";
                 ddlProveedorEntrada.DataBind();
-
                 ddlProveedorEntrada.Items.Insert(0, new ListItem("Seleccione un proveedor", ""));
 
-                DataTable dtProveedoresEditar = ObtenerProveedores();
-                ddlInsumoEditar.DataSource = dtProveedoresEditar;
+                ddlInsumoEditar.DataSource = dt;
                 ddlInsumoEditar.DataTextField = "nombre";
                 ddlInsumoEditar.DataValueField = "idProovedor";
                 ddlInsumoEditar.DataBind();
-
                 ddlInsumoEditar.Items.Insert(0, new ListItem("Seleccione un proveedor", ""));
-
-
-
-
-
             }
-        }
-        protected string MostrarEstado(object estado)
-        {
-            if (estado == DBNull.Value) return " Disponible";
-            return Convert.ToInt32(estado) == 1 ? "Disponible" : "No disponible";
         }
 
         private DataTable ObtenerProveedores()
@@ -56,7 +41,7 @@ namespace gestionInventario.Vista
             ClConexion oConex = new ClConexion();
             SqlConnection cn = oConex.MtAbrirConexion();
 
-            string query = "SELECT idProovedor,nombre FROM proovedor";
+            string query = "SELECT idProovedor, nombre FROM proovedor";
             SqlDataAdapter da = new SqlDataAdapter(query, cn);
             DataTable dt = new DataTable();
             da.Fill(dt);
@@ -65,84 +50,56 @@ namespace gestionInventario.Vista
             return dt;
         }
 
-
-
         public void cargarInsumos()
         {
             DataTable dt = oInsumoL.MtListarInsumos();
-
-            if (dt != null)
-            {
-                rptInsumos.DataSource = dt;
-                rptInsumos.DataBind();
-            }
-
+            rptInsumos.DataSource = dt;
+            rptInsumos.DataBind();
         }
-
 
         protected void btnConfirmarEntrada_Click(object sender, EventArgs e)
         {
-            int cantidad = int.Parse(txtCantidadEntrada.Text);
-            string nombreInsumo = txtNombreEntrada.Text;
-            string UnidadMedida = txtUnidadEntrada.Text;
-            bool estado = false;
-            bool.TryParse(ddlEstado.SelectedValue, out estado);
+            ClInsumo obj = new ClInsumo();
+            obj.nombre = txtNombreEntrada.Text;
+            obj.unidadMedida = txtUnidadEntrada.Text;
+            obj.cantidadActual = txtCantidadEntrada.Text;
+            obj.idProovedor = Convert.ToInt32(ddlProveedorEntrada.SelectedValue);
+            obj.estado = ddlEstado.SelectedValue == "true";
 
-
-            int proveedor = Convert.ToInt32(ddlProveedorEntrada.SelectedValue);
-            ClInsumo objInsumo = new ClInsumo();
-            objInsumo.cantidadActual = cantidad.ToString();
-            objInsumo.unidadMedida = UnidadMedida;
-            objInsumo.nombre = nombreInsumo;
-            objInsumo.idProovedor = proveedor;
-            objInsumo.estado = estado;
-
-
-            bool resultado = oInsumoL.MtEntrarInsumo(objInsumo);
+            bool ok = oInsumoL.MtEntrarInsumo(obj);
 
             ClientScript.RegisterStartupScript(this.GetType(), "msg",
-                $"alert('{resultado}');", true);
+                $"alert('Registrado: {ok}');", true);
 
             cargarInsumos();
         }
-
 
         protected void btnConfirmarSalida_Click(object sender, EventArgs e)
         {
             int id = int.Parse(hfIdInsumoSalida.Value);
+            bool eliminado = oInsumoL.MtSacarInsumo(id);
 
-            ClInsumoL obj = new ClInsumoL();
-
-            bool eliminado = obj.MtSacarInsumo(id);
-
-            if (eliminado)
-            {
-
-            }
+            ClientScript.RegisterStartupScript(this.GetType(), "msg",
+                $"alert('Eliminado: {eliminado}');", true);
 
             cargarInsumos();
         }
-
 
         protected void btnConfirmarAjuste_Click(object sender, EventArgs e)
         {
-            int idInsumo = int.Parse(hfIdInsumoAjuste.Value);
+            int id = int.Parse(hfIdInsumoAjuste.Value);
             string nombre = txtNombreAjuste.Text;
-            string unidadMedida = txtUnidadAjuste.Text;
-            string cantidadActual = txtNuevoStock.Text;
+            string unidad = txtUnidadAjuste.Text;
+            string cantidad = txtNuevoStock.Text;
             bool estado = txtEstadoAjuste.SelectedValue == "true";
-            int idProovedor = Convert.ToInt32(ddlInsumoEditar.SelectedValue);
+            int proveedor = Convert.ToInt32(ddlInsumoEditar.SelectedValue);
 
-
-
-            string resultado = oInsumoL.MtAjustarInsumo(idInsumo, nombre, unidadMedida, cantidadActual, estado, idProovedor);
+            string resp = oInsumoL.MtAjustarInsumo(id, nombre, unidad, cantidad, estado, proveedor);
 
             ClientScript.RegisterStartupScript(this.GetType(), "msg",
-                $"alert('{resultado}');", true);
+                $"alert('{resp}');", true);
 
             cargarInsumos();
         }
-
-      
     }
 }

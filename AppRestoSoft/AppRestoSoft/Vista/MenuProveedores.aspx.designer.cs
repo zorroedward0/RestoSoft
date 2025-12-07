@@ -60,6 +60,15 @@ namespace AppRestoSoft.Vista
         protected global::System.Web.UI.WebControls.Button btnEliminar;
 
         /// <summary>
+        /// Control rptProveedores.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater rptProveedores;
+
+        /// <summary>
         /// Control txtProveedorNombre.
         /// </summary>
         /// <remarks>

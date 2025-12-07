@@ -8,10 +8,12 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="icon" type="image/x-icon" href="Imagenes/MesaFav.png" />
 </head>
-
+    
 <body>
+
+ 
     <form id="form1" runat="server" class="container py-4">
-        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+
         <button type="button" class="btn btn-success me-1"
             data-bs-toggle="modal"
             data-bs-target="#modalEntrada"
@@ -21,14 +23,13 @@
 
         <h3>Inventario de Insumos</h3>
 
-
         <table id="tblInsumos" class="table table-striped table-hover">
             <thead>
                 <tr>
                     <th>ID</th>
-                    <th>Nombre del Insumo</th>
-                    <th>Unidad de Medida</th>
-                    <th>Cantidad Actual</th>
+                    <th>Nombre</th>
+                    <th>Unidad</th>
+                    <th>Cantidad</th>
                     <th>Estado</th>
                     <th>ID Proveedor</th>
                     <th>Proveedor</th>
@@ -44,14 +45,11 @@
                             <td><%# Eval("nombre") %></td>
                             <td><%# Eval("unidadMedida") %></td>
                             <td><%# Eval("cantidadActual") %></td>
-
-                            <td><%# (Eval("estado") != DBNull.Value && Convert.ToInt32(Eval("estado")) == 1) ? "Disponible" : "No disponible" %></td>
+                            <td><%# Convert.ToInt32(Eval("estado")) == 1 ? "Disponible" : "No disponible" %></td>
                             <td><%# Eval("idProovedor") %></td>
                             <td><%# Eval("NombreProveedor") %></td>
 
                             <td>
-
-
 
                                 <button type="button" class="btn btn-danger me-1"
                                     data-bs-toggle="modal"
@@ -62,7 +60,6 @@
                                     Eliminar
                                 </button>
 
-
                                 <button type="button" class="btn btn-warning"
                                     data-bs-toggle="modal"
                                     data-bs-target="#modalAjuste"
@@ -71,17 +68,17 @@
                                     data-medida='<%# Eval("unidadMedida") %>'
                                     data-cantidad='<%# Eval("cantidadActual") %>'
                                     data-estado='<%# Eval("estado") %>'
-                                    data-proveedor='<%# Eval("NombreProveedor") %>'
+                                    data-proveedor='<%# Eval("idProovedor") %>'
                                     onclick="configurarModal(this, 'Ajuste')">
                                     Editar
                                 </button>
+
                             </td>
                         </tr>
                     </ItemTemplate>
                 </asp:Repeater>
             </tbody>
         </table>
-
 
 
         <div class="modal fade" id="modalEntrada" tabindex="-1">
@@ -103,20 +100,17 @@
                         <label class="mt-2">Unidad de Medida:</label>
                         <asp:TextBox ID="txtUnidadEntrada" runat="server" CssClass="form-control"></asp:TextBox>
 
-
                         <label class="mt-2">Cantidad Inicial:</label>
                         <asp:TextBox ID="txtCantidadEntrada" runat="server" CssClass="form-control" TextMode="Number"></asp:TextBox>
+
                         <label class="mt-2">Seleccione Proveedor:</label>
-                        <asp:DropDownList ID="ddlProveedorEntrada" runat="server" CssClass="form-control">
-                            <asp:ListItem Text="Seleccione un proveedor" Value="" />
-                        </asp:DropDownList>
+                        <asp:DropDownList ID="ddlProveedorEntrada" runat="server" CssClass="form-control"></asp:DropDownList>
 
                         <label class="mt-2">Seleccione Estado:</label>
                         <asp:DropDownList ID="ddlEstado" runat="server" CssClass="form-select mb-2">
                             <asp:ListItem Value="true">Disponible</asp:ListItem>
                             <asp:ListItem Value="false">No Disponible</asp:ListItem>
                         </asp:DropDownList>
-
 
                     </div>
 
@@ -133,7 +127,6 @@
         </div>
 
 
-
         <div class="modal fade" id="modalSalida" tabindex="-1">
             <div class="modal-dialog modal-dialog-centered">
                 <div class="modal-content p-3">
@@ -145,17 +138,12 @@
 
                     <div class="modal-body text-center">
 
-                        <h5 class="fw-bold">¿Desea eliminar este insumo del inventario?</h5>
+                        <h5 class="fw-bold">¿Desea eliminar este insumo?</h5>
 
                         <p class="mt-3 mb-0 fw-bold">Nombre del Insumo</p>
                         <p id="lblNombreEliminar" class="text-danger fw-bold" style="font-size: 18px;"></p>
 
                         <asp:HiddenField ID="hfIdInsumoSalida" runat="server" />
-
-                        <p class="mt-4 text-muted">
-                            Esta acción es <strong>definitiva e irreversible</strong>.<br />
-                            Si desea continuar pulse “Confirmar”.
-                        </p>
 
                     </div>
 
@@ -173,8 +161,6 @@
                 </div>
             </div>
         </div>
-
-
 
 
         <div class="modal fade" id="modalAjuste" tabindex="-1">
@@ -205,10 +191,8 @@
                             <asp:ListItem Value="false">No Disponible</asp:ListItem>
                         </asp:DropDownList>
 
-                        <label class="mt-2">Seleccionar Proveedor:</label>
-                        <asp:DropDownList ID="ddlInsumoEditar" runat="server" CssClass="form-control">
-                            <asp:ListItem Text="Seleccione un proveedor" Value="" />
-                        </asp:DropDownList>
+                        <label class="mt-2">Proveedor:</label>
+                        <asp:DropDownList ID="ddlInsumoEditar" runat="server" CssClass="form-control"></asp:DropDownList>
 
                     </div>
 
@@ -223,17 +207,8 @@
                 </div>
             </div>
         </div>
-        <a href="MenuProveedores.aspx" class="btn btn-primary">
-            Abrir Opciones
-        </a>
 
-
-
-
-
-
-
-
+        <a href="MenuProveedores.aspx" class="btn btn-primary mt-3">Opciones Proveedor</a>
 
 
         <script type="text/javascript">
@@ -246,35 +221,29 @@
                 var proveedor = $(btn).data('proveedor');
 
                 if (tipo === 'Entrada') {
-
-                    $("#<%=hfIdInsumoEntrada.ClientID%>").val(id);
+                    $("#<%=hfIdInsumoEntrada.ClientID%>").val("");
                     $("#<%=txtNombreEntrada.ClientID%>").val("");
                     $("#<%=txtUnidadEntrada.ClientID%>").val("");
                     $("#<%=txtCantidadEntrada.ClientID%>").val("");
                     $("#<%=ddlProveedorEntrada.ClientID%>").val("");
-
                 }
 
                 if (tipo === "Salida") {
-
                     $("#<%=hfIdInsumoSalida.ClientID%>").val(id);
-                    $("#lblInsumoSalida").text(nombre);
-
+                    $("#lblNombreEliminar").text(nombre);
                 }
 
                 if (tipo === "Ajuste") {
-
                     $("#<%=hfIdInsumoAjuste.ClientID%>").val(id);
                     $("#<%=txtNombreAjuste.ClientID%>").val(nombre);
                     $("#<%=txtUnidadAjuste.ClientID%>").val(medida);
                     $("#<%=txtNuevoStock.ClientID%>").val(cantidad);
                     $("#<%=ddlInsumoEditar.ClientID%>").val(proveedor);
-
                 }
 
             }
-
         </script>
+
         <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     </form>

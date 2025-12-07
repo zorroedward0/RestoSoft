@@ -1,9 +1,12 @@
 ﻿using AppRestoSoft.Datos;
 using AppRestoSoft.Logica;
+using gestionInventario.Logica;
 using gestionInventario.Modelo;
 using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Net;
 using System.Web;
@@ -12,16 +15,20 @@ using System.Web.UI.WebControls;
 
 namespace AppRestoSoft.Vista
 {
+    
     public partial class MenuProveedores : System.Web.UI.Page
     {
+        ClProveedorD oListarProveedor = new ClProveedorD();
         protected void Page_Load(object sender, EventArgs e)
         {
-            traerProovedor();
-            if (!IsPostBack)
+            cargarProveedores();
+            if (!IsPostBack) 
             {
-                traerProovedor();
+
+
             }
 
+            traerProovedor();
 
         }
 
@@ -48,8 +55,10 @@ namespace AppRestoSoft.Vista
             txtProveedorTelefono.Text = "";
             txtProveedorEmail.Text = "";
 
-
+            cargarProveedores();
         }
+
+
         protected void traerProovedor()
         {
             ClProveedorD oProovedorD = new ClProveedorD();
@@ -57,12 +66,12 @@ namespace AppRestoSoft.Vista
             List<ClProovedor> listaProovedor = oProovedorD.MtTraerProveedor();
 
         }
-    
+
         protected void txtBuscar_TextChanged(object sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(txtIdProovedorO.Text))
             {
-                return; 
+                return;
             }
 
             int idProveedor;
@@ -73,6 +82,7 @@ namespace AppRestoSoft.Vista
 
             btnEditar_Click(sender, e);
             btnEliminar_Click(sender, e);
+
         }
 
 
@@ -82,14 +92,14 @@ namespace AppRestoSoft.Vista
             traerProovedor();
             ClProveedorD oProveedor = new ClProveedorD();
             ClProovedor ListaProveedorId = oProveedor.MtObtenerProveedorPorId(idProveedor);
-            
+
 
 
             hfIdProveedorEditar.Value = (ListaProveedorId.idProovedor).ToString();
             txtEditarNombre.Text = ListaProveedorId.nombre;
             txtEditarTelefono.Text = ListaProveedorId.telefono;
             txtEditarEmail.Text = ListaProveedorId.email;
-
+            cargarProveedores();
         }
 
         protected void btnEliminar_Click(object sender, EventArgs e)
@@ -121,6 +131,7 @@ namespace AppRestoSoft.Vista
             lblNombreProveedorEliminar.Text = proveedor.nombre;
 
             ScriptManager.RegisterStartupScript(this, GetType(), "Pop", "abrirModalEliminar();", true);
+            cargarProveedores();
         }
 
 
@@ -141,7 +152,7 @@ namespace AppRestoSoft.Vista
 
             ClProveedorD oProveedorD = new ClProveedorD();
             oProveedorD.MtEditarProveedor(oProveedor);
-            
+            cargarProveedores();
         }
 
         protected void btnEliminarProveedor_Click(object sender, EventArgs e)
@@ -152,6 +163,17 @@ namespace AppRestoSoft.Vista
             oProveedorD.MtEliminarProveedor(idProovedorELiminar);
         }
 
+        public void cargarProveedores()
+        {
+            DataTable dt = oListarProveedor.MtListarProveedores();
 
+            if (dt != null)
+            {
+                rptProveedores.DataSource = dt;
+                rptProveedores.DataBind();
+            }
+
+        }
+        
     }
 }
