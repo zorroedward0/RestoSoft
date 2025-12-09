@@ -39,5 +39,23 @@ namespace AppRestoSoft.Vista
         {
             Response.Redirect("/Vista/InventarioInsumos.aspx");
         }
+
+        protected void btnRegitro_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("registroEmpleado.aspx");
+
+        }
+
+        protected void btnMenuProovedores_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("MenuProveedores.aspx");
+
+        }
+
+        protected void btnMenuInsumos_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("InventarioInsumos.aspx");
+
+        }
     }
 }

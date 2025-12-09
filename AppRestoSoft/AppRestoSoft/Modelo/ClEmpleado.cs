@@ -14,8 +14,8 @@ namespace asistenciaN.Modelo
         public string telefono { get; set; }
         public string email { get; set; }
         public string contraseña { get; set; }
-        public string estado { get; set; }
+        public int estado { get; set; }
         public string foto { get; set; }
-        public int idRol {  get; set; }
+        public int idRol { get; set; }
     }
 }

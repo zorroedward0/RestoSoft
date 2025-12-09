@@ -230,6 +230,7 @@
     <Content Include="Vista\css\stylesMenuPlatos.css" />
     <Content Include="Vista\css\stylesReservas.css" />
     <Content Include="Vista\css\stylesReservasE.css" />
+    <Content Include="Vista\editarEmpleado.aspx" />
     <Content Include="Vista\imagenesbg\bgimage1.jpg" />
     <Content Include="Vista\imagenesbg\bgimage2.jpg" />
     <Content Include="Vista\imagenesbg\bgimage3.jpg" />
@@ -243,6 +244,7 @@
     <Content Include="Vista\js\Notificacion-Meseros.js" />
     <Content Include="Vista\js\ReservaE.js" />
     <Content Include="Vista\js\Reservas.js" />
+    <Content Include="Vista\loginEmpleado.aspx" />
     <Content Include="Vista\MenuProveedores.aspx" />
     <Content Include="Vista\OlvidoContraseña.aspx" />
     <Content Include="Vista\OpcionesMesas.aspx" />
@@ -277,10 +279,10 @@
     <Content Include="Vista\platos\paisa.jpg" />
     <Content Include="Vista\platos\picada.jpg" />
     <Content Include="Vista\Principal.aspx" />
+    <Content Include="Vista\registroEmpleado.aspx" />
     <Content Include="Vista\ReservacionMesas.aspx" />
     <Content Include="Vista\ReservacionMesasE.aspx" />
     <Content Include="Vista\TipoPagos.aspx" />
-    <Content Include="Vista\RegisEmpleado.aspx" />
     <Content Include="Vista\RgEmpleado.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
@@ -335,6 +337,7 @@
     <Compile Include="Modelo\ClRol.cs" />
     <Compile Include="Modelo\ClUsuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Startup.cs" />
     <Compile Include="Vista\Administracion.Master.cs">
       <DependentUpon>Administracion.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -348,6 +351,13 @@
     </Compile>
     <Compile Include="Vista\AdminPage.aspx.designer.cs">
       <DependentUpon>AdminPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\AgregarPlato.aspx.cs">
+      <DependentUpon>AgregarPlato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\AgregarPlato.aspx.designer.cs">
+      <DependentUpon>AgregarPlato.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\asistencia.aspx.cs">
       <DependentUpon>asistencia.aspx</DependentUpon>
@@ -370,12 +380,33 @@
     <Compile Include="Vista\CambioContraseña.aspx.designer.cs">
       <DependentUpon>CambioContraseña.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Vista\CambioPlato.aspx.cs">
+      <DependentUpon>CambioPlato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\CambioPlato.aspx.designer.cs">
+      <DependentUpon>CambioPlato.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Vista\ConfirmacionPago.aspx.cs">
       <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Vista\ConfirmacionPago.aspx.designer.cs">
       <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\editarEmpleado.aspx.cs">
+      <DependentUpon>editarEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\editarEmpleado.aspx.designer.cs">
+      <DependentUpon>editarEmpleado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\loginEmpleado.aspx.cs">
+      <DependentUpon>loginEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\loginEmpleado.aspx.designer.cs">
+      <DependentUpon>loginEmpleado.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\MenuProveedores.aspx.cs">
       <DependentUpon>MenuProveedores.aspx</DependentUpon>
@@ -390,6 +421,13 @@
     </Compile>
     <Compile Include="Vista\OlvidoContraseña.aspx.designer.cs">
       <DependentUpon>OlvidoContraseña.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\registroEmpleado.aspx.cs">
+      <DependentUpon>registroEmpleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\registroEmpleado.aspx.designer.cs">
+      <DependentUpon>registroEmpleado.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\ReservacionMesas.aspx.cs">
       <DependentUpon>ReservacionMesas.aspx</DependentUpon>
@@ -461,13 +499,6 @@
     </Compile>
     <Compile Include="Vista\Principal.aspx.designer.cs">
       <DependentUpon>Principal.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="Vista\RegisEmpleado.aspx.cs">
-      <DependentUpon>RegisEmpleado.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Vista\RegisEmpleado.aspx.designer.cs">
-      <DependentUpon>RegisEmpleado.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\RgEmpleado.aspx.cs">
       <DependentUpon>RgEmpleado.aspx</DependentUpon>
