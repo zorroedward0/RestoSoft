@@ -58,14 +58,17 @@ namespace AppRestoSoft.Vista
                     btnLogin.Visible = false;
                     btnRegister.Visible = false;
                     btnSesion.Visible = true;
+                    btnEditar.Visible = true;
                 }
                 else
                 {
                     btnSesion.Visible = false;
+                    btnEditar.Visible = false;
                 }
 
                 CargarPlatos();
             }
+            RegistrarEnterParaModales(btnLogearse, btnRegistrar);
             if (Session["UsuarioLogueado"] != null)
             {
                 idUsuario = (int)Session["idUsuario"];
@@ -73,6 +76,40 @@ namespace AppRestoSoft.Vista
                 apellidoUsuarioQ = Session["apellido"].ToString();
             }
 
+        }
+        private void RegistrarEnterParaModales(Button botonLogin, Button botonRegistrar)
+        {
+            string script = @"
+     document.addEventListener('keypress', function(e) {
+
+         if (e.key === 'Enter') {
+
+        
+             var modalLogin = document.getElementById('Login');
+             var loginAbierto = modalLogin && modalLogin.classList.contains('show');
+
+          
+             var modalRegister = document.getElementById('Registrar');
+             var registerAbierto = modalRegister && modalRegister.classList.contains('show');
+
+             if (loginAbierto) {
+                 document.getElementById('" + botonLogin.ClientID + @"').click();
+             }
+
+             if (registerAbierto) {
+                 document.getElementById('" + botonRegistrar.ClientID + @"').click();
+             }
+         }
+     });
+ ";
+
+            ScriptManager.RegisterStartupScript(
+                this,
+                this.GetType(),
+                "enterMultiModal",
+                script,
+                true
+            );
         }
 
         private void CargarPlatos()
@@ -138,19 +175,22 @@ namespace AppRestoSoft.Vista
 
         protected void btnRegistro_Click(object sender, EventArgs e)
         {
-            Modelo.ClCliente NuevoRegistro = new Modelo.ClCliente();
-            NuevoRegistro.nombre = txtNombre.Text;
-            NuevoRegistro.apellido = txtApellido.Text;
-            NuevoRegistro.telefono = txtTelefono.Text;
-            NuevoRegistro.email = txtCorreo.Text;
-            NuevoRegistro.contraseña = txtContraseñaR.Text;
-
-            ClClienteD oUsuarioD = new ClClienteD();
-            bool registrado = oUsuarioD.MtRegistro(NuevoRegistro);
-
-            if (registrado)
+            if (!string.IsNullOrEmpty(txtNombre.Text) || !string.IsNullOrEmpty(txtApellido.Text) || !string.IsNullOrEmpty(txtTelefono.Text) || !string.IsNullOrEmpty(txtCorreo.Text) || !string.IsNullOrEmpty(txtContraseñaR.Text))
             {
-                string script = @"
+                ClCliente NuevoRegistro = new Modelo.ClCliente();
+                NuevoRegistro.nombre = txtNombre.Text;
+                NuevoRegistro.apellido = txtApellido.Text;
+                NuevoRegistro.telefono = txtTelefono.Text;
+                NuevoRegistro.email = txtCorreo.Text;
+                NuevoRegistro.contraseña = txtContraseñaR.Text;
+
+
+                ClClienteD oUsuarioD = new ClClienteD();
+                bool registrado = oUsuarioD.MtRegistro(NuevoRegistro);
+
+                if (registrado)
+                {
+                    string script = @"
                     Swal.fire({
                         icon: 'success',
                         title: 'Registrado',
@@ -163,9 +203,17 @@ namespace AppRestoSoft.Vista
                     });
                 ";
 
-                Session["swalRegistro"] = script;
-                Response.Redirect("Principal.aspx");
+                    Session["swalRegistro"] = script;
+                    Response.Redirect("Principal.aspx");
+                }
             }
+            else if (string.IsNullOrEmpty(txtNombre.Text) || string.IsNullOrEmpty(txtApellido.Text) || string.IsNullOrEmpty(txtTelefono.Text) || string.IsNullOrEmpty(txtCorreo.Text) || string.IsNullOrEmpty(txtContraseñaR.Text))
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Upss",
+"Swal.fire({ icon: 'error', title: 'Upss', text: 'No dejes espacios vacios', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
+
+
         }
 
         protected void btnSesion_Click(object sender, EventArgs e)
@@ -227,6 +275,11 @@ namespace AppRestoSoft.Vista
                     "&apellidoUsuario=" + apellidoUsuarioQ
                 );
             }
+        }
+
+        protected void btnEditar_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("CambioContraseña.aspx?idUsuario=" + idUsuario);
         }
     }
 }
