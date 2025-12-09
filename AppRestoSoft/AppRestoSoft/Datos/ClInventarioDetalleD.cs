@@ -6,6 +6,7 @@ using System.Linq;
 using System.Web;
 using AppRestoSoft.Datos;
 using AppRestoSoft.Logica;
+using AppRestoSoft.Modelo;
 
 namespace gestionInventario.Datos
 {

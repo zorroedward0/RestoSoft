@@ -7,11 +7,11 @@
 // </generado automáticamente>
 //------------------------------------------------------------------------------
 
-namespace AppRestoSoft.Vista.pruebabasPago
+namespace AppRestoSoft.Vista
 {
 
 
-    public partial class PuntoVistaCosina
+    public partial class CambiarContraseña
     {
 
         /// <summary>
@@ -24,39 +24,48 @@ namespace AppRestoSoft.Vista.pruebabasPago
         protected global::System.Web.UI.HtmlControls.HtmlForm form1;
 
         /// <summary>
-        /// Control ScriptManager1.
+        /// Control lblMensaje.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.ScriptManager ScriptManager1;
+        protected global::System.Web.UI.WebControls.Label lblMensaje;
 
         /// <summary>
-        /// Control upCocina.
+        /// Control panelCambio.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.UpdatePanel upCocina;
+        protected global::System.Web.UI.WebControls.Panel panelCambio;
 
         /// <summary>
-        /// Control gvCocina.
+        /// Control txtNueva1.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.GridView gvCocina;
+        protected global::System.Web.UI.WebControls.TextBox txtNueva1;
 
         /// <summary>
-        /// Control btnInforme.
+        /// Control txtConfirmacion.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnInforme;
+        protected global::System.Web.UI.WebControls.TextBox txtConfirmacion;
+
+        /// <summary>
+        /// Control btnCambiar.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnCambiar;
     }
 }

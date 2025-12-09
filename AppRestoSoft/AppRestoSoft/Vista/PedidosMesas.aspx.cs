@@ -31,9 +31,8 @@ namespace AppRestoSoft.Vista
 
             if (!IsPostBack)
             {
-                cargarMesas();
-
             }
+
         }
 
         protected void estadoMesas(object sender, RepeaterItemEventArgs e)

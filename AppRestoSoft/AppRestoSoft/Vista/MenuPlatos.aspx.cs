@@ -1,4 +1,5 @@
-﻿using AppRestoSoft.Logica;
+﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
 using System;
 using System.Collections.Generic;
@@ -17,6 +18,17 @@ namespace AppRestoSoft.Vista
             if (!IsPostBack)
             {
                 CargarPlatos();
+                ClPlatoCategoriaD objPlatoC = new ClPlatoCategoriaD();
+                var listaDeDatos = objPlatoC.MtListarPlatoCategoria();
+                ddlCategoria.DataSource = listaDeDatos;
+                ddlCategoria.DataTextField = "platoCategoria";
+                ddlCategoria.DataValueField = "idPlatoCategoria";
+                ddlCategoria.DataBind();
+
+                ddlCategoriaC.DataSource = listaDeDatos;
+                ddlCategoriaC.DataTextField = "platoCategoria";
+                ddlCategoriaC.DataValueField = "idPlatoCategoria";
+                ddlCategoriaC.DataBind();
             }
         }
 
@@ -45,6 +57,8 @@ namespace AppRestoSoft.Vista
 
             bool disponible = false;
             bool.TryParse(ddlDisponible.SelectedValue, out disponible);
+
+            int idCategoria = Convert.ToInt32(ddlCategoria.SelectedValue);
 
             string imagenUrl = hfImagen.Value ?? string.Empty;
 
@@ -96,6 +110,7 @@ true
             plato.especial = especial;
             plato.disponible = disponible;
             plato.imagen = imagenUrl;
+            plato.idPlatoCategoria = idCategoria;
 
 
             Session["platoEditar"] = plato;
@@ -146,7 +161,7 @@ true
 
             bool disponible = false;
             bool.TryParse(ddlDisponibleC.Text, out disponible);
-
+            int idCategoria = Convert.ToInt32(ddlCategoriaC.SelectedValue);
             string imagenUrl = imgPreviewC.ImageUrl ?? string.Empty;
 
             if (fuImagenNuevaC.HasFile)
@@ -196,15 +211,20 @@ true
             plato.especial = especial;
             plato.disponible = disponible;
             plato.imagen = imagenUrl;
+            plato.idPlatoCategoria = idCategoria;
 
 
-            Session["platoEditar"] = plato;
 
             ClPlatoL objPlatoD = new ClPlatoL();
             objPlatoD.MtRegitrarPlatoL(plato);
 
 
             CargarPlatos();
+        }
+
+        protected void lkVolver_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("AdminPage.aspx");
         }
     }
 

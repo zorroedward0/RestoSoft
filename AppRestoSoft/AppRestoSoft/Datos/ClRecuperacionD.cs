@@ -1,0 +1,107 @@
+﻿using Microsoft.AspNetCore.Identity;
+using System;
+using System.Data;
+using System.Data.SqlClient;
+
+namespace AppRestoSoft.Datos
+{
+    public class ClRecuperacionD
+    {
+
+        public bool GenerarToken(string correo, string dominio)
+        {
+            ClConexion con = new ClConexion();
+            SqlConnection cn = con.MtAbrirConexion();
+
+
+            string consulta = "SELECT idCliente FROM cliente WHERE email = @correo";
+            SqlCommand cmd = new SqlCommand(consulta, cn);
+            cmd.Parameters.AddWithValue("@correo", correo);
+
+            object result = cmd.ExecuteScalar();
+
+            if (result == null)
+            {
+                con.MtCerrarConexion();
+                return false;
+            }
+
+            int idCliente = Convert.ToInt32(result);
+
+            string token = Guid.NewGuid().ToString();
+            DateTime expiracion = DateTime.Now.AddMinutes(30);
+
+            string update = @"UPDATE cliente 
+                              SET tokenRecuperacion = @token,
+                                  tokenExpiracion = @exp 
+                              WHERE idCliente = @id";
+
+            SqlCommand cmd2 = new SqlCommand(update, cn);
+            cmd2.Parameters.AddWithValue("@token", token);
+            cmd2.Parameters.AddWithValue("@exp", expiracion);
+            cmd2.Parameters.AddWithValue("@id", idCliente);
+
+            cmd2.ExecuteNonQuery();
+            con.MtCerrarConexion();
+
+
+            string enlace = dominio + "/Vista/CambiarContrasena.aspx?token=" + token;
+
+            ClCorreoD.EnviarCorreo(correo, "Recuperar contraseña",
+                "Haz clic en el siguiente enlace para restablecer tu contraseña:\n\n" + enlace);
+
+            return true;
+        }
+
+
+        public int ValidarToken(string token)
+        {
+            if (string.IsNullOrEmpty(token))
+                return -1;
+
+            ClConexion con = new ClConexion();
+            SqlConnection cn = con.MtAbrirConexion();
+
+            string consulta = @"SELECT idCliente 
+                                FROM cliente 
+                                WHERE tokenRecuperacion = @token
+                                  AND tokenExpiracion > GETDATE()";
+
+            SqlCommand cmd = new SqlCommand(consulta, cn);
+            cmd.Parameters.AddWithValue("@token", token);
+
+            object result = cmd.ExecuteScalar();
+            con.MtCerrarConexion();
+
+            if (result == null)
+                return -1;
+
+            return Convert.ToInt32(result);
+        }
+
+        public bool CambiarContrasena(int idCliente, string nuevaPass)
+        {
+
+            var hasher = new PasswordHasher<string>();
+            string hash = hasher.HashPassword(null, nuevaPass);
+
+            ClConexion con = new ClConexion();
+            SqlConnection cn = con.MtAbrirConexion();
+
+            string update = @"UPDATE cliente
+                              SET contraseña = @pass,
+                                  tokenRecuperacion = NULL,
+                                  tokenExpiracion = NULL
+                              WHERE idCliente = @id";
+
+            SqlCommand cmd = new SqlCommand(update, cn);
+            cmd.Parameters.AddWithValue("@pass", hash);
+            cmd.Parameters.AddWithValue("@id", idCliente);
+
+            int filas = cmd.ExecuteNonQuery();
+            con.MtCerrarConexion();
+
+            return filas > 0;
+        }
+    }
+}

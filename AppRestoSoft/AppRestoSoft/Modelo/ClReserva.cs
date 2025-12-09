@@ -7,9 +7,12 @@ namespace AppRestoSoft.Modelo
 {
     public class ClReserva
     {
-    public DateTime fecha {  get; set; }
-    public TimeSpan hora {  get; set; }
-    public int idCliente { get; set; }
-    public int idMesa { get; set; }
+        public int idReserva { get; set; }
+        public string fecha { get; set; }
+        public TimeSpan hora { get; set; }
+        public int idCliente { get; set; }
+        public int idMesa { get; set; }
+        public int capacidad { get; set; }
+
     }
 }

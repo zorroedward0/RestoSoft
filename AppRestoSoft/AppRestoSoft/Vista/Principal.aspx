@@ -8,9 +8,6 @@
     <title>Restaurante La Guaca </title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="\vista\css\styles.css" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <link href="\vista\css\styles.css" rel="stylesheet" />
     <link href="css/styles.css" rel="stylesheet" />
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
@@ -47,6 +44,7 @@
                             <asp:Button ID="btnLogin" runat="server" Text="Login" CssClass="text-dark dropdown-item" data-bd-target="#Login" OnClientClick="var Login = new bootstrap.Modal(document.getElementById('Login')); Login.show(); return false;" />
                             <asp:Button ID="btnRegister" runat="server" Text="Registrar" CssClass="text-dark dropdown-item" data-bd-target="#Registrar" OnClientClick="var Registrar = new bootstrap.Modal(document.getElementById('Registrar')); Registrar.show(); return false;" />
                             <asp:Button ID="btnSesion" runat="server" Text="Cerrar Sesión" CssClass="text-dark dropdown-item" OnClick="btnSesion_Click" />
+                            <asp:Button ID="btnEditar" runat="server" Text="Cambiar Contraseña" CssClass="text-dark dropdown-item" OnClick="btnEditar_Click"/>
                         </ul>
                     </div>
                    <button runat="server" id="btnReserva" onserverclick="btnReserva_Click"
@@ -90,6 +88,8 @@
                                             <div class="d-grid">
                                                 <asp:Button ID="btnLogearse" runat="server" Text="Iniciar Sesion" OnClick="btnIngreso" CssClass="btn btn-dark text-white" UseSubmitBehavior="false" /><br />
                                             </div>
+
+                                           <a href="OlvidoContraseña.aspx" style="text-decoration:none; color:grey;font-size:smaller">¿no recuerdas tu contraseña?</a>
 
 
                                             <asp:Label ID="lblMensaje" runat="server" Text=""></asp:Label>

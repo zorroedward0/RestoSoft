@@ -1,5 +1,7 @@
 ﻿using AppRestoSoft.Datos;
+using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
+using Microsoft.Reporting.Map.WebForms.BingMaps;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,8 +13,8 @@ namespace AppRestoSoft.Vista
 {
     public partial class ReservacionMesas : System.Web.UI.Page
     {
-       
-    
+
+
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
@@ -22,58 +24,104 @@ namespace AppRestoSoft.Vista
                 hfIdusuario.Value = Request.QueryString["idUsuario"];
                 string nombre = Request.QueryString["nombreUsuario"];
                 string apellido = Request.QueryString["apellidoUsuario"];
-                txtNombreUsuario.Text = nombre +" "+ apellido;
+                txtNombreUsuario.Text = nombre + " " + apellido;
+
             }
             cargarReservas();
         }
+
         protected void cargarReservas()
         {
+            if (hfIdusuario.Value == "" || hfIdusuario.Value == null)
+            {
+                Response.Redirect("Principal.aspx");
+            }
             int idClientec = Convert.ToInt32(hfIdusuario.Value);
-            ClReservaD oReserva = new ClReservaD();
-            List<ClReserva> listaReservas = oReserva.MtListarReservas(idClientec);
+            ClReservaL oReserva = new ClReservaL();
+            List<ClReserva> listaReservas = oReserva.MtListarReservasL(idClientec);
             rptReservas.DataSource = listaReservas;
             rptReservas.DataBind();
         }
         protected void cargarMesas()
         {
-            ClMesasD oMesas = new ClMesasD();
-            List<ClMesa> listaMesas = oMesas.MtCargarMesas();
+            ClMesaL oMesas = new ClMesaL();
+            List<ClMesa> listaMesas = oMesas.MtListarMesasL();
             rptMesas.DataSource = listaMesas;
             rptMesas.DataBind();
         }
 
+
+      
         protected void btnReservar_Click(object sender, EventArgs e)
         {
 
+            int idCliente = Convert.ToInt32(Request.QueryString["idUsuario"]);
+            string fecha = txtFecha.Text ?? string.Empty;
+            string hora = txtHora.Text ?? string.Empty;
+            int idMesaS;
+            if (hfMesaSeleccionada.Value == "")
+            {
+                idMesaS = Convert.ToInt32(hfMesaSeleccionada.Value);
+            }
+            else
+            {
+                idMesaS = Convert.ToInt32(hfMesaSeleccionada.Value);
+            }
 
-
-            int idClientec = Convert.ToInt32(hfIdusuario.Value);
-            string fecha = txtFecha.Text;
-            string hora = txtHora.Text;
             ClReserva reserva = new ClReserva();
-            string mesa = hfMesaSeleccionada.Value;
-            reserva.idMesa = Convert.ToInt32(mesa);
-            reserva.idCliente = idClientec;
-            reserva.fecha = Convert.ToDateTime(fecha);
+            reserva.fecha = fecha;
             reserva.hora = TimeSpan.Parse(hora);
+            reserva.idMesa = idMesaS;
+            reserva.idCliente = idCliente;
+            
 
-            ClReservaD oReserva = new ClReservaD();
-            oReserva.MtRegistrarReserva(reserva);
+            ClReservaL objReservaL = new ClReservaL();
+            int reservado = objReservaL.MtRegistrarReservaL(reserva);
+            if (reservado == -1)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Upss",
+                       "Swal.fire({ icon: 'warning', title: 'Upss', text: 'Ya existe una reserva con las mismas caracteristicas', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);   
+            }
 
-            string script = @"Swal.fire({
-                icon: 'success',
-                title: 'Se ha creado la reserva correctamente',
-                showConfirmButton: false,
-                timer: 1000
-                }).then(() => {
-                var modal = bootstrap.Modal.getInstance(document.getElementById('login'));
-                if (modal) modal.hide();
-});";
-            ScriptManager.RegisterStartupScript(this, GetType(), "LoginExitoso", script, true);
+            else if (reservado == 0)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Upss",
+                       "Swal.fire({ icon: 'error', title: 'Upss', text: 'No se a podido crear su reserva', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
+            else if (reservado > 0)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Felicidades",
+                        "Swal.fire({ icon: 'success', title: 'Felicidades', text: 'Se ha reservado correctamente', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
 
 
         }
 
 
+
+        protected void btnEliminar_Click(object sender, EventArgs e)
+        {
+            Button btnEliminar = (Button)sender;
+
+            ClReservaL oReserva = new ClReservaL();
+            ClMesa oEstado = new ClMesa();
+
+            ScriptManager.RegisterStartupScript(
+this,
+this.GetType(),
+"SwalSuccess",
+"Swal.fire({icon:'success', title:'Operación exitosa', text:'informacion actualizada Corectamente', confirmButtonText:'Aceptar'});",
+true
+);
+
+            int idReserva = 0;
+            int.TryParse(hdIdEliminarE.Value, out idReserva);
+
+
+            oReserva.MtEliminarReservaL(idReserva);
+
+            cargarReservas();
+
+        }
     }
 }

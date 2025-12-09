@@ -7,7 +7,7 @@
 
 
     document.getElementById(ddlEspecialCId).value = false;
-    document.getElementById(ddlDisponibleCId).value = false;
+    document.getElementById(ddlDisponibleCId).value = true;
 
 
     var imgPreview = document.getElementById(imgPreviewCId);
@@ -40,15 +40,18 @@ function abrirModalEditar(btn) {
     var imagen = btn.getAttribute("data-imagen");
     var especial = btn.getAttribute("data-especial");
     var disponible = btn.getAttribute("data-disponible");
+    var idPlatoCategoria = btn.getAttribute("data-idPlatoCategoria");
+    var platoCategoria = btn.getAttribute("data-platoCategoria");
 
     document.getElementById(txtIdPlatoId).value = id;
     document.getElementById(txtNombrePlatoId).value = nombre;
     document.getElementById(txtDescripcionId).value = descripcion;
     document.getElementById(txtPrecioId).value = precio;
+    document.getElementById("ddlCategoria").value = (idPlatoCategoria);
 
 
-    document.getElementById(ddlEspecialId).SelectedValue = (especial === "True" || especial === "true") ? "true" : "false";
-    document.getElementById(ddlDisponibleId).SelectedValue = (disponible === "True" || disponible === "true") ? "true" : "false";
+    document.getElementById(ddlEspecialId).value = (especial === "True" || especial === "true") ? "true" : "false";
+    document.getElementById(ddlDisponibleId).value = (disponible === "True" || disponible === "true") ? "true" : "false";
 
 
 
