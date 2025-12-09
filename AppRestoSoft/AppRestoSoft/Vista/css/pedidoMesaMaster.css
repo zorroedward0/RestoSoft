@@ -1,0 +1,53 @@
+﻿
+.pagina-pedidos {
+    background-color: #FFF7E6;
+    min-height: 100vh;
+    padding-bottom: 40px;<
+}
+
+
+.header-principal {
+    width: 100%;
+    padding: 15px 20px;
+    background: linear-gradient(90deg, #F5E0C3, #E2C29F);
+    border-bottom: 3px solid #C9A27A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-radius: 0 0 12px 12px;
+}
+
+.header-titulo {
+    margin: 0;
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-weight: 700;
+    color: #5A3825;
+    text-align: center;
+}
+
+
+.header-btn-volver {
+    position: absolute;
+    left: 20px;
+}
+
+.boton-volver {
+    background-color: #8B5E3C !important;
+    color: #fff !important;
+    padding: 8px 16px !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+
+    .boton-volver:hover {
+        background-color: #5A3825 !important;
+        transform: scale(1.05);
+    }
+
+
+.contenido-pedidos {
+    padding-top: 20px;
+}

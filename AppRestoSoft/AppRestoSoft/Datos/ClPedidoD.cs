@@ -2,40 +2,19 @@
 using AppRestoSoft.Modelo;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
 using System.Data.SqlClient;
-using System.Drawing;
-using System.Linq;
-using System.Web;
 
 namespace AppRestoSoft.Logica
 {
     public class ClPedidoD
     {
         ClConexion oConex = new ClConexion();
+
         public List<ClPedidoCocina> ListarCocina()
         {
             List<ClPedidoCocina> lista = new List<ClPedidoCocina>();
-
-            string sql = @"
-        SELECT 
-    m.numeroMesa AS Mesa,
-    pl.nombrePlato AS Plato,
-    p.observaciones AS Observaciones, 
-    ep.estadoPedido AS Estado
-FROM pedido p
-INNER JOIN pedidoMesa pm 
-    ON pm.idPedido = p.idPedido
-INNER JOIN mesa m 
-    ON m.idMesa = pm.idMesa
-INNER JOIN detallePedido dp 
-    ON dp.idPedido = p.idPedido
-INNER JOIN plato pl 
-    ON pl.idPlato = dp.idPlato
-INNER JOIN estadoPedido ep 
-    ON ep.idEstadoPedido = p.idEstadoPedido
-ORDER BY m.numeroMesa, p.idPedido";
+            string sql = "SELECT m.numeroMesa AS Mesa, pl.nombrePlato AS Plato, p.observaciones AS Observaciones, ep.estadoPedido AS Estado FROM pedido p INNER JOIN pedidoMesa pm ON pm.idPedido = p.idPedido INNER JOIN mesa m ON m.idMesa = pm.idMesa INNER JOIN detallePedido dp ON dp.idPedido = p.idPedido INNER JOIN plato pl ON pl.idPlato = dp.idPlato INNER JOIN estadoPedido ep ON ep.idEstadoPedido = p.idEstadoPedido ORDER BY m.numeroMesa, p.idPedido";
 
             SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             SqlDataReader dr = cmd.ExecuteReader();
@@ -56,66 +35,108 @@ ORDER BY m.numeroMesa, p.idPedido";
             return lista;
         }
 
-        public DataTable MtObtenerPedidoCompletoPorMesa(int numeroMesa)
+        public DataTable MtObtenerPedidoActivoMesa(int idMesa)
         {
-            ClConexion oCon = new ClConexion();
+            string sql = "SELECT TOP 1 p.idPedido, p.idEstadoPedido, ep.estadoPedido, m.numeroMesa FROM pedido p INNER JOIN pedidoMesa pm ON pm.idPedido = p.idPedido INNER JOIN mesa m ON m.idMesa = pm.idMesa INNER JOIN estadoPedido ep ON ep.idEstadoPedido = p.idEstadoPedido WHERE m.idMesa = @idMesa AND p.idEstadoPedido NOT IN (6,7) ORDER BY p.idPedido DESC";
 
-            string consulta = @"select m.numeroMesa, p.idPedido, ep.estadoPedido, pl.nombrePlato, dp.cantidad, pl.precio, (dp.cantidad * pl.precio) as subtotal from mesa m inner join pedidoMesa pm on m.idMesa = pm.idMesa inner join pedido p on pm.idPedido = p.idPedido inner join estadoPedido ep on p.idEstadoPedido = ep.idEstadoPedido inner join detallePedido dp on p.idPedido = dp.idPedido inner join plato pl on dp.idPlato = pl.idPlato where m.numeroMesa = @numeroMesa order by pl.nombrePlato asc;
-";
-
-            SqlDataAdapter da = new SqlDataAdapter(consulta, oCon.MtAbrirConexion());
-            da.SelectCommand.Parameters.AddWithValue("@numeroMesa", numeroMesa);
+            SqlDataAdapter da = new SqlDataAdapter(sql, oConex.MtAbrirConexion());
+            da.SelectCommand.Parameters.AddWithValue("@idMesa", idMesa);
 
             DataTable tabla = new DataTable();
             da.Fill(tabla);
 
+            oConex.MtCerrarConexion();
+            return tabla;
+        }
+
+        public DataTable MtObtenerPlatosPedido(int idPedido)
+        {
+            string sql = "select pl.nombrePlato, pl.imagen, dp.cantidad, pl.precio, dp.idDetallePedido, dp.idPlato, dp.idPedido, (dp.cantidad * pl.precio) as subtotal from detallePedido dp inner join plato pl on pl.idPlato = dp.idPlato where dp.idPedido = @idPedido and (dp.idEstadoDetallePedido is null or dp.idEstadoDetallePedido = 1)";
+
+
+            SqlDataAdapter da = new SqlDataAdapter(sql, oConex.MtAbrirConexion());
+            da.SelectCommand.Parameters.AddWithValue("@idPedido", idPedido);
+
+            DataTable tabla = new DataTable();
+            da.Fill(tabla);
+
+            oConex.MtCerrarConexion();
+            return tabla;
+        }
+
+        public DataTable MtObtenerPlatoPorDetalle(int idDetallePedido)
+        {
+            string sql = "select pl.nombrePlato, pl.imagen, dp.cantidad, pl.precio, dp.idDetallePedido, dp.idPlato, dp.idPedido, (dp.cantidad * pl.precio) as subtotal from detallePedido dp inner join plato pl on pl.idPlato = dp.idPlato where dp.idDetallePedido = @idDetallePedido";
+
+            SqlDataAdapter da = new SqlDataAdapter(sql, oConex.MtAbrirConexion());
+            da.SelectCommand.Parameters.AddWithValue("@idDetallePedido", idDetallePedido);
+
+            DataTable tabla = new DataTable();
+            da.Fill(tabla);
+
+            oConex.MtCerrarConexion();
             return tabla;
         }
 
 
+
         public int MtObtenerTotalMesa(int numeroMesa)
         {
-            ClConexion oCon = new ClConexion();
+            string sql = "SELECT SUM(dp.cantidad * pl.precio) AS totalpedido FROM pedido p INNER JOIN pedidoMesa pm ON pm.idPedido = p.idPedido INNER JOIN mesa m ON m.idMesa = pm.idMesa INNER JOIN detallePedido dp ON p.idPedido = dp.idPedido INNER JOIN plato pl ON dp.idPlato = pl.idPlato WHERE m.numeroMesa = @numeroMesa AND p.idEstadoPedido NOT IN (6,7)";
 
-            string consulta = @"select sum(dp.cantidad * pl.precio) as totalpedido from mesa m inner join pedidomesa pm on m.idmesa = pm.idmesa inner join pedido p on pm.idpedido = p.idpedido inner join detallepedido dp on p.idpedido = dp.idpedido inner join plato pl on dp.idplato = pl.idplato where m.numeromesa = @numeroMesa;";
-
-            SqlCommand cmd = new SqlCommand(consulta, oCon.MtAbrirConexion());
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@numeroMesa", numeroMesa);
 
-            var resultado = cmd.ExecuteScalar();
+            var result = cmd.ExecuteScalar();
+            oConex.MtCerrarConexion();
 
-            oCon.MtCerrarConexion();
-
-            return resultado == DBNull.Value ? 0 : Convert.ToInt32(resultado);
-
-
+            return result == DBNull.Value ? 0 : Convert.ToInt32(result);
         }
-
 
         public bool MtCambiarEstadoPedidoPorMesa(int numeroMesa, int estadoPedido)
         {
-            string consulta = @"update p set p.idEstadoPedido = @estado from pedido p inner join pedidoMesa pm on pm.idPedido = p.idPedido inner join mesa m on m.idMesa = pm.idMesa where m.numeroMesa = @numeroMesa;";
+            string sql = "UPDATE p SET p.idEstadoPedido = @estado FROM pedido p INNER JOIN pedidoMesa pm ON pm.idPedido = p.idPedido INNER JOIN mesa m ON m.idMesa = pm.idMesa WHERE m.numeroMesa = @numeroMesa";
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
-
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@estado", estadoPedido);
             cmd.Parameters.AddWithValue("@numeroMesa", numeroMesa);
 
             int filas = cmd.ExecuteNonQuery();
-
             oConex.MtCerrarConexion();
 
             return filas > 0;
         }
 
+        public DataTable MtNotificacionPedido(int idEmpleado)
+        {
+            string consulta = "SELECT pm.idMesa, p.idPedido FROM pedido p INNER JOIN pedidomesa pm ON pm.idPedido = p.idPedido WHERE p.idEmpleado = @idEmpleado AND p.idEstadoPedido = 3";
+            SqlDataAdapter da = new SqlDataAdapter(consulta, oConex.MtAbrirConexion());
+            da.SelectCommand.Parameters.AddWithValue("@idEmpleado", idEmpleado);
+
+            DataTable tabla = new DataTable();
+            da.Fill(tabla);
+            oConex.MtCerrarConexion();
+            return tabla;
+        }
+
+        public bool MtCambiadoEstadoPedido(int idEstadoPedido, int idPedido)
+        {
+            string sql = "UPDATE pedido SET idEstadoPedido = @idEstadoPedido WHERE idPedido = @idPedido";
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
+            cmd.Parameters.AddWithValue("@idEstadoPedido", idEstadoPedido);
+            cmd.Parameters.AddWithValue("@idPedido", idPedido);
+
+            int filas = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+            return filas > 0;
+        }
 
 
         public bool CambiarEstadoDetalle(int idDetalle, string estado)
         {
-            SqlCommand cmd = new SqlCommand(
-                "UPDATE detallePedido SET estado = @estado WHERE idDetallePedido = @idDetalle",
-                oConex.MtAbrirConexion());
+            string sql = "UPDATE detallePedido SET estado = @estado WHERE idDetallePedido = @idDetalle";
 
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@estado", estado);
             cmd.Parameters.AddWithValue("@idDetalle", idDetalle);
 
@@ -125,36 +146,27 @@ ORDER BY m.numeroMesa, p.idPedido";
             return filas > 0;
         }
 
-        
         public bool CrearPedidoMesa(int idMesa, int idPedido)
         {
-            string consulta = "insert into pedidoMesa (idPedido,idMesa) values (@idPedido,@idMesa)";
+            string sql = "INSERT INTO pedidoMesa (idPedido, idMesa) VALUES (@idPedido, @idMesa)";
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
-
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@idPedido", idPedido);
             cmd.Parameters.AddWithValue("@idMesa", idMesa);
 
             int insertar = cmd.ExecuteNonQuery();
-
             oConex.MtCerrarConexion();
 
             return insertar > 0;
-
         }
 
-        public int CrearPedido(int idEmpleado , int idCliente)
+        public int CrearPedido(int idEmpleado, int idCliente)
         {
+            string sql = "INSERT INTO pedido (observaciones, idEmpleado, idCliente, idEstadoPedido) OUTPUT INSERTED.idPedido VALUES ('Sin Observaciones', @idEmpleado, @idCliente, 1)";
 
-            string consulta = "insert into pedido (observaciones,idEmpleado,idCliente,idEstadoPedido) output inserted.idPedido  values (@observaciones,@idEmpleado,@idCliente,@idEstadoPedido)";
-
-            SqlCommand cmd = new SqlCommand(consulta,oConex.MtAbrirConexion());
-
-            cmd.Parameters.AddWithValue("@observaciones","Sin Observaciones");
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@idEmpleado", idEmpleado);
             cmd.Parameters.AddWithValue("@idCliente", idCliente);
-            cmd.Parameters.AddWithValue("@idEstadoPedido", 1);
-
 
             int id = (int)cmd.ExecuteScalar();
             oConex.MtCerrarConexion();
@@ -162,27 +174,103 @@ ORDER BY m.numeroMesa, p.idPedido";
             return id;
         }
 
-
-        public bool CrearDetallePedido (int idPedido, int idPlato,int cantidad)
+        public bool CrearDetallePedido(int idPedido, int idPlato, int cantidad)
         {
-            string consulta = "insert into detallePedido (idPedido,idPlato,cantidad) values (@idPedido,@idPlato,@cantidad)";
+            string sql = "INSERT INTO detallePedido (idPedido, idPlato, cantidad) VALUES (@idPedido, @idPlato, @cantidad)";
 
-            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
-
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@idPedido", idPedido);
             cmd.Parameters.AddWithValue("@idPlato", idPlato);
             cmd.Parameters.AddWithValue("@cantidad", cantidad);
 
             int insertar = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
 
+            return insertar > 0;
+        }
+
+        public bool devolucionPedido(DateTime fecha, string motivo, decimal montoDevolucion, int idPedido)
+        {
+            string sql = "INSERT INTO devolucion (fecha, motivo, montoDevolucion, idPedido) VALUES (@fecha, @motivo, @montoDevolucion, @idPedido)";
+
+            SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
+            cmd.Parameters.AddWithValue("@fecha", fecha);
+            cmd.Parameters.AddWithValue("@motivo", motivo);
+            cmd.Parameters.AddWithValue("@montoDevolucion", montoDevolucion);
+            cmd.Parameters.AddWithValue("@idPedido", idPedido);
+
+            int insertar = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+
+            return insertar > 0;
+        }
+
+        public bool agregarPlatoPedido(int idPlato, int cantidad, int idPedido)
+        {
+            string consulta = "insert into detallePedido (idPlato,cantidad,idPedido) values (@idPlato,@cantidad,@idPedido)";
+
+            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
+
+            cmd.Parameters.AddWithValue("@idPlato", idPlato);
+            cmd.Parameters.AddWithValue("@cantidad", cantidad);
+            cmd.Parameters.AddWithValue("@idPedido", idPedido);
+
+            int insertar = cmd.ExecuteNonQuery();
             oConex.MtCerrarConexion();
             return insertar > 0;
         }
 
+        public bool cambioPlatoPedido(int idDetallePedido, string observacion, int idPlato, int idPlatoCambio)
+        {
+            string consulta = "insert into cambioPlato (idDetallePedido,observacion,idPlato,idPlatoCambio) values (@idDetallePedido,@observacion,@idPlato,@idPlatoCambio)";
 
+            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
 
+            cmd.Parameters.AddWithValue("@idDetallePedido", idDetallePedido);
+            cmd.Parameters.AddWithValue("@observacion", observacion);
+            cmd.Parameters.AddWithValue("@idPlato", idPlato);
+            cmd.Parameters.AddWithValue("@idPlatoCambio", idPlatoCambio);
 
+            int insertar = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+            return insertar > 0;
+        }
 
+        public bool cambioPlatoPedidoT(int idPedido, int idPlatoCambio)
+        {
+            string consulta = "insert into detallePedido (idPedido,idPlato,cantidad) values (@idPedido,@idPlato,@cantidad)";
 
+            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
+            cmd.Parameters.AddWithValue("idPedido", idPedido);
+            cmd.Parameters.AddWithValue("idPlato", idPlatoCambio);
+            cmd.Parameters.AddWithValue("@cantidad", 1);
+
+            int insertar = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+            return insertar > 0;
+        }
+        public bool borrarPedidoAntiguo(int idDetallePedido)
+        {
+            string consulta = "update detallePedido set idEstadoDetallePedido = 2 where idDetallePedido = @idDetallePedido";
+            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
+
+            cmd.Parameters.AddWithValue("@idDetallePedido", idDetallePedido);
+
+            int insertar = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+            return insertar > 0;
+        }
+
+        public bool actualizarCantidadCambio(int idDetallePedido)
+        {
+            string consulta = "update detallePedido set cantidad = cantidad - 1 where idDetallePedido = @idDetallePedido";
+            SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
+
+            cmd.Parameters.AddWithValue("@idDetallePedido", idDetallePedido);
+
+            int insertar = cmd.ExecuteNonQuery();
+            oConex.MtCerrarConexion();
+            return insertar > 0;
+        }
     }
 }

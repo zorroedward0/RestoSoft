@@ -2,11 +2,8 @@
 using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
 using System;
-using System.Collections.Generic;
 using System.Data;
 using System.Linq;
-using System.Web;
-using System.Web.ModelBinding;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
@@ -16,75 +13,179 @@ namespace AppRestoSoft.Vista
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-            hfNumeroMesa.Value = Request.QueryString["mesa"];
-            cargarPedidoMesa();
-
+            if (!IsPostBack)
+            {
+                if (!string.IsNullOrEmpty(Request.QueryString["mesa"]))
+                {
+                    hfNumeroMesa.Value = Request.QueryString["mesa"];
+                    cargarPedidoMesa();
+                }
+            }
         }
+
 
         protected void btnPago_Click(object sender, EventArgs e)
         {
-            ClPedidoD oPedidoD = new ClPedidoD();
+            if (int.TryParse(hfNumeroMesa.Value, out int numeroMesa))
+            {
+                ClMesasD oMesasD = new ClMesasD();
+                var mesa = oMesasD.MtInfoEstadoMesas(numeroMesa).FirstOrDefault();
 
-            int numeroMesa = int.Parse(hfNumeroMesa.Value);
-            int total = oPedidoD.MtObtenerTotalMesa(numeroMesa);
+                if (mesa != null)
+                {
+                    ClPedidoD oPedidoD = new ClPedidoD();
+                    int total = oPedidoD.MtObtenerTotalMesa(numeroMesa);
 
-            hfTotalPago.Value = total.ToString();
-            Response.Redirect("TipoPagos.aspx?total=" + hfTotalPago.Value + "&mesa=" + hfNumeroMesa.Value);
+                    hfTotalPago.Value = total.ToString();
+
+                    Response.Redirect("TipoPagos.aspx?total=" + total + "&mesa=" + numeroMesa);
+                }
+            }
         }
+
 
         protected void cargarPedidoMesa()
         {
-            int numeroMesa = int.Parse(hfNumeroMesa.Value);
+            if (!int.TryParse(hfNumeroMesa.Value, out int numeroMesa))
+                return;
 
             ClMesasD oMesasD = new ClMesasD();
             ClMesa mesa = oMesasD.MtInfoEstadoMesas(numeroMesa).FirstOrDefault();
 
-            if (mesa == null) return;
+            if (mesa == null)
+            {
+                lblEstadoMesa.Text = "Mesa Nº " + numeroMesa + " (No encontrada)";
+                lblEstadoPedido.Text = "Estado: -";
+                rptPlatos.DataSource = null;
+                rptPlatos.DataBind();
+                return;
+            }
 
             int idMesa = mesa.idMesa;
 
             ClPedidoD oPedidoD = new ClPedidoD();
-            DataTable pedido = oPedidoD.MtObtenerPedidoCompletoPorMesa(idMesa);
 
-            string estadoPedido = pedido.Rows[0]["estadoPedido"].ToString();
 
-            if (estadoPedido == "Finalizado")
+            DataTable pedidoActivo = oPedidoD.MtObtenerPedidoActivoMesa(idMesa);
+
+            if (pedidoActivo.Rows.Count == 0)
             {
-
-            }
-            else
-            {
-                if (pedido.Rows.Count > 0)
-                {
-                    lblEstadoMesa.Text = "Mesa Nº " + pedido.Rows[0]["numeroMesa"].ToString();
-
-                    lblEstadoPedido.Text = "Estado: " + pedido.Rows[0]["estadoPedido"].ToString();
-
-                    rptPlatos.DataSource = pedido;
-                    rptPlatos.DataBind();
-
-                }
+                lblEstadoMesa.Text = "Mesa Nº " + numeroMesa + " (Sin pedidos activos)";
+                lblEstadoPedido.Text = "Estado: Sin pedido";
+                rptPlatos.DataSource = null;
+                rptPlatos.DataBind();
+                return;
             }
 
-            
+
+            int idPedido = Convert.ToInt32(pedidoActivo.Rows[0]["idPedido"]);
+            string estado = pedidoActivo.Rows[0]["estadoPedido"].ToString();
+
+            lblEstadoMesa.Text = "Mesa Nº " + pedidoActivo.Rows[0]["numeroMesa"].ToString();
+            lblEstadoPedido.Text = "Estado: " + estado;
+            hfIdPedido.Value = idPedido.ToString();
+
+            DataTable platosPedido = oPedidoD.MtObtenerPlatosPedido(idPedido);
+            rptPlatos.DataSource = platosPedido;
+            rptPlatos.DataBind();
 
 
+            cargarDatosMesa();
+        }
+
+        public string noImagen(object img)
+        {
+            if (img == null || string.IsNullOrWhiteSpace(img.ToString()))
+                return "platos/NoImagen.png";
+
+            return img.ToString();
+        }
 
 
+        private void cargarDatosMesa()
+        {
+            int numeroMesa = Convert.ToInt32(hfNumeroMesa.Value);
+
+            ClPedidoD oPedidoD = new ClPedidoD();
+            int total = oPedidoD.MtObtenerTotalMesa(numeroMesa);
+
+            hfTotalPago.Value = total.ToString();
+            txtMontoDevolucion.Value = total.ToString();
+
+            txtFechaDevolucion.Value = DateTime.Now.ToString("yyyy-MM-dd");
+            txtFechaDevolucion.Attributes["disabled"] = "disabled";
         }
 
         protected void btnCancelar_Click(object sender, EventArgs e)
         {
-            if (int.TryParse(hfNumeroMesa.Value, out int numeroMesa))
-            {
-                ClMesasD oMesas = new ClMesasD();
-                ClMesa oEstado = new ClMesa();
-
-                oEstado.numeroMesa = numeroMesa;
-                oEstado.estado = 1;
-
-                oMesas.MtEstadoMesas(oEstado);
-            }
+            cargarDatosMesa();
         }
+
+
+        protected void btnConfirmarD_Click(object sender, EventArgs e)
+        {
+            if (!int.TryParse(hfNumeroMesa.Value, out int numeroMesa))
+                return;
+
+            int idPedido = Convert.ToInt32(hfIdPedido.Value);
+
+            ClPedidoD oPedidoD = new ClPedidoD();
+            int total = oPedidoD.MtObtenerTotalMesa(numeroMesa);
+
+            oPedidoD.devolucionPedido(DateTime.Now, txtMotivoDevolucion.Value, total, idPedido);
+
+            oPedidoD.MtCambiadoEstadoPedido(6, idPedido);
+
+            ClMesasD oMesas = new ClMesasD();
+            oMesas.MtEstadoMesas(new ClMesa { numeroMesa = numeroMesa, estado = 1 });
+
+            cargarPedidoMesa();
+        }
+
+        protected void btnCambio_Click(object sender, EventArgs e)
+        {
+
+            Button btn = (Button)sender;
+
+            string arg = btn.CommandArgument;
+
+            string[] valores = arg.Split('|');
+
+            int idDetallePedido = int.Parse(valores[0]);
+            int idPlato = int.Parse(valores[1]);
+            int idPedido = int.Parse(valores[2]);
+
+            Response.Redirect("CambioPlato.aspx?idDetallePedido=" + idDetallePedido + "&idPlato=" + idPlato + "&idPedido=" +  idPedido);
+
+        }
+
+        protected void btnAgregarP_Click(object sender, EventArgs e)
+        {
+            if (!int.TryParse(hfNumeroMesa.Value, out int numeroMesa))
+                return;
+
+            ClMesasD oMesasD = new ClMesasD();
+            ClMesa mesa = oMesasD.MtInfoEstadoMesas(numeroMesa).FirstOrDefault();
+
+            if (mesa == null)
+                return;
+
+            int idMesa = mesa.idMesa;
+
+            ClPedidoD oPedidoD = new ClPedidoD();
+            DataTable pedidoActivo = oPedidoD.MtObtenerPedidoActivoMesa(idMesa);
+
+            if (pedidoActivo.Rows.Count == 0)
+            {
+
+                return;
+            }
+
+            int idPedido = Convert.ToInt32(pedidoActivo.Rows[0]["idPedido"]);
+
+
+            Response.Redirect("AgregarPlato.aspx?idPedido=" + idPedido + "&mesa=" + numeroMesa);
+        }
+
     }
 }

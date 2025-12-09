@@ -1,0 +1,111 @@
+﻿/* estilos mesa (ya tenías esto) */
+.card-mesa {
+    background-color: #F5E0C3;
+    border: none;
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+    transition: transform .2s, box-shadow .2s;
+}
+
+    .card-mesa:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 16px rgba(0,0,0,.25);
+    }
+
+.mesa-title {
+    color: #5A3825;
+    padding: 10px 12px;
+    margin-bottom: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mesa-img {
+    width: 60%;
+    margin: 0 auto;
+    display: block;
+}
+
+.estado-mesa {
+    font-size: 1rem;
+    color: #8B5E3C;
+    font-weight: bold;
+}
+
+.capacidad {
+    color: #5A3825;
+    font-size: .9rem;
+}
+
+.btn-seleccionar {
+    background-color: #8B5E3C !important;
+    color: white !important;
+    border-radius: 10px !important;
+    padding: 8px !important;
+    border: none !important;
+}
+
+.btn-opciones {
+    background-color: #D3B28C !important;
+    color: #5A3825 !important;
+    border-radius: 10px !important;
+    padding: 8px !important;
+    border: none !important;
+}
+
+.EstadoDisponible {
+    color: #05420e;
+}
+
+.EstadoNoDisponible {
+    color: red;
+}
+
+/* Notificaciones */
+#notificacionIcon {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+    #notificacionIcon span {
+        background: red;
+        color: white;
+        border-radius: 50%;
+        padding: 2px 6px;
+        font-size: .8rem;
+        position: absolute;
+        top: -6px;
+        right: -8px;
+        display: inline-block;
+    }
+
+.noti-panel {
+    position: fixed;
+    top: 70px;
+    right: 30px;
+    width: 320px;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+    display: none;
+    z-index: 9999;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+/* Estilo mensajes notificación */
+.noti-mensaje {
+    background-color: #fdf5e6;
+    border: 1px solid #e0cda9;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 0.95rem;
+}
+
+    .noti-mensaje .btn-cambiar-estado {
+        margin-top: 5px;
+    }

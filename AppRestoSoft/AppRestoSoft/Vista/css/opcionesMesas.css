@@ -1,0 +1,170 @@
+﻿.platos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 25px;
+}
+
+.plato-item {
+    width: 260px;
+    display: flex;
+    justify-content: center;
+}
+
+.cardEstilo {
+    background: #F8EFE7;
+    border-radius: 22px;
+    padding: 18px;
+    width: 100%;
+    min-height: 410px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    border: 2px solid #E0D2C4;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    transition: .3s ease;
+}
+
+    .cardEstilo:hover {
+        transform: translateY(-6px) scale(1.03);
+        box-shadow: 0 16px 25px rgba(0,0,0,0.25);
+    }
+
+.imagenPlato {
+    width: 175px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 3px solid #D4B89A;
+    margin: auto;
+    display: block;
+}
+
+.tituloPlato {
+    font-size: 17px;
+    color: #3F2B1A;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.descripcionPlato {
+    font-size: 12px;
+    color: #765941;
+}
+
+.precioPlato {
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #3F2B1A;
+}
+
+.btnAgregar {
+    background: linear-gradient(135deg, #A67C52, #815736);
+    color: #fff;
+    border-radius: 12px;
+    padding: 8px 14px;
+    border: none;
+    transition: .25s ease;
+    font-size: 14px;
+}
+
+    .btnAgregar:hover {
+        background: linear-gradient(135deg, #8B653F, #6C4A2B);
+    }
+
+
+
+
+
+.cardFade {
+    opacity: 0;
+    animation: cardFadeIn .45s ease forwards;
+}
+
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modalDevolucion {
+    background: #ffffff;
+    color: #2b2b2b;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.modalHeaderDevolucion {
+    background: #A67C52;
+    color: white;
+    padding: 16px 22px;
+    font-weight: bold;
+}
+
+.modalBodyDevolucion {
+    padding: 20px;
+}
+
+.labelModal {
+    font-weight: bold;
+    color: #2b2b2b;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.inputModal,
+.textareaModal {
+    background: #f4f1ed;
+    border: 1px solid #A67C52;
+    color: #2b2b2b;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+    .inputModal:focus,
+    .textareaModal:focus {
+        border-color: #c59b72;
+        box-shadow: 0 0 8px rgba(198,155,114,0.4);
+        outline: none;
+    }
+
+.modalFooterDevolucion {
+    background: #f4f1ed;
+    padding: 14px 22px;
+}
+
+.btnConfirmarDevolucion {
+    background: #A67C52;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 20px;
+    color: white;
+}
+
+    .btnConfirmarDevolucion:hover {
+        background: #8B653F;
+    }
+
+.btnAgregarPlato {
+    background-color: #ffba3e !important;
+    color: #fcff04 !important;
+    border-radius: 12px;
+    padding: 8px 14px;
+    border: none;
+    transition: .25s ease;
+    font-size: 14px;
+}
+
+    .btnAgregarPlato:hover {
+        background-color: #fcc62f !important;
+    }

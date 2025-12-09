@@ -1,11 +1,10 @@
 ﻿using AppRestoSoft.Datos;
 using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
+using Microsoft.AspNet.SignalR;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Security;
-using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
@@ -15,63 +14,45 @@ namespace AppRestoSoft.Vista
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
             if (!IsPostBack)
             {
                 if (Request.QueryString["mesa"] != null)
                 {
                     hfNumeroMesa.Value = Request.QueryString["mesa"];
                 }
+
                 cargarCategorias();
             }
-
-
-
         }
+
+        protected void cargarPlatos(int idCategoria)
+        {
+            ClPlatoD platos = new ClPlatoD();
+            List<ClPlato> lista = platos.MtListarPlatosCategorias(idCategoria);
+
+            Repeater1.DataSource = lista;
+            Repeater1.DataBind();
+        }
+
         protected void cargarCategorias()
         {
             ClPlatoCategoriaD categorias = new ClPlatoCategoriaD();
-            List<ClPlatoCategoria> listCategorias = categorias.MtListarPlatoCategoria();
-            RptBotones.DataSource = listCategorias;
+            List<ClPlatoCategoria> lista = categorias.MtListarPlatoCategoria();
+
+            RptBotones.DataSource = lista;
             RptBotones.DataBind();
         }
 
-        protected void Click_btnDisponible(object sender, EventArgs e)
-        {
-            int numeroMesa = int.Parse(hfNumeroMesa.Value);
-            ClMesasD oMesas = new ClMesasD();
-            ClMesa oEstado = new ClMesa();
-
-            oEstado.numeroMesa = numeroMesa;
-            oEstado.estado = 1;
-
-            oMesas.MtEstadoMesas(oEstado);
-        }
         protected void Categorias(object sender, RepeaterCommandEventArgs e)
         {
             if (e.CommandName == "filtrarCategorias")
             {
-                int idPlatoCategoria = int.Parse(e.CommandArgument.ToString());
-
-                Panel panel = e.Item.FindControl("Panel1") as Panel;
-
-                if (panel != null)
-                {
-                    panel.Visible = !panel.Visible;
-                }
-
-                ClPlatoD platos = new ClPlatoD();
-                List<ClPlato> listarPlatos = platos.MtListarPlatosCategorias(idPlatoCategoria);
-                Repeater rpt = e.Item.FindControl("rptPlatos") as Repeater;
-
-                if (rpt != null)
-                {
-                    rpt.DataSource = listarPlatos;
-                    rpt.DataBind();
-                }
+                int idCategoria = Convert.ToInt32(e.CommandArgument);
+                cargarPlatos(idCategoria);
             }
-
         }
+
+
 
         protected void btnGenerarPedido_Click(object sender, EventArgs e)
         {
@@ -115,11 +96,18 @@ namespace AppRestoSoft.Vista
                         oPedidoD.CrearDetallePedido(idPedido, idPlato, cantidad);
                     }
                 }
+                ClMesasD oMesas = new ClMesasD();
+                ClMesa oEstado = new ClMesa();
+                oEstado.estado = 0;
+                oEstado.numeroMesa = idMesa;
+                oMesas.MtEstadoMesas(oEstado);
+                var context = GlobalHost.ConnectionManager.GetHubContext<Hubs.MesaHub>();
+                context.Clients.All.actualizarMesa(numeroMesa, oEstado.estado);
 
             }
             else
             {
-                
+
             }
 
 
