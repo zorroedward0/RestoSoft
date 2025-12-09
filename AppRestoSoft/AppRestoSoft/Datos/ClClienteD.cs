@@ -68,5 +68,44 @@ namespace AppRestoSoft.Datos
 
             return registro > 0;
         }
+
+        public bool MtCambiarContraseña(int idCliente, string actual, string nueva)
+        {
+            ClConexion oConexion = new ClConexion();
+            SqlConnection cn = oConexion.MtAbrirConexion();
+
+            string consulta = "SELECT contraseña FROM cliente WHERE idCliente = @id";
+            SqlCommand cmd = new SqlCommand(consulta, cn);
+            cmd.Parameters.AddWithValue("@id", idCliente);
+
+            SqlDataAdapter da = new SqlDataAdapter(cmd);
+            DataTable tbl = new DataTable();
+            da.Fill(tbl);
+
+            if (tbl.Rows.Count == 0)
+                return false; 
+
+            string hashGuardado = tbl.Rows[0]["contraseña"].ToString();
+
+           
+            var hasher = new PasswordHasher<string>();
+            var verificar = hasher.VerifyHashedPassword(null, hashGuardado, actual);
+
+            if (verificar != PasswordVerificationResult.Success)
+                return false; 
+
+          
+            string nuevoHash = hasher.HashPassword(null, nueva);
+
+            string actualizar = "UPDATE cliente SET contraseña = @nueva WHERE idCliente = @id";
+            SqlCommand cmdUp = new SqlCommand(actualizar, cn);
+            cmdUp.Parameters.AddWithValue("@nueva", nuevoHash);
+            cmdUp.Parameters.AddWithValue("@id", idCliente);
+
+            int filas = cmdUp.ExecuteNonQuery();
+
+            return filas > 0;
+        }
+
     }
 }

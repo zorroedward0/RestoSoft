@@ -1,26 +1,34 @@
 ﻿
 
 
-/* Centrado total */
+
 .page-reserva-container {
-    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px; /* evita que choque en móviles */
 }
 
-/* Card principal */
+.page-reserva-container-tabla {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 5px;
+    padding-top: 10px
+}
+
+
 .card-page-reserva {
-    width: 100%;
-    max-width: 500px; /* tamaño medio */
+    width: calc(100% + 20px);
+    margin-left: -10px;
+    max-width: 600px;
     padding: 25px;
     border-radius: 18px;
-    background-color: #111; /* negro más elegante */
+    background-color: #111;
     color: #fff;
+    width: 105%;
+    margin-left: -2.5%;
 }
 
-/* Títulos */
 .title-page-reserva {
     text-align: center;
     margin-bottom: 20px;
@@ -34,7 +42,7 @@
     font-size: 1.2rem;
 }
 
-/* Inputs */
+
 .input-reserva {
     width: 100%;
     margin-bottom: 12px;
@@ -52,12 +60,43 @@ input[type="time"]::-webkit-calendar-picker-indicator {
     opacity: 1;
 }
 
-/* Cards de mesas */
+
 .mesa-card {
     background-color: #fff;
     border-radius: 12px;
     overflow: hidden;
 }
+
+
+
+
+
+
+.mesa-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: space-between;
+}
+
+.mesa-card-container {
+    flex: 0 0 calc(33.333% - 5px);
+    transform: scale(0.75);
+    transform-origin: top center;
+}
+
+.mesa-card-container-selecionada {
+    flex: 0 0 calc(33.333% - 5px);
+    transform: scale(0.75);
+    transform-origin: top center;
+    max-width: 150px;
+    max-height: 245px
+}
+
+
+
+
+
 
 .mesa-img {
     height: 120px;
@@ -69,12 +108,13 @@ input[type="time"]::-webkit-calendar-picker-indicator {
     padding: 10px;
     background-color: aliceblue
 }
+
 .body-card-reserva {
     padding: 10px;
     background-color: darkkhaki
 }
 
-/* Botón reservar */
+
 .btn-page-reserva {
     width: 100%;
     padding: 12px;
@@ -83,6 +123,7 @@ input[type="time"]::-webkit-calendar-picker-indicator {
     border: none;
     border-radius: 10px;
     font-size: 1.1rem;
+    margin-top: 8px
 }
 
     .btn-page-reserva:hover {
@@ -90,11 +131,130 @@ input[type="time"]::-webkit-calendar-picker-indicator {
     }
 
 .btn-selecionar-reserva {
-    background-color: #111;
-    color: #fff;
+    background-color: #111 !important;
+    color: #fff !important;
+    border-radius: 10px !important;
+    border: 1px solid black !important;
+    padding: 6px 14px !important;
 }
 
     .btn-selecionar-reserva:hover {
         background-color: #fff;
         color: #111;
     }
+
+    .btn-selecionar-reserva:focus,
+    .btn-selecionar-reserva:focus-visible {
+        background-color: #28a745 !important;
+        color: #111 !important;
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+    .btn-selecionar-reserva.activo {
+        background-color: #28a745 !important;
+        color: #111 !important;
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.dataTables_filter {
+    display: none !important;
+}
+
+
+.card-dark-reserva {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: 20px;
+    background-color: #212529;
+    color: #fff;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+    padding: 1.5rem;
+}
+
+.dataTables_info {
+    display: none !important;
+}
+
+.dataTables_paginate {
+    display: none !important;
+}
+
+
+
+.mi-tabla {
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    .mi-tabla th {
+        background: #1e1e1e;
+        color: #fff;
+        padding: 12px;
+        text-align: left;
+        font-weight: bold;
+    }
+
+    .mi-tabla td {
+        padding: 14px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+    .mi-tabla tr:hover {
+        background: #f2f2f2;
+    }
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    animation: animate 12s infinite ease-in-out;
+    color: white;
+}
+
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35);
+        z-index: -1;
+    }
+
+@keyframes animate {
+    0% {
+        background-image: url(../imagenesbg/bgimage1.jpg);
+    }
+
+    25% {
+        background-image: url(../imagenesbg/bgimage2.jpg);
+    }
+
+    50% {
+        background-image: url(../imagenesbg/bgimage3.jpg);
+    }
+
+    75% {
+        background-image: url(../imagenesbg/bgimage4.jpg);
+    }
+
+    100% {
+        background-image: url(../imagenesbg/bgimage5.jpg);
+    }
+}

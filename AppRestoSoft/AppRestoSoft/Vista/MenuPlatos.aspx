@@ -8,24 +8,33 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css" />
 
     <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-    <link href="css\styles.css" rel="stylesheet" />
+    <link href="css\stylesMenuPlatos.css" rel="stylesheet" />
 
 </head>
 <body>
     <form id="form1" runat="server" class="container py-4">
-        <h3>Platos</h3>
+        <nav class="navbar navbar-expand-lg px-3">
+            <div class="nav-boton-contenedor">
+                <asp:LinkButton ID="lkVolver" runat="server" CssClass="btn-dorado" OnClick="lkVolver_Click">
+            <i class="bi bi-arrow-left"></i>
+                </asp:LinkButton>
+            </div>
+        </nav>
+
+
+        <h3 style="padding-top: 2px">Menu Platos</h3>
 
         <div class="mb-3">
-          
+
 
             <button type="button" class="btn btn-warning "
                 onclick="abrirModalCrear(this)">
-                Crear</button>
+                Registrar Plato</button>
         </div>
 
         <table id="tblPlatos" class="table table-striped table-hover">
@@ -38,6 +47,8 @@
                     <th>Precio</th>
                     <th>Especial</th>
                     <th>Disponible</th>
+                    <th>N°Categoria</th>
+                    <th>Categoria</th>
                     <th>Función</th>
                 </tr>
             </thead>
@@ -58,6 +69,8 @@
                             <td><%# Eval("precio") %></td>
                             <td><%# Eval("especial") %></td>
                             <td><%# Eval("disponible") %></td>
+                            <td><%# Eval("idPlatoCategoria") %></td>
+                            <td><%# Eval("platoCategoria") %></td>
                             <td>
                                 <button type="button" class="btn btn-warning action-btn-menu me-1"
                                     data-id='<%# Eval("idPlato") %>'
@@ -67,6 +80,8 @@
                                     data-imagen='<%# Eval("imagen") %>'
                                     data-especial='<%# Eval("especial") %>'
                                     data-disponible='<%# Eval("disponible") %>'
+                                    data-idplatocategoria='<%# Eval("idPlatoCategoria") %>'
+                                    data-platocategoria='<%# Eval("platoCategoria") %>'
                                     onclick="abrirModalEditar(this)">
                                     <i class="bi bi-pencil"></i>
                                     <span class="visually-hidden">Editar</span>
@@ -111,6 +126,8 @@
                         <asp:TextBox ID="txtDescripcion" runat="server" CssClass="form-control mb-2" TextMode="MultiLine" />
                         <h7>Precio</h7>
                         <asp:TextBox ID="txtPrecio" runat="server" CssClass="form-control mb-2" />
+                        <h7>Categoria</h7>
+                        <asp:DropDownList ID="ddlCategoria" runat="server" CssClass="form-select mb-2" ClientIDMode="Static"></asp:DropDownList>
 
                         <h7>Plato Representativo</h7>
                         <asp:DropDownList ID="ddlEspecial" runat="server" CssClass="form-select mb-2">
@@ -146,7 +163,7 @@
 
             </div>
         </div>
-       <asp:HiddenField ID="hfImagen" runat="server" />
+        <asp:HiddenField ID="hfImagen" runat="server" />
 
 
 
@@ -215,6 +232,8 @@
                             <asp:ListItem Value="true">Disponible</asp:ListItem>
                             <asp:ListItem Value="false">No Disponible</asp:ListItem>
                         </asp:DropDownList>
+                        <h7>Categoria</h7>
+                        <asp:DropDownList ID="ddlCategoriaC" runat="server" CssClass="form-select mb-2" ClientIDMode="Static"></asp:DropDownList>
                         <div style="text-align: center">
                             <h6 style="padding-bottom: 2px">Imagen Actual</h6>
                         </div>
@@ -250,7 +269,7 @@
 
 
 
-  
+
 
         <script type="text/javascript">
             var txtIdPlatoId = '<%= txtIdPlato.ClientID %>';

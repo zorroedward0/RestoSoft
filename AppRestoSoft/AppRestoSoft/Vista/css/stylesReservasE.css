@@ -1,0 +1,281 @@
+﻿
+
+
+
+.page-reserva-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.card-page-reserva {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 18px;
+    background-color: #111;
+    color: #fff;
+}
+
+.title-page-reserva {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.text-page-reserva {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+
+.input-reserva {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #1a1a1a;
+    color: #fff;
+    outline: none;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    opacity: 1;
+}
+
+
+.mesa-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+
+
+
+
+.mesa-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: space-between;
+}
+
+.mesa-card-container {
+    flex: 0 0 calc(33.333% - 5px);
+    transform: scale(0.75);
+    transform-origin: top center;
+}
+
+.mesa-card-container-selecionada {
+    flex: 0 0 calc(33.333% - 5px);
+    transform: scale(0.75);
+    transform-origin: top center;
+    max-width: 150px;
+    max-height: 245px
+}
+
+
+
+
+
+
+.mesa-img {
+    height: 120px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.div-card-body {
+    padding: 10px;
+    background-color: aliceblue
+}
+
+.body-card-reserva {
+    padding: 10px;
+    background-color: darkkhaki
+}
+
+
+.btn-page-reserva {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+}
+
+    .btn-page-reserva:hover {
+        background-color: #218838;
+    }
+
+.btn-selecionar-reserva {
+    background-color: #111;
+    color: #fff;
+}
+
+    .btn-selecionar-reserva:hover {
+        background-color: #fff;
+        color: #111;
+    }
+
+    .btn-selecionar-reserva:focus,
+    .btn-selecionar-reserva:focus-visible {
+        background-color: #28a745 !important;
+        color: #111 !important;
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+    .btn-selecionar-reserva.activo {
+        background-color: #28a745 !important;
+        color: #111 !important;
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.dataTables_filter {
+    display: none !important;
+}
+
+.dataTables_paginate .paginate_button {
+    background-color: #343a40 !important;
+    color: white !important;
+    border-radius: 6px !important;
+    border: 1px solid #555 !important;
+    padding: 1px 6px !important;
+    margin: 2px !important;
+    font-size: 10px !important;
+}
+
+    .dataTables_paginate .paginate_button.current {
+        background-color: #c9ed00 !important;
+        color: white !important;
+        border: 1px solid #0b5ed7 !important;
+    }
+
+    .dataTables_paginate .paginate_button:hover {
+        background-color: #495057 !important;
+        color: white !important;
+    }
+
+.modal-replacement-container {
+    min-height: 80vh;
+    width: 100%;
+}
+
+.modal-content-fake {
+    background-color: #212529;
+    border-radius: 0.5rem;
+    max-width: 600px;
+    width: 100%;
+    margin: 1rem;
+}
+
+.modal-header-fake {
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.modal-footer-fake {
+    border-top: 1px solid #a1d0ff;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    text-align: right;
+}
+
+.btn-selecionar-reserva {
+    background-color: #111;
+    color: #fff;
+}
+
+    .btn-selecionar-reserva:hover {
+        background-color: #fff;
+        color: #111;
+    }
+
+    .btn-selecionar-reserva:focus,
+    .btn-selecionar-reserva:focus-visible {
+        background-color: #28a745 !important;
+        color: #111 !important;
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+.btn-selecionar-reserva-activo {
+    background-color: #28a745 !important;
+    color: #111 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    animation: animate 12s infinite ease-in-out;
+    color: white;
+}
+
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35);
+        z-index: -1;
+    }
+
+@keyframes animate {
+    0% {
+        background-image: url(../imagenesbg/bgimage1.jpg);
+    }
+
+    25% {
+        background-image: url(../imagenesbg/bgimage2.jpg);
+    }
+
+    50% {
+        background-image: url(../imagenesbg/bgimage3.jpg);
+    }
+
+    75% {
+        background-image: url(../imagenesbg/bgimage4.jpg);
+    }
+
+    100% {
+        background-image: url(../imagenesbg/bgimage5.jpg);
+    }
+}
+.container-r {
+    background-color: #1d252e;
+    border-color: #1d252e
+}
+.text-page-reserva {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 1.2rem;
+}
