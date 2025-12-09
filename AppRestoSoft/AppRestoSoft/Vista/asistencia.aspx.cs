@@ -93,7 +93,7 @@ namespace asistenciaN.Vista
                 lblDocumento.Text = empleado.documento;
                 lblTelefono.Text = empleado.telefono;
                 lblCorreo.Text = empleado.email;
-                lblEstado.Text = empleado.estado;
+                lblEstado.Text = empleado.estado.ToString();
 
 
                 imgEmpleado.Visible = true;

@@ -31,6 +31,7 @@ namespace AppRestoSoft.Vista
 
             if (!IsPostBack)
             {
+                cargarMesas();
             }
 
         }

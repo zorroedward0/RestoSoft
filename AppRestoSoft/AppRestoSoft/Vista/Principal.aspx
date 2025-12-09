@@ -57,7 +57,7 @@
 
                 </div>
                 <div>
-                    <asp:Button ID="pageAdmin" runat="server" Text="Menu platos" CssClass="btn btn-success" OnClick="pageAdmin_Click" />
+                    <asp:Button ID="pageAdmin" runat="server" Text="Admin" CssClass="btn btn-success" OnClick="pageAdmin_Click" />
                 </div>
 
                 <div class="modal fade" id="Login" tabindex="-1" role="dialog" aria-labelledby="Iniciotext" aria-hidden="true">
