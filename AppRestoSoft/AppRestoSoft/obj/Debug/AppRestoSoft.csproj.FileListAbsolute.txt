@@ -374,6 +374,8 @@ C:\Users\Asus\Desktop\Git Proyecto RESTOSOFT\AppRestoSoft\AppRestoSoft\bin\Syste
 C:\Users\Asus\Desktop\Git Proyecto RESTOSOFT\AppRestoSoft\AppRestoSoft\bin\System.ValueTuple.xml
 C:\Users\Asus\Desktop\Git Proyecto RESTOSOFT\AppRestoSoft\AppRestoSoft\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
 C:\Users\Asus\Desktop\Git Proyecto RESTOSOFT\AppRestoSoft\AppRestoSoft\obj\Debug\AppResto.6367476F.Up2Date
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
+C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.dll.config
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.pdb
@@ -437,6 +439,7 @@ C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Exten
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\System.Buffers.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\System.ComponentModel.Annotations.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\System.Diagnostics.DiagnosticSource.dll
@@ -455,6 +458,7 @@ C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Exten
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.Abstractions.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\System.Buffers.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\System.Diagnostics.DiagnosticSource.xml
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\System.Memory.xml
@@ -468,7 +472,3 @@ C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoS
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppResto.6367476F.Up2Date
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.dll
 C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.pdb
-C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
-C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
-C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
-C:\Users\USER\OneDrive\Desktop\git\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml

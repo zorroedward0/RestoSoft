@@ -1,4 +1,10 @@
 ﻿
+/*Fondo*/
+body {
+    background: linear-gradient(180deg, #FFF7DC 0%, #FAEDCD 50%, #F6E6B4 100%);
+    color: #2f2a23;
+}
+
 /*Cards Principales */
 .principal-cards {
     background: linear-gradient(135deg, #f5e6a1, #d4af37);
