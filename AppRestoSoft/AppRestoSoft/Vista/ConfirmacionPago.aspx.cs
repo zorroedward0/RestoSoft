@@ -1,6 +1,7 @@
 ﻿using AppRestoSoft.Datos;
 using AppRestoSoft.Logica;
 using AppRestoSoft.Modelo;
+using Microsoft.AspNet.SignalR;
 using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
@@ -114,7 +115,7 @@ namespace AppRestoSoft.Vista
                     string respuesta = client.DownloadString(url);
 
                     dynamic datos = Newtonsoft.Json.JsonConvert.DeserializeObject(respuesta);
-                    
+
                     string idUsuario = datos.data.x_id_invoice;
 
                     string texto = idUsuario;
@@ -140,6 +141,8 @@ namespace AppRestoSoft.Vista
                 oPedidoD.MtCambiarEstadoPedidoPorMesa(numeroMesa, 6);
 
                 oMesas.MtEstadoMesas(oEstado);
+                var context = GlobalHost.ConnectionManager.GetHubContext<Hubs.MesaHub>();
+                context.Clients.All.actualizarMesa(numeroMesa, oEstado.estado);
             }
 
             Response.Redirect("PedidosMesas.aspx");
