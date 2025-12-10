@@ -24,50 +24,28 @@
 
             <h2 style="color: white; margin-bottom: 20px;">Cambiar contraseña</h2>
 
-            <asp:Label 
-                ID="lblMensaje" 
-                runat="server" 
-                Text="" 
-                Style="display:block; margin: 15px auto; padding: 10px; background:white;
-                       color:black; border-radius:20px; width:85%; font-size:14px;">
-            </asp:Label>
+            <asp:Label ID="lblMensaje" runat="server" Text="" Style="display:block; margin: 15px auto; padding: 10px; background:white;color:black; border-radius:20px; width:85%; font-size:14px;"></asp:Label>
 
             <asp:Panel ID="panelCambio" runat="server" Visible="false">
 
-                <asp:TextBox 
-                    ID="txtNueva1" 
-                    runat="server" 
-                    TextMode="Password" 
-                    Placeholder="Nueva contraseña"
-                    Style="width: 90%; padding: 10px; border-radius: 10px; border: none; margin-bottom: 20px;">
-                </asp:TextBox>
+                <asp:TextBox  ID="txtContraseñaN" runat="server" TextMode="Password"  Placeholder="Nueva contraseña" Style="width: 90%; padding: 10px; border-radius: 10px; border: none; margin-bottom: 20px;"></asp:TextBox>
 
                 <br />
 
-                <asp:TextBox 
-                    ID="txtConfirmacion" 
-                    runat="server" 
-                    TextMode="Password" 
-                    Placeholder="Repetir contraseña"
-                    Style="width: 90%; padding: 10px; border-radius: 10px; border: none; margin-bottom: 20px;">
-                </asp:TextBox>
+                <asp:TextBox  ID="txtConfirmacion" runat="server" TextMode="Password"  Placeholder="Repetir contraseña" Style="width: 90%; padding: 10px; border-radius: 10px; border: none; margin-bottom: 20px;"></asp:TextBox>
 
                 <br />
 
-                <asp:Button 
-                    ID="btnCambiar" 
-                    runat="server" 
-                    Text="Cambiar contraseña" 
-                    OnClick="btnCambiar_Click"
-                    Style="padding: 12px 20px; background:black; color:white; border:none; 
-                           border-radius:10px; cursor:pointer; width: 90%;">
-                </asp:Button>
-
+                <asp:Button ID="btnCambiar" runat="server" Text="Cambiar contraseña" OnClick="btnCambiar_Click" Style="padding: 12px 20px; background:black; color:white; border:none; border-radius:10px; cursor:pointer; width: 90%;"></asp:Button>
+                <asp:HiddenField ID="hfIcliente" runat="server" />
+                <asp:HiddenField ID="hfToken" runat="server" />
             </asp:Panel>
         </div>
     </div>
 
 </div>
+             <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     </form>
 </body>
 </html>

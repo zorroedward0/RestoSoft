@@ -187,31 +187,31 @@ namespace asistenciaN.Datos
                 }
                 else
                 {
-                    empleado.telefono = dataReader.GetString(3);
+                    empleado.telefono = dataReader.GetString(4);
                 }
-                if (dataReader.IsDBNull(4))
+                if (dataReader.IsDBNull(5))
                 {
                     empleado.email = "sin email";
                 }
                 else
                 {
-                    empleado.email = dataReader.GetString(3);
+                    empleado.email = dataReader.GetString(5);
                 }
-                if (dataReader.IsDBNull(0))
+                if (dataReader.IsDBNull(6))
                 {
                     empleado.estado = 0;
                 }
                 else
                 {
-                    empleado.estado = dataReader.GetInt32(0);
+                    empleado.estado = dataReader.GetInt32(6);
                 }
-                if (dataReader.IsDBNull(4))
+                if (dataReader.IsDBNull(8))
                 {
                     empleado.foto = "/Vista/platos/NoImagen.jpg";
                 }
                 else
                 {
-                    empleado.foto = dataReader.GetString(4);
+                    empleado.foto = dataReader.GetString(8);
                 }
 
 
