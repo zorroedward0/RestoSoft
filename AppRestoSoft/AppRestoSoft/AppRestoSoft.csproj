@@ -226,6 +226,7 @@
     <Content Include="Vista\css\pedidoMesaMaster.css" />
     <Content Include="Vista\css\styles.css" />
     <Content Include="Vista\css\stylesAdminPage.css" />
+    <Content Include="Vista\css\stylesCambioContraseña.css" />
     <Content Include="Vista\css\stylesMasterRol.css" />
     <Content Include="Vista\css\stylesMenuPlatos.css" />
     <Content Include="Vista\css\stylesReservas.css" />
