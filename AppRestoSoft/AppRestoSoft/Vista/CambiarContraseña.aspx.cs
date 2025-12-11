@@ -14,6 +14,10 @@ namespace AppRestoSoft.Vista
         {
             if (!IsPostBack)
             {
+                if (Request.QueryString["token"] == "")
+                {
+                    Response.Redirect("Principal.aspx");
+                }
                 string token = Request.QueryString["token"];
                 ClRecuperacionD recup = new ClRecuperacionD();
 
@@ -35,7 +39,9 @@ namespace AppRestoSoft.Vista
                     panelCambio.Visible = true;
                     lblMensaje.Visible = false;
                 }
+               
             }
+
         }
 
         protected void btnCambiar_Click(object sender, EventArgs e)

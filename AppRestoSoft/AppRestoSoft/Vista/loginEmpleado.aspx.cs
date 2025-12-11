@@ -29,7 +29,7 @@ namespace AppRestoSoft.Vista
 
             string redirectUrl = "AdminPage.aspx";
 
-            string script = @"Swal.fire({icon: 'success',title: 'Felicidades',text: 'Se ha reservado correctamente',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
+            string script = @"Swal.fire({icon: 'success',title: 'Felicidades',text: 'Se ha iniciado sesión correctamente',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
                 window.location.href = '" + redirectUrl + @"';
             }
         });

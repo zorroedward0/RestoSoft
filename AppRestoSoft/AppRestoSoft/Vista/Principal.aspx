@@ -17,14 +17,7 @@
         <nav class="navbar navbar-expand-lg px-3">
             <img src="\Vista\Logo\Logo.jpg" alt="logo" width="160" height="160" />
             <div class="container-fluid d-flex align-items-center justify-content-between">
-                <div class="dropdown">
-                    <button class="btn btn-white" type="button" id="dropdownOpciones" data-bs-toggle="dropdown" aria-expanded="false">
-                        <i class="bi bi-filter-left fs-1"></i>
-                    </button>
-                    <ul class="dropdown-menu" aria-labelledby="dropdownOpciones">
-                        <h5>OPCIONES</h5>
-                    </ul>
-                </div>
+
                 <div class="mx-auto">
                     <asp:Label ID="lblTitulo" runat="server" CssClass="Titulo-Paguina" Style="font-size: 5rem;">Restaurante La Guaca</asp:Label>
                     <div class="subtitulo-seccion">
@@ -44,21 +37,22 @@
                             <asp:Button ID="btnLogin" runat="server" Text="Login" CssClass="text-dark dropdown-item" data-bd-target="#Login" OnClientClick="var Login = new bootstrap.Modal(document.getElementById('Login')); Login.show(); return false;" />
                             <asp:Button ID="btnRegister" runat="server" Text="Registrar" CssClass="text-dark dropdown-item" data-bd-target="#Registrar" OnClientClick="var Registrar = new bootstrap.Modal(document.getElementById('Registrar')); Registrar.show(); return false;" />
                             <asp:Button ID="btnSesion" runat="server" Text="Cerrar Sesión" CssClass="text-dark dropdown-item" OnClick="btnSesion_Click" />
-                            <asp:Button ID="btnEditar" runat="server" Text="Cambiar Contraseña" CssClass="text-dark dropdown-item" OnClick="btnEditar_Click"/>
+                            <asp:Button ID="btnEditar" runat="server" Text="Cambiar Contraseña" CssClass="text-dark dropdown-item" OnClick="btnEditar_Click" />
                         </ul>
                     </div>
-                   <button runat="server" id="btnReserva" onserverclick="btnReserva_Click"
-        class="btn rounded text-dark" style="background-color: #e0e0e0;" type="button">
-    Reserva
+                    <button runat="server" id="btnReserva" onserverclick="btnReserva_Click"
+                        class="btn rounded text-dark" style="background-color: #e0e0e0;" type="button">
+                        Reserva
     <img src="Imagenes/Mesa.png" alt="Mesa" style="width: 24px; height: 24px; margin-right: 5px;" />
-</button>
+                    </button>
 
-         
+
 
                 </div>
-                <div>
-                    <asp:Button ID="pageAdmin" runat="server" Text="Admin" CssClass="btn btn-success" OnClick="pageAdmin_Click" />
-                </div>
+                  <div>
+      <asp:Button ID="pageAdmin" runat="server" Text="Admin" CssClass="btn btn-dark" Style="margin-left:3px" OnClick="pageAdmin_Click" />
+  </div>
+
 
                 <div class="modal fade" id="Login" tabindex="-1" role="dialog" aria-labelledby="Iniciotext" aria-hidden="true">
                     <div class="modal-dialog" role="document">
@@ -89,7 +83,7 @@
                                                 <asp:Button ID="btnLogearse" runat="server" Text="Iniciar Sesion" OnClick="btnIngreso" CssClass="btn btn-dark text-white" UseSubmitBehavior="false" /><br />
                                             </div>
 
-                                           <a href="OlvidoContraseña.aspx" style="text-decoration:none; color:grey;font-size:smaller">¿no recuerdas tu contraseña?</a>
+                                            <a href="OlvidoContraseña.aspx" style="text-decoration: none; color: grey; font-size: smaller">¿no recuerdas tu contraseña?</a>
 
 
                                             <asp:Label ID="lblMensaje" runat="server" Text=""></asp:Label>

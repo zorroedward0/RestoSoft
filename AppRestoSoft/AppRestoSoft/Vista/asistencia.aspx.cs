@@ -97,6 +97,10 @@ namespace asistenciaN.Vista
 
 
                 imgEmpleado.Visible = true;
+                if (imgEmpleado.ImageUrl == "")
+                {
+                    imgEmpleado.ImageUrl = "platos/NoImagen.png";
+                }
                 imgEmpleado.ImageUrl = empleado.foto;
 
 

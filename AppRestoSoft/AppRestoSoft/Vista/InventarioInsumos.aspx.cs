@@ -68,8 +68,11 @@ namespace gestionInventario.Vista
 
             bool ok = oInsumoL.MtEntrarInsumo(obj);
 
-            ClientScript.RegisterStartupScript(this.GetType(), "msg",
-                $"alert('Registrado: {ok}');", true);
+            if (ok)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Hecho",
+       "Swal.fire({ icon: 'success', title: 'Hecho', text: 'Se ha registrado el insumo', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
 
             cargarInsumos();
         }
@@ -78,9 +81,12 @@ namespace gestionInventario.Vista
         {
             int id = int.Parse(hfIdInsumoSalida.Value);
             bool eliminado = oInsumoL.MtSacarInsumo(id);
-
-            ClientScript.RegisterStartupScript(this.GetType(), "msg",
-                $"alert('Eliminado: {eliminado}');", true);
+            if (eliminado)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Hecho",
+       "Swal.fire({ icon: 'success', title: 'Hecho', text: 'Se ha eliminado el insumo', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
+        
 
             cargarInsumos();
         }
@@ -95,9 +101,8 @@ namespace gestionInventario.Vista
             int proveedor = Convert.ToInt32(ddlInsumoEditar.SelectedValue);
 
             string resp = oInsumoL.MtAjustarInsumo(id, nombre, unidad, cantidad, estado, proveedor);
-
-            ClientScript.RegisterStartupScript(this.GetType(), "msg",
-                $"alert('{resp}');", true);
+            ClientScript.RegisterStartupScript(this.GetType(), "Completo",
+                   "Swal.fire({ icon: 'success', title: 'Completo', text: '" + resp+"', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
 
             cargarInsumos();
         }

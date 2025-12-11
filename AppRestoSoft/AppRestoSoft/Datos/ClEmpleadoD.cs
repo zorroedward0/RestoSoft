@@ -207,7 +207,7 @@ namespace asistenciaN.Datos
                 }
                 if (dataReader.IsDBNull(8))
                 {
-                    empleado.foto = "/Vista/platos/NoImagen.jpg";
+                    empleado.foto = "platos/NoImagen.jpg";
                 }
                 else
                 {
