@@ -210,8 +210,6 @@
     <Content Include="Vista\AgregarPlato.aspx" />
     <Content Include="Vista\CambioPlato.aspx" />
     <Content Include="Vista\CocineroPage.aspx" />
-    <Content Include="Vista\Cosina\Reporte.aspx" />
-    <Content Include="Vista\Cosina\SqlServerTypes\readme.htm" />
     <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
       <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
     </Reference>
