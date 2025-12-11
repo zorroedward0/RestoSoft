@@ -55,7 +55,7 @@
                             <td><%# Eval("estado") %></td>
 
                             <td>
-                                <!-- Editar -->
+       
                                 <button type="button" class="btn btn-warning action-btn-menu me-1"
                                     data-id='<%# Eval("idEmpleado") %>'
                                     data-nombre='<%# Eval("nombre") %>'
@@ -70,7 +70,7 @@
                                     <span class="visually-hidden">Editar</span>
                                 </button>
 
-                                <!-- Eliminar -->
+   
                                 <button type="button" class="btn btn-danger action-btn-menu me-1"
                                     data-id='<%# Eval("idEmpleado") %>'
                                     data-nombre='<%# Eval("nombre") %>'

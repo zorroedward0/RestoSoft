@@ -8,6 +8,7 @@
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <div class="layout-container">
 
+
         <aside class="sidebar">
             <span class="sidebar-title">Cocinero</span>
             <div class="sidebar-menu">
