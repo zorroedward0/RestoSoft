@@ -70,7 +70,7 @@
             </asp:Repeater>
 
         </div>
-        <!-- MODAL -->
+
         <div class="modal fade" id="modalDetalles" clientidmode="Static">
 
             <div class="modal-dialog modal-lg">

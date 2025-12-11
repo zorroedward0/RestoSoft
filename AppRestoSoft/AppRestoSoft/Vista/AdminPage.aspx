@@ -38,6 +38,18 @@
                 <div class="sidebar-button">
                     <asp:Button ID="btnMenuInsumos" runat="server" Text="Menu insumos" CssClass="btn-custom" OnClick="btnMenuInsumos_Click" />
                 </div>
+                <div class="sidebar-button">
+                    <asp:Button ID="btnReporteCocina" runat="server" Text="Reportes Cocina" CssClass="btn-custom" OnClick="btnReporteCocina_Click" />
+                </div>
+                <div class="sidebar-button">
+                    <asp:Button ID="btnReporteFactura" runat="server" Text="Reportes Facturas" CssClass="btn-custom" OnClick="btnReporteFactura_Click" />
+                </div>
+                <div class="sidebar-button">
+                    <asp:Button ID="btnReporteAsistencia" runat="server" Text="Reportes Asistencia" CssClass="btn-custom" OnClick="btnReporteAsistencia_Click" />
+                </div>
+                <div class="sidebar-button">
+                    <asp:Button ID="btnReporteInsumos" runat="server" Text="Reportes Insumos" CssClass="btn-custom" OnClick="btnReporteInsumos_Click" />
+                </div>
 
 
             </div>
