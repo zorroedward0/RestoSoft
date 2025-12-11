@@ -4,6 +4,8 @@
 <html>
 <head runat="server">
     <title>Listado Empleados</title>
+    
+    <link rel="icon" type="image/x-icon" href="Logo/iconCocinero.png" />
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css">
@@ -38,11 +40,11 @@
                         <td><%# Eval("idEmpleado") %></td>
 
                         <td>
-                            <img class="img-small-menu"
-                                 src='<%# string.IsNullOrEmpty(Convert.ToString(Eval("foto")))
-                                        ? ResolveUrl("~/img/default.png")
-                                        : ResolveUrl("~/" + Convert.ToString(Eval("foto")).TrimStart('~','/')) %>'
-                                 alt="foto" />
+                                           <img class="img-small-menu"
+                   src='<%# string.IsNullOrEmpty(Convert.ToString(Eval("foto"))) 
+? "/img/default.png" 
+: Eval("foto") %>'
+                   alt="img" />
                         </td>
 
                         <td><%# Eval("nombre") %></td>
@@ -123,7 +125,7 @@
 
                     <asp:Image ID="imgPreview" runat="server" CssClass="img-thumbnail mt-2"
                         Style="width:120px;height:120px;display:block;max-width:120px;margin:0 auto 10px auto;object-fit:cover;object-position:50% 30%;"
-                        ImageUrl="~/img/default.png" />
+                        ImageUrl="platos/NoImagen.png" />
 
                     <h7>Subir nueva foto</h7>
                     <asp:FileUpload ID="fuFoto" runat="server" CssClass="form-control mt-3" />
@@ -238,11 +240,10 @@
             document.getElementById(txtEmailId).value = btn.dataset.email || '';
             document.getElementById(txtEstadoId).value = btn.dataset.estado || '';
 
-            var foto = normalizarUrlFoto(btn.dataset.foto);
-            document.getElementById(imgPreviewId).src = foto;
+            document.getElementById(imgPreviewId).src = btn.dataset.foto;
 
             
-            document.getElementById(hfFotoId).value = foto.replace(/^\/+/, '');
+            document.getElementById(hfFotoId).value = btn.dataset.foto;
 
             var modal = new bootstrap.Modal(document.getElementById('modalEditarEmpleado'));
             modal.show();

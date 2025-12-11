@@ -57,5 +57,10 @@ namespace AppRestoSoft.Vista
             Response.Redirect("InventarioInsumos.aspx");
 
         }
+
+        protected void btnEditarEmpleado_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("editarEmpleado.aspx");
+        }
     }
 }

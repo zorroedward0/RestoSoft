@@ -27,6 +27,10 @@ namespace AppRestoSoft.Vista
                 txtNombreUsuario.Text = nombre + " " + apellido;
 
             }
+            if (hfIdusuario.Value == "")
+            {
+                Response.Redirect("Principal.aspx");
+            }
             cargarReservas();
         }
 
