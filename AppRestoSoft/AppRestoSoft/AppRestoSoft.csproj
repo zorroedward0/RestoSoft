@@ -222,6 +222,7 @@
     <Content Include="Vista\CambioContraseña.aspx" />
     <Content Include="Vista\ConfirmacionPago.aspx" />
     <Content Include="Vista\css\opcionesMesas.css" />
+    <Content Include="Vista\css\pedidoFacturas.css" />
     <Content Include="Vista\css\pedidoMesa.css" />
     <Content Include="Vista\css\pedidoMesaMaster.css" />
     <Content Include="Vista\css\styles.css" />
@@ -231,6 +232,7 @@
     <Content Include="Vista\css\stylesReservas.css" />
     <Content Include="Vista\css\stylesReservasE.css" />
     <Content Include="Vista\editarEmpleado.aspx" />
+    <Content Include="Vista\GenerarFactura.aspx" />
     <Content Include="Vista\imagenesbg\bgimage1.jpg" />
     <Content Include="Vista\imagenesbg\bgimage2.jpg" />
     <Content Include="Vista\imagenesbg\bgimage3.jpg" />
@@ -292,6 +294,7 @@
     <Compile Include="Datos\ClClienteD.cs" />
     <Compile Include="Datos\ClCorreoD.cs" />
     <Compile Include="Datos\ClEmpleadoD.cs" />
+    <Compile Include="Datos\ClFacturaD.cs" />
     <Compile Include="Datos\ClInsumoD.cs" />
     <Compile Include="Datos\ClInventarioD.cs" />
     <Compile Include="Datos\ClInventarioDetalleD.cs" />
@@ -323,6 +326,7 @@
     <Compile Include="Modelo\ClDevolucion.cs" />
     <Compile Include="Modelo\ClEmpleado.cs" />
     <Compile Include="Modelo\ClEmpleadoRol.cs" />
+    <Compile Include="Modelo\ClFactura.cs" />
     <Compile Include="Modelo\ClInsumo.cs" />
     <Compile Include="Modelo\ClInventario.cs" />
     <Compile Include="Modelo\ClInventarioDetalle.cs" />
@@ -400,6 +404,13 @@
     </Compile>
     <Compile Include="Vista\editarEmpleado.aspx.designer.cs">
       <DependentUpon>editarEmpleado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\GenerarFactura.aspx.cs">
+      <DependentUpon>GenerarFactura.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\GenerarFactura.aspx.designer.cs">
+      <DependentUpon>GenerarFactura.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\loginEmpleado.aspx.cs">
       <DependentUpon>loginEmpleado.aspx</DependentUpon>

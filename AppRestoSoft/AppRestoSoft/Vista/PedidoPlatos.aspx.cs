@@ -12,17 +12,25 @@ namespace AppRestoSoft.Vista
 {
     public partial class EstadoMesa : System.Web.UI.Page
     {
+        private int idEmpleado = 0;
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (!IsPostBack)
+            if (Session["idEmpleadoE"] != null)
             {
-                if (Request.QueryString["mesa"] != null)
-                {
-                    hfNumeroMesa.Value = Request.QueryString["mesa"];
-                }
+                idEmpleado = Convert.ToInt32(Session["idEmpleadoE"]);
 
-                cargarCategorias();
+                if (!IsPostBack)
+                {
+                    if (Request.QueryString["mesa"] != null)
+                    {
+                        hfNumeroMesa.Value = Request.QueryString["mesa"];
+                    }
+
+                    cargarCategorias();
+                }
             }
+
+
         }
 
         protected void cargarPlatos(int idCategoria)
@@ -59,8 +67,7 @@ namespace AppRestoSoft.Vista
 
             string totalP = valorTotalCarrito.Text;
             string valorLimpio = totalP.Replace(".", "");
-
-            int idEmpleado = 1;
+ 
             int idCliente = 1;
 
             ClPedidoD oPedidoD = new ClPedidoD();
@@ -100,7 +107,7 @@ namespace AppRestoSoft.Vista
                 ClMesa oEstado = new ClMesa();
                 oEstado.estado = 0;
                 oEstado.numeroMesa = idMesa;
-                oMesas.MtEstadoMesas(oEstado);
+                oMesas.MtEstadoMesas(idMesa,0);
                 var context = GlobalHost.ConnectionManager.GetHubContext<Hubs.MesaHub>();
                 context.Clients.All.actualizarMesa(numeroMesa, oEstado.estado);
 

@@ -11,10 +11,10 @@ namespace AppRestoSoft.Logica
 {
     public class ClEmpleadoL
     {
-        public bool MtLogin(string empelado, string contraseña)
+        public bool MtLogin(string empleado, string contraseña)
         {
             ClEmpleadoD oEmpleadoD = new ClEmpleadoD();
-            ClEmpleado oDatos = oEmpleadoD.MtLogin(empelado, contraseña);
+            ClEmpleado oDatos = oEmpleadoD.MtLogin(empleado, contraseña);
 
             bool ingreso = false;
 

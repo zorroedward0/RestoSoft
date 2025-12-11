@@ -33,6 +33,9 @@
                     <div class="sidebar-button">
                         <asp:Button ID="btnMenuInsumos" runat="server" Text="Menu insumos" CssClass="btn-custom" OnClick="btnMenuInsumos_Click" />
                     </div>
+                    <div class="sidebar-button">
+                        <asp:Button ID="btnEditarEmpleado" runat="server" Text="Menu insumos" CssClass="btn-custom" OnClick="btnEditarEmpleado_Click" />
+                    </div>
 
                 </div>
     </aside>

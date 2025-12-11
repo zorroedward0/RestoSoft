@@ -94,6 +94,7 @@ namespace AppRestoSoft.Vista
                         "Swal.fire({ icon: 'success', title: 'Felicidades', text: 'Se ha reservado correctamente', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
             }
 
+            cargarReservas();
 
         }
 

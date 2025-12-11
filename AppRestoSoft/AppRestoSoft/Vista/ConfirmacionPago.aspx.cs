@@ -14,50 +14,59 @@ namespace AppRestoSoft.Vista
 {
     public partial class ConfirmacionPago : System.Web.UI.Page
     {
+
+
         public string refPayco = "";
         protected void Page_Load(object sender, EventArgs e)
         {
-            refPayco = Request.QueryString["ref_payco"];
-            if (!IsPostBack)
+            if (Session["idEmpleadoE"] != null)
             {
-                string extra1 = Request.QueryString["extra1"];
-                if (!string.IsNullOrEmpty(extra1))
+                refPayco = Request.QueryString["ref_payco"];
+
+                if (!IsPostBack)
                 {
-                    hfNumeroMesa.Value = extra1;
+                    string extra1 = Request.QueryString["extra1"];
+                    if (!string.IsNullOrEmpty(extra1))
+                    {
+                        hfNumeroMesa.Value = extra1;
+                    }
+                }
+
+                if (!Page.IsPostBack)
+                {
+
+                    lblReferencia.Text = refPayco;
+
+
+
+                }
+
+
+
+                if (!string.IsNullOrEmpty(refPayco))
+                {
+                    string mensaje = VerificarPago(refPayco);
+                    ltMensaje.Text = "<p>" + mensaje + "</p>";
+
+                }
+                else
+                {
+                    ltMensaje.Text = "<p>No se recibió información del pago.</p>";
+                }
+
+                if (refPayco == null)
+                {
+                    return;
+                }
+                else
+                {
+
+
                 }
             }
 
-            if (!Page.IsPostBack)
-            {
-
-                lblReferencia.Text = refPayco;
 
 
-
-            }
-
-
-
-            if (!string.IsNullOrEmpty(refPayco))
-            {
-                string mensaje = VerificarPago(refPayco);
-                ltMensaje.Text = "<p>" + mensaje + "</p>";
-
-            }
-            else
-            {
-                ltMensaje.Text = "<p>No se recibió información del pago.</p>";
-            }
-
-            if (refPayco == null)
-            {
-                return;
-            }
-            else
-            {
-
-
-            }
         }
 
 
@@ -140,7 +149,7 @@ namespace AppRestoSoft.Vista
 
                 oPedidoD.MtCambiarEstadoPedidoPorMesa(numeroMesa, 6);
 
-                oMesas.MtEstadoMesas(oEstado);
+                oMesas.MtEstadoMesas(numeroMesa,1);
                 var context = GlobalHost.ConnectionManager.GetHubContext<Hubs.MesaHub>();
                 context.Clients.All.actualizarMesa(numeroMesa, oEstado.estado);
             }

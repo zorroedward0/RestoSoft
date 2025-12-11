@@ -51,7 +51,7 @@ namespace AppRestoSoft.Vista
                 var file = fuFoto.PostedFile;
                 string fileName = System.IO.Path.GetFileName(file.FileName);
 
-                string folderPath = Server.MapPath("\\Vista\\uploads_Empleado\\");
+                string folderPath = Server.MapPath("uploads/");
                 if (!System.IO.Directory.Exists(folderPath))
                     System.IO.Directory.CreateDirectory(folderPath);
 
@@ -86,7 +86,7 @@ this.GetType(),
 true
 );
                     file.SaveAs(savePath);
-                    fotUrl = "\\Vista\\uploads_Empleado\\" + fileName;
+                    fotUrl = "uploads/" + fileName;
                 }
 
 
@@ -133,8 +133,3 @@ true
         }
     }
 }
-
-
-   
-
-    

@@ -28,8 +28,6 @@
 
         </div>
 
-
-        <!-- MODAL LOGIN -->
         <div class="modal fade" id="login" tabindex="-1" aria-hidden="true">
             <div class="modal-dialog" role="document">
                 <div class="modal-content">
