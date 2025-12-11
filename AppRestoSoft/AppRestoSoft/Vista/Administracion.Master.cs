@@ -13,8 +13,8 @@ namespace AppRestoSoft.Vista
         protected void Page_Load(object sender, EventArgs e)
         {
 
-            //imgUser.ImageUrl = HttpContext.Current.Session["imagenE"].ToString();
-            //lblNameUser.Text = HttpContext.Current.Session["nombreE"].ToString();
+            imgUser.ImageUrl = HttpContext.Current.Session["imagenE"].ToString();
+            lblNameUser.Text = HttpContext.Current.Session["nombreE"].ToString();
         }
         protected void btnSesion_Click(object sender, EventArgs e)
         {

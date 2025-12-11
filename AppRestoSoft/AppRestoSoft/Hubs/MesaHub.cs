@@ -10,7 +10,7 @@ namespace AppRestoSoft.Hubs
         public override Task OnConnected()
         {
             var qs = Context.QueryString;
-            var idEmpleado = qs["idEmpleado"];
+            var idEmpleado = qs["idEmpleadoE"];
             if (!string.IsNullOrEmpty(idEmpleado))
             {
                 Groups.Add(Context.ConnectionId, "emp_" + idEmpleado);
@@ -25,7 +25,7 @@ namespace AppRestoSoft.Hubs
 
         public void NuevoPedido(int idPedido, int idMesa, string idEmpleado)
         {
-            // si quieres notificar a todo el mundo
+
             Clients.All.nuevoPedido(idPedido, idMesa);
         }
     }

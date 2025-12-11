@@ -35,7 +35,7 @@ namespace AppRestoSoft.Datos
             return listarMesas;
 
         }
-        public void MtEstadoMesas(ClMesa mesa)
+        public void MtEstadoMesas(int idMesa, int estado)
         {
             ClConexion oConex = new ClConexion();
 
@@ -43,8 +43,8 @@ namespace AppRestoSoft.Datos
 
             SqlCommand cmd = new SqlCommand(consulta, oConex.MtAbrirConexion());
 
-            cmd.Parameters.AddWithValue("@estado", mesa.estado);
-            cmd.Parameters.AddWithValue("@numeroMesa", mesa.numeroMesa);
+            cmd.Parameters.AddWithValue("@estado", estado);
+            cmd.Parameters.AddWithValue("@numeroMesa", idMesa);
             cmd.ExecuteNonQuery();
             oConex.MtCerrarConexion();
         }
