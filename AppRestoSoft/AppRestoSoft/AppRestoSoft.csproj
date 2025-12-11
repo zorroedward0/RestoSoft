@@ -230,6 +230,9 @@
     <Content Include="Scripts\jquery.signalR-2.4.3.min.js" />
     <Content Include="Vista\AgregarPlato.aspx" />
     <Content Include="Vista\CambioPlato.aspx" />
+    <Content Include="Vista\CocineroPage.aspx" />
+    <Content Include="Vista\Cosina\Reporte.aspx" />
+    <Content Include="Vista\Cosina\SqlServerTypes\readme.htm" />
     <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
       <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
     </Reference>
@@ -243,6 +246,7 @@
     <Content Include="Vista\Cosina\Reporte.aspx" />
     <Content Include="Vista\Cosina\SqlServerTypes\readme.htm" />
     <Content Include="Vista\css\opcionesMesas.css" />
+    <Content Include="Vista\css\pedidoFacturas.css" />
     <Content Include="Vista\css\pedidoMesa.css" />
     <Content Include="Vista\css\pedidoMesaMaster.css" />
     <Content Include="Vista\css\styles.css" />
@@ -253,12 +257,14 @@
     <Content Include="Vista\css\stylesReservas.css" />
     <Content Include="Vista\css\stylesReservasE.css" />
     <Content Include="Vista\editarEmpleado.aspx" />
+    <Content Include="Vista\GenerarFactura.aspx" />
     <Content Include="Vista\imagenesbg\bgimage1.jpg" />
     <Content Include="Vista\imagenesbg\bgimage2.jpg" />
     <Content Include="Vista\imagenesbg\bgimage3.jpg" />
     <Content Include="Vista\imagenesbg\bgimage4.jpg" />
     <Content Include="Vista\imagenesbg\bgimage5.jpg" />
     <Content Include="Vista\imagenesbg\iconS.jpg" />
+    <Content Include="Vista\Imagenes\iconProovedor.png" />
     <Content Include="Vista\Imagenes\MesaFav.png" />
     <Content Include="Vista\Informes\Vinfor\ReporteCocina.aspx" />
     <Content Include="Vista\Informes\Vinfor\ReporteFactura.aspx" />
@@ -266,12 +272,20 @@
     <Content Include="Vista\Informes\Vinfor\ReporteInsumos.aspx" />
     <Content Include="Vista\InventarioInsumos.aspx" />
     <Content Include="Vista\JsCarroPlatos\carritoJs.js" />
+    <Content Include="Vista\JsInventario\Inventario.js" />
+    <Content Include="Vista\JsInventario\JsProveedor.js" />
     <Content Include="Vista\js\EstadoMesas.js" />
     <Content Include="Vista\js\Notificacion-Meseros.js" />
     <Content Include="Vista\js\ReservaE.js" />
     <Content Include="Vista\js\Reservas.js" />
     <Content Include="Vista\loginEmpleado.aspx" />
+    <Content Include="Vista\Logo\iconAdmin.png" />
+    <Content Include="Vista\Logo\iconCocinero.png" />
+    <Content Include="Vista\Logo\iconMesero.png" />
+    <Content Include="Vista\Logo\iconInsumos.png" />
+    <Content Include="Vista\Logo\iconLogin.png" />
     <Content Include="Vista\MenuProveedores.aspx" />
+    <Content Include="Vista\MeseroPage.aspx" />
     <Content Include="Vista\OlvidoContraseña.aspx" />
     <Content Include="Vista\OpcionesMesas.aspx" />
     <Content Include="Vista\PedidoPlatos.aspx" />
@@ -319,6 +333,7 @@
     <Compile Include="Datos\ClClienteD.cs" />
     <Compile Include="Datos\ClCorreoD.cs" />
     <Compile Include="Datos\ClEmpleadoD.cs" />
+    <Compile Include="Datos\ClFacturaD.cs" />
     <Compile Include="Datos\ClInsumoD.cs" />
     <Compile Include="Datos\ClInventarioD.cs" />
     <Compile Include="Datos\ClInventarioDetalleD.cs" />
@@ -353,6 +368,7 @@
     <Compile Include="Modelo\ClEmpleadoRol.cs" />
     <Compile Include="Modelo\ClHorarioDia.cs" />
     <Compile Include="Modelo\ClHorarioEmpleado.cs" />
+    <Compile Include="Modelo\ClFactura.cs" />
     <Compile Include="Modelo\ClInsumo.cs" />
     <Compile Include="Modelo\ClInventario.cs" />
     <Compile Include="Modelo\ClInventarioDetalle.cs" />
@@ -417,6 +433,13 @@
     <Compile Include="Vista\CambioPlato.aspx.designer.cs">
       <DependentUpon>CambioPlato.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Vista\CocineroPage.aspx.cs">
+      <DependentUpon>CocineroPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\CocineroPage.aspx.designer.cs">
+      <DependentUpon>CocineroPage.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Vista\ConfirmacionPago.aspx.cs">
       <DependentUpon>ConfirmacionPago.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -464,6 +487,13 @@
     <Compile Include="Vista\Informes\Vinfor\ReporteInsumos.aspx.designer.cs">
       <DependentUpon>ReporteInsumos.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Vista\GenerarFactura.aspx.cs">
+      <DependentUpon>GenerarFactura.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\GenerarFactura.aspx.designer.cs">
+      <DependentUpon>GenerarFactura.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Vista\loginEmpleado.aspx.cs">
       <DependentUpon>loginEmpleado.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -477,6 +507,13 @@
     </Compile>
     <Compile Include="Vista\MenuProveedores.aspx.designer.cs">
       <DependentUpon>MenuProveedores.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\MeseroPage.aspx.cs">
+      <DependentUpon>MeseroPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\MeseroPage.aspx.designer.cs">
+      <DependentUpon>MeseroPage.aspx</DependentUpon>
     </Compile>
     <Compile Include="Vista\OlvidoContraseña.aspx.cs">
       <DependentUpon>OlvidoContraseña.aspx</DependentUpon>

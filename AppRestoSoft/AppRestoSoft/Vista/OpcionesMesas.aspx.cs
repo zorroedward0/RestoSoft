@@ -13,14 +13,18 @@ namespace AppRestoSoft.Vista
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (!IsPostBack)
+            if (Session["idEmpleadoE"] != null)
             {
-                if (!string.IsNullOrEmpty(Request.QueryString["mesa"]))
+                if (!IsPostBack)
                 {
-                    hfNumeroMesa.Value = Request.QueryString["mesa"];
-                    cargarPedidoMesa();
+                    if (!string.IsNullOrEmpty(Request.QueryString["mesa"]))
+                    {
+                        hfNumeroMesa.Value = Request.QueryString["mesa"];
+                        cargarPedidoMesa();
+                    }
                 }
             }
+
         }
 
 
@@ -36,9 +40,17 @@ namespace AppRestoSoft.Vista
                     ClPedidoD oPedidoD = new ClPedidoD();
                     int total = oPedidoD.MtObtenerTotalMesa(numeroMesa);
 
+                    int idMesa = mesa.idMesa;
+
+                    DataTable pedidoActivo = oPedidoD.MtObtenerPedidoActivoMesa(idMesa);
+
+                    int idPedido = Convert.ToInt32(pedidoActivo.Rows[0]["idPedido"]);
+
                     hfTotalPago.Value = total.ToString();
 
-                    Response.Redirect("TipoPagos.aspx?total=" + total + "&mesa=" + numeroMesa);
+
+
+                    Response.Redirect("TipoPagos.aspx?total=" + total + "&mesa=" + numeroMesa + "&idPedido=" + idPedido );
                 }
             }
         }
@@ -137,7 +149,7 @@ namespace AppRestoSoft.Vista
             oPedidoD.MtCambiadoEstadoPedido(6, idPedido);
 
             ClMesasD oMesas = new ClMesasD();
-            oMesas.MtEstadoMesas(new ClMesa { numeroMesa = numeroMesa, estado = 1 });
+            oMesas.MtEstadoMesas(numeroMesa, 1);
 
             cargarPedidoMesa();
         }
@@ -155,7 +167,7 @@ namespace AppRestoSoft.Vista
             int idPlato = int.Parse(valores[1]);
             int idPedido = int.Parse(valores[2]);
 
-            Response.Redirect("CambioPlato.aspx?idDetallePedido=" + idDetallePedido + "&idPlato=" + idPlato + "&idPedido=" +  idPedido);
+            Response.Redirect("CambioPlato.aspx?idDetallePedido=" + idDetallePedido + "&idPlato=" + idPlato + "&idPedido=" + idPedido);
 
         }
 

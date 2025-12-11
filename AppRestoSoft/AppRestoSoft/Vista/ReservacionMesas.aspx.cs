@@ -27,6 +27,10 @@ namespace AppRestoSoft.Vista
                 txtNombreUsuario.Text = nombre + " " + apellido;
 
             }
+            if (hfIdusuario.Value == "")
+            {
+                Response.Redirect("Principal.aspx");
+            }
             cargarReservas();
         }
 
@@ -93,7 +97,7 @@ namespace AppRestoSoft.Vista
                 ClientScript.RegisterStartupScript(this.GetType(), "Felicidades",
                         "Swal.fire({ icon: 'success', title: 'Felicidades', text: 'Se ha reservado correctamente', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
             }
-
+            cargarReservas();
 
         }
 

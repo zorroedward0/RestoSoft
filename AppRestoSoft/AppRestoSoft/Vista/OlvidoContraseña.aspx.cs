@@ -16,28 +16,39 @@ namespace AppRestoSoft.Vista
         }
         protected void btnEnviar_Click(object sender, EventArgs e)
         {
-            string correo = txtCorreo.Text.Trim();
-
-            ClRecuperacionD recup = new ClRecuperacionD();
-            bool enviado = recup.GenerarToken(correo, Request.Url.GetLeftPart(UriPartial.Authority));
-
-            if (enviado)
+            if (txtCorreo.Text == "")
             {
-                string redirectUrl = "Principal.aspx";
+                ClientScript.RegisterStartupScript(this.GetType(), "Execelente",
+"Swal.fire({ icon: 'error', title: 'Upss', text: 'Rellene todos los campos ', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
+            else
+            {
+                string correo = txtCorreo.Text.Trim();
 
-                string script = @"Swal.fire({icon: 'success',title: 'Completado',text: 'Se envió un enlace para restablecer la contraseña',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
+
+                ClRecuperacionD recup = new ClRecuperacionD();
+                bool enviado = recup.GenerarToken(correo, Request.Url.GetLeftPart(UriPartial.Authority));
+
+                if (enviado)
+                {
+                    string redirectUrl = "Principal.aspx";
+
+                    string script = @"Swal.fire({icon: 'success',title: 'Completado',text: 'Se envió un enlace para restablecer la contraseña',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
                 window.location.href = '" + redirectUrl + @"';
             }
         });
     ";
-                ClientScript.RegisterStartupScript(this.GetType(), "Felicidades", script, true);
+                    ClientScript.RegisterStartupScript(this.GetType(), "Felicidades", script, true);
+                }
+                else
+                {
+                    ClientScript.RegisterStartupScript(this.GetType(), "Execelente",
+    "Swal.fire({ icon: 'error', title: 'Upss', text: '¡Correo electronico no encontrado!', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+                }
+
             }
-            else
-            {
-                ClientScript.RegisterStartupScript(this.GetType(), "Execelente",
-"Swal.fire({ icon: 'error', title: 'Upss', text: '¡Correo electronico no encontrado!', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
-            }
-            
+
+
         }
     }
 }

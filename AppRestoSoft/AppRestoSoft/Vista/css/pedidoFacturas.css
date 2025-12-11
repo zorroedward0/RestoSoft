@@ -1,0 +1,53 @@
+﻿.ticket-container {
+    width: 260px;
+    margin: 0 auto;
+    padding: 10px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    background: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+}
+
+.ticket-title {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.ticket-section {
+    margin-bottom: 10px;
+    line-height: 18px;
+}
+
+.ticket-line {
+    border-bottom: 1px dashed #000;
+    margin: 8px 0;
+}
+
+.ticket-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 2px 0;
+}
+
+
+@media print {
+
+    body * {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+
+    .ticket-container, .ticket-container * {
+        display: block !important;
+        visibility: visible !important;
+    }
+
+    @page {
+        size: auto; 
+        margin: 0; 
+    }
+}

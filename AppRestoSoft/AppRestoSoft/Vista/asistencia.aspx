@@ -7,6 +7,7 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title>Registro de Asistencia</title>
 <link href="css\asistencia.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="Logo/iconLogin.png" />
 
 </head>
 <body>

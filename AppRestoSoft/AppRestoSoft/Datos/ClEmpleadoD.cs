@@ -70,6 +70,9 @@ namespace asistenciaN.Datos
                     oEmpleado.apellido = tblDatos.Rows[0]["apellido"].ToString();
                     oEmpleado.telefono = tblDatos.Rows[0]["telefono"].ToString();
                     oEmpleado.email = tblDatos.Rows[0]["email"].ToString();
+                    oEmpleado.estado = int.Parse(tblDatos.Rows[0]["estado"].ToString());
+                    oEmpleado.foto = tblDatos.Rows[0]["foto"].ToString();
+                    oEmpleado.idRol = int.Parse(tblDatos.Rows[0]["idRol"].ToString());
 
                     oEmpleado.contraseña = null;
                 }
@@ -207,7 +210,7 @@ namespace asistenciaN.Datos
                 }
                 if (dataReader.IsDBNull(8))
                 {
-                    empleado.foto = "/Vista/platos/NoImagen.jpg";
+                    empleado.foto = "platos/NoImagen.jpg";
                 }
                 else
                 {

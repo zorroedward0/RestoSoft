@@ -60,6 +60,15 @@ namespace AppRestoSoft.Vista
         protected global::System.Web.UI.WebControls.Button btnRegitroE;
 
         /// <summary>
+        /// Control btnEditarEmpleado.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnEditarEmpleado;
+
+        /// <summary>
         /// Control btnMenuProovedores.
         /// </summary>
         /// <remarks>
@@ -76,5 +85,14 @@ namespace AppRestoSoft.Vista
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnMenuInsumos;
+
+        /// <summary>
+        /// Control btnEditarEmpleado.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+
     }
 }

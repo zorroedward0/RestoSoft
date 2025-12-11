@@ -25,16 +25,80 @@ namespace AppRestoSoft.Vista
         protected void btnIngreso(object sender, EventArgs e)
         {
 
+            string empleado = txtUsuario.Text;
+            string contraseña = txtContraseñaLogin.Text;
 
+            ClEmpleadoL oEmpleadoL = new ClEmpleadoL();
 
-            string redirectUrl = "AdminPage.aspx";
+            bool login = oEmpleadoL.MtLogin(empleado, contraseña);
 
-            string script = @"Swal.fire({icon: 'success',title: 'Felicidades',text: 'Se ha reservado correctamente',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
+            if (login)
+            {
+                int idRol = Convert.ToInt32(Session["idRolE"]);
+
+                if (idRol == 1)
+                {
+
+                    string redirectUrl = "AdminPage.aspx";
+
+                    string script = @"Swal.fire({icon: 'success',title: 'Felicidades',text: 'Se ha iniciado Sesion Correctamente',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
                 window.location.href = '" + redirectUrl + @"';
             }
         });
     ";
-            ClientScript.RegisterStartupScript(this.GetType(), "Felicidades", script, true);
+                    ClientScript.RegisterStartupScript(this.GetType(), "Felicidades", script, true);
+
+
+                }
+                if (idRol == 2)
+                {
+                    string redirectUrl = "MeseroPage.aspx";
+
+                    string script = @"Swal.fire({icon: 'success',title: 'Felicidades',text: 'Se ha iniciado Sesion Correctamente',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
+                window.location.href = '" + redirectUrl + @"';
+            }
+        });
+    ";
+                    ClientScript.RegisterStartupScript(this.GetType(), "Felicidades", script, true);
+                }
+                if (idRol == 3)
+                {
+                    string redirectUrl = "CocineroPage.aspx";
+
+                    string script = @"Swal.fire({icon: 'success',title: 'Felicidades',text: 'Se ha iniciado Sesion Correctamente',confirmButtonText: 'Aceptar',confirmButtonColor: '#000000'}).then((result) => {if (result.isConfirmed) {
+                window.location.href = '" + redirectUrl + @"';
+            }
+        });
+    ";
+                    ClientScript.RegisterStartupScript(this.GetType(), "Felicidades", script, true);
+                }
+
+
+
+            }
+            else
+            {
+                string script = @"
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Datos incorrectos',
+                        text: 'El usuario o la contraseña no coinciden',
+                        background: '#ffffff',
+                        color: '#000000',
+                        confirmButtonText: 'Intentar nuevamente',
+                        confirmButtonColor: '#000000',
+                        customClass: { popup: 'swal2-rounded swal2-elevation' }
+                    }).then(() => {
+                        var modal = new bootstrap.Modal(document.getElementById('login'));
+                        modal.show();
+                    });
+                ";
+                ClientScript.RegisterStartupScript(this.GetType(), "Datos incorrectos", script, true);
+
+            }
+
+
+
 
 
 
