@@ -652,3 +652,396 @@ C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\obj\Debug
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\obj\Debug\AppResto.6367476F.Up2Date
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.dll
 C:\Users\jeyco\OneDrive\Escritorio\RestoSoft\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.pdb
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\x86\SqlServerSpatial170.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\x64\SqlServerSpatial170.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\arm64\SqlServerSpatial170.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.dll.config
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.pdb
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\csc.exe
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\csc.exe.config
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\csc.rsp
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\csi.exe
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\csi.exe.config
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\csi.rsp
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Buffers.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Memory.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\vbc.exe
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\vbc.exe.config
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\vbc.rsp
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\VBCSCompiler.exe
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\MessagePack.Annotations.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\MessagePack.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.Core.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.SystemWeb.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Protocols.MessagePack.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Features.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Identity.Core.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Security.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.Common.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.Design.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.WebDesign.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.WebForms.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Server.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Owin.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Buffers.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Collections.Immutable.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.ComponentModel.Annotations.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.IO.Pipelines.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Memory.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Numerics.Vectors.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Text.Encodings.Web.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Text.Json.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\EnvDTE.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.WinForms.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\stdole.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\MessagePack.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\MessagePack.Annotations.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.Core.pdb
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.Core.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.SystemWeb.pdb
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.SystemWeb.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Connections.Abstractions.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Common.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Protocols.MessagePack.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Features.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Identity.Core.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.pdb
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Security.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Server.pdb
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Server.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Buffers.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Collections.Immutable.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.IO.Pipelines.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Memory.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Numerics.Vectors.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Text.Encodings.Web.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Text.Json.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.csproj.AssemblyReference.cache
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.csproj.CoreCompileInputs.cache
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppResto.6367476F.Up2Date
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.dll
+C:\Users\zorro\OneDrive\Documents\Git Proyecto\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.pdb
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\x86\SqlServerSpatial170.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\x64\SqlServerSpatial170.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\arm64\SqlServerSpatial170.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.dll.config
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\AppRestoSoft.pdb
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\csc.exe
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\csc.exe.config
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\csc.rsp
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\csi.exe
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\csi.exe.config
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\csi.rsp
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Buffers.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Collections.Immutable.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Memory.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Numerics.Vectors.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Reflection.Metadata.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\vbc.exe
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\vbc.exe.config
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\vbc.rsp
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\VBCSCompiler.exe
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\roslyn\VBCSCompiler.exe.config
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\MessagePack.Annotations.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\MessagePack.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.Core.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.SystemWeb.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Protocols.MessagePack.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Configuration.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Diagnostics.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Features.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Identity.Core.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Primitives.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Security.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.Common.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.DataVisualization.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.Design.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.WebDesign.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.WebForms.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Server.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Types.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Owin.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Buffers.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Collections.Immutable.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.ComponentModel.Annotations.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.IO.Pipelines.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Memory.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Numerics.Vectors.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Text.Encodings.Web.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Text.Json.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Threading.Tasks.Extensions.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\EnvDTE.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.ReportViewer.WinForms.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\stdole.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\MessagePack.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\MessagePack.Annotations.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.Core.pdb
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.Core.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.SystemWeb.pdb
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNet.SignalR.SystemWeb.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Connections.Abstractions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Common.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.AspNetCore.SignalR.Protocols.MessagePack.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Configuration.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Configuration.Binder.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Diagnostics.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Diagnostics.Abstractions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Features.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Identity.Core.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Options.ConfigurationExtensions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Extensions.Primitives.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.pdb
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.NET.StringTools.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.Owin.Security.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Server.pdb
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Microsoft.SqlServer.Server.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\Newtonsoft.Json.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Buffers.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Collections.Immutable.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.IO.Pipelines.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Memory.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Numerics.Vectors.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Text.Encodings.Web.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Text.Json.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\System.Threading.Tasks.Extensions.xml
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.csproj.AssemblyReference.cache
+C:\Rstosof\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.csproj.CoreCompileInputs.cache
+C:\Rstosof\AppRestoSoft\AppRestoSoft\obj\Debug\AppResto.6367476F.Up2Date
+C:\Rstosof\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.dll
+C:\Rstosof\AppRestoSoft\AppRestoSoft\obj\Debug\AppRestoSoft.pdb

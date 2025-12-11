@@ -7,6 +7,7 @@ namespace AppRestoSoft.Modelo
 {
     public class ClPedidoCocina
     {
+        public int idPedido { get; set; }
         public int idDetallePedido { get; set; }
         public string Mesa { get; set; }
         public string Plato { get; set; }
