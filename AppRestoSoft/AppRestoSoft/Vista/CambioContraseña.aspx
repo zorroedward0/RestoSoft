@@ -9,39 +9,8 @@
 
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/stylesCambioContraseña.css" rel="stylesheet" />
 
-
-    <style>
-        .fondo-negro {
-            background: #1d252e;
-            color: #fff;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
-        }
-
-        .fondo-negro .form-label {
-            color: #fff;
-        }
-
-        .input-oscuro {
-            background-color: #222;
-            border: 1px solid #444;
-            color: white;
-        }
-
-        .input-oscuro:focus {
-            background-color: #1c1c1c;
-            border-color: #777;
-            color: white;
-            box-shadow: none;
-        }
-        .btn-dark-custom{
-        background-color:black;
-        color:white;
-        font-size:small;
-        }
-    </style>
 </head>
 
 <body class="bg-dark">

@@ -26,6 +26,10 @@ namespace AppRestoSoft.Vista
                 hfIdusuario.Value = Request.QueryString["idUsuario"];
                 cargarMesasE();
             }
+            if (txtidReserva.Text=="")
+            {
+                Response.Redirect("Principal.aspx");
+            }
 
         }
 

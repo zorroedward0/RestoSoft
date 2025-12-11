@@ -42,13 +42,13 @@ namespace AppRestoSoft.Vista
         protected global::System.Web.UI.WebControls.Panel panelCambio;
 
         /// <summary>
-        /// Control txtNueva1.
+        /// Control txtContraseñaN.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtNueva1;
+        protected global::System.Web.UI.WebControls.TextBox txtContraseñaN;
 
         /// <summary>
         /// Control txtConfirmacion.
@@ -67,5 +67,23 @@ namespace AppRestoSoft.Vista
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnCambiar;
+
+        /// <summary>
+        /// Control hfIcliente.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HiddenField hfIcliente;
+
+        /// <summary>
+        /// Control hfToken.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HiddenField hfToken;
     }
 }
