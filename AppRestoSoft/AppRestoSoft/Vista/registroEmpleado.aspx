@@ -20,11 +20,7 @@
                 <img src="\Vista\Logo\Logo.jpg" alt="logo" width="160" height="160" />
 
 
-                <div class="modal-content">
 
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="Registrotext">Registrar</h5>
-                    </div>
             </nav>
         </div>
 
@@ -109,8 +105,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-        </div>
         </div>
 
        
