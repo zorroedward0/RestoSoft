@@ -9,10 +9,12 @@
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link href="css/pedidoPlato.css" rel="stylesheet" />
     <link href="css/pedidoMesaMaster.css" rel="stylesheet" />
     <link href="css/pedidoMesa.css" rel="stylesheet" />
     <link href="css/opcionesMesas.css" rel="stylesheet" />
+    <link href="css/pedidoFacturas" rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
     <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
 </head>
@@ -22,7 +24,9 @@
         <header class="header-principal shadow-sm">
             <div class="header-btn-volver">
                 <asp:Button ID="btnInicio" runat="server" class="boton-volver" Text="← Inicio" OnClick="Click_inicioPedido" />
+                <asp:Button ID="btnPaginaInicio" runat="server" class="boton-volver" Text="← Panel" OnClick="Click_PaginaInicio" />
             </div>
+
             <h1 class="header-titulo">Pedidos Mesas</h1>
         </header>
         <main class="contenido-pedidos">

@@ -20,10 +20,14 @@ namespace AppRestoSoft.Vista
         protected void Page_Load(object sender, EventArgs e)
         {
 
-            if (Request.QueryString["idEmpleado"] != null)
+            if (Session["idEmpleadoE"] != null)
+            {
+                idEmpleado = Convert.ToInt32(Session["idEmpleadoE"]);
+            }
+            else if (Request.QueryString["idEmpleadoE"] != null)
             {
                 int tmp;
-                if (int.TryParse(Request.QueryString["idEmpleado"], out tmp))
+                if (int.TryParse(Request.QueryString["idEmpleadoE"], out tmp))
                 {
                     idEmpleado = tmp;
                 }
@@ -31,7 +35,10 @@ namespace AppRestoSoft.Vista
 
             if (!IsPostBack)
             {
-                cargarMesas();
+                if (Session["idEmpleadoE"] != null)
+                {
+                    cargarMesas();
+                }
             }
 
         }
@@ -111,14 +118,14 @@ namespace AppRestoSoft.Vista
         {
             Button btnSeleccinar = (Button)sender;
             int numeroMesa = int.Parse(btnSeleccinar.CommandArgument);
-            Response.Redirect("PedidoPlatos.aspx?mesa=" + numeroMesa + "&idEmpleado=" + idEmpleado);
+            Response.Redirect("PedidoPlatos.aspx?mesa=" + numeroMesa + "&idEmpleadoE=" + idEmpleado);
         }
 
         protected void btnExtra_Click(object sender, EventArgs e)
         {
             Button btnEstado = (Button)sender;
             int numeroMesa = int.Parse(btnEstado.CommandArgument);
-            Response.Redirect("OpcionesMesas.aspx?mesa=" + numeroMesa + "&idEmpleado=" + idEmpleado);
+            Response.Redirect("OpcionesMesas.aspx?mesa=" + numeroMesa + "&idEmpleadoE=" + idEmpleado);
         }
 
         [WebMethod]

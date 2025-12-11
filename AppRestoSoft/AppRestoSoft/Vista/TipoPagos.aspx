@@ -42,6 +42,45 @@
             </div>
         </div>
     </div>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="card shadow-lg border-0 rounded-4">
+                    <div class="card-body p-4 text-center">
+
+                        <h3 class="fw-bold mb-3">
+                            <i class="bi bi-cash"></i>Pago en Efectivo
+                        </h3>
+
+                        <p class="text-muted mb-4">
+                            Cancela directamente en el punto de pago y genera la factura.
+                        </p>
+
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Total a pagar</label>
+                            <div class="display-5 fw-bold text-success" id="LabelTotal2" runat="server">
+                            </div>
+                        </div>
+
+                        <asp:HiddenField ID="hfTotalEfectivo" runat="server" ClientIDMode="Static" />
+                        <asp:HiddenField ID="hfPedidoEfectivo" runat="server" ClientIDMode="Static" />
+
+                        <asp:Button
+                            ID="btnGenerarFactura"
+                            runat="server"
+                            Text="Generar Factura"
+                            CssClass="btn btn-primary w-100 py-2 rounded-3 fw-bold"
+                            OnClick="btnGenerarFactura_Click" />
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
 
     <script>
         document.getElementById("btnRealizarPago").addEventListener("click", function () {
@@ -64,11 +103,12 @@
                 external: "false",
                 response: "https://marcy-aerogenic-shanika.ngrok-free.dev/Vista/ConfirmacionPago.aspx",
                 confirmation: "https://marcy-aerogenic-shanika.ngrok-free.dev/Vista/ConfirmacionPago.aspx",
-                extra1: document.getElementById("hfNumeroMesa").value, 
+                extra1: document.getElementById("hfNumeroMesa").value,
                 methodsDisable: ["SP"]
             });
         });
     </script>
     <asp:HiddenField ID="hfNumeroMesa" runat="server" ClientIDMode="Static" />
     <asp:HiddenField ID="hdnValorTotal" runat="server" />
+    <asp:HiddenField ID="hfIdPedido" runat="server" />
 </asp:Content>

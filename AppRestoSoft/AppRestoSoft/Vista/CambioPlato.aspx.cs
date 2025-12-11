@@ -18,20 +18,23 @@ namespace AppRestoSoft.Vista
         {
             if (!IsPostBack)
             {
-                if (Request.QueryString["idDetallePedido"] != null)
+                if (Session["idEmpleadoE"] != null)
                 {
-                    hfIdDetallePedido.Value = Request.QueryString["idDetallePedido"];
-                }
-                if (Request.QueryString["idPlato"] != null)
-                {
-                    hfIdPlatoAntiguo.Value = Request.QueryString["idPlato"];
-                }
-                if (Request.QueryString["idPedido"] != null)
-                {
-                    hfIdPedido.Value = Request.QueryString["idPedido"];
-                }
+                    if (Request.QueryString["idDetallePedido"] != null)
+                    {
+                        hfIdDetallePedido.Value = Request.QueryString["idDetallePedido"];
+                    }
+                    if (Request.QueryString["idPlato"] != null)
+                    {
+                        hfIdPlatoAntiguo.Value = Request.QueryString["idPlato"];
+                    }
+                    if (Request.QueryString["idPedido"] != null)
+                    {
+                        hfIdPedido.Value = Request.QueryString["idPedido"];
+                    }
 
-                cargarCategorias();
+                    cargarCategorias();
+                }
             }
         }
 
