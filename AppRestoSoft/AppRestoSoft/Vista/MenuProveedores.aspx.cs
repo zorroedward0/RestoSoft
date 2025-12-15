@@ -48,8 +48,7 @@ namespace AppRestoSoft.Vista
 
             bool resultado = oProveedorL.MtRegistrarProveedor(objProveedor);
 
-            ClientScript.RegisterStartupScript(this.GetType(), "msg",
-                $"alert('Proveedor registrado: {resultado}');", true);
+           
             if (resultado == true)
             {
                 ClientScript.RegisterStartupScript(this.GetType(), "Hecho",
