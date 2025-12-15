@@ -160,13 +160,14 @@ namespace AppRestoSoft.Logica
             return insertar > 0;
         }
 
-        public int CrearPedido(int idEmpleado, int idCliente)
+        public int CrearPedido(int idEmpleado, int idCliente, string observaciones)
         {
-            string sql = "INSERT INTO pedido (observaciones, idEmpleado, idCliente, idEstadoPedido) OUTPUT INSERTED.idPedido VALUES ('Sin Observaciones', @idEmpleado, @idCliente, 1)";
+            string sql = "INSERT INTO pedido (observaciones, idEmpleado, idCliente, idEstadoPedido) OUTPUT INSERTED.idPedido VALUES (@observaciones, @idEmpleado, @idCliente, 1)";
 
             SqlCommand cmd = new SqlCommand(sql, oConex.MtAbrirConexion());
             cmd.Parameters.AddWithValue("@idEmpleado", idEmpleado);
             cmd.Parameters.AddWithValue("@idCliente", idCliente);
+            cmd.Parameters.AddWithValue("@observaciones", observaciones);
 
             int id = (int)cmd.ExecuteScalar();
             oConex.MtCerrarConexion();
