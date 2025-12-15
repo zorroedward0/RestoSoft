@@ -360,3 +360,33 @@
 }
 
 
+
+@media (max-width: 576px) {
+    .dropdown-mobile-fix {
+        position: absolute !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        min-width: 200px;
+        width: auto;
+        text-align: center;
+    }
+
+        .dropdown-mobile-fix .dropdown-item {
+            text-align: center;
+        }
+}
+
+
+@media (min-width: 577px) and (max-width: 992px) {
+    .dropdown-mobile-fix {
+        position: absolute !important;
+        right: 10px !important;
+        left: auto !important;
+        transform: none !important;
+        min-width: 220px;
+    }
+
+        .dropdown-mobile-fix .dropdown-item {
+            text-align: left;
+        }
+}
