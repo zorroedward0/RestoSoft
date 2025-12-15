@@ -12,7 +12,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
-<body>
+<body style="background-color:#C19A6B">
     <form id="form1" runat="server">
         <nav class="navbar navbar-expand-lg px-3">
             <img src="\Vista\Logo\Logo.jpg" alt="logo" width="160" height="160" />

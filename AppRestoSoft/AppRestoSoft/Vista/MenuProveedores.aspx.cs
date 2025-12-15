@@ -50,6 +50,16 @@ namespace AppRestoSoft.Vista
 
             ClientScript.RegisterStartupScript(this.GetType(), "msg",
                 $"alert('Proveedor registrado: {resultado}');", true);
+            if (resultado == true)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Hecho",
+                     "Swal.fire({ icon: 'success', title: 'Hecho', text: 'Se ha registrado el proveedor', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
+            else if (resultado == false)
+            {
+                ClientScript.RegisterStartupScript(this.GetType(), "Hecho",
+     "Swal.fire({ icon: 'error', title: 'Error', text: 'No se ha registrado el proveedor', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+            }
 
             txtProveedorNombre.Text = "";
             txtProveedorTelefono.Text = "";

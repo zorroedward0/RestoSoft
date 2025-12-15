@@ -15,6 +15,19 @@ namespace AppRestoSoft.Datos
     public class ClReservaD
     {
         public ClConexion oconex = new ClConexion();
+        public int MtEvaluarFecha(DateTime fechaDada)
+        {
+            DateTime fechaActual = DateTime.Now;
+
+            if (fechaDada < fechaActual)
+            {
+                return -2;
+            }
+            else
+            {
+                return 0;
+            }
+        }
 
         public int MtRegistrarReserva(ClReserva reserva)
         {
@@ -22,6 +35,11 @@ namespace AppRestoSoft.Datos
             if (reservado == true)
             {
                 return -1;
+            }
+            int fechaAntigua = MtEvaluarFecha(Convert.ToDateTime(reserva.fecha));
+            if (fechaAntigua == -3)
+            {
+                return -3;
             }
             string consulta = "insert into reserva (fecha,hora,idCliente,idMesa) values (@fecha,@hora,@idCliente,@idMesa)";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
