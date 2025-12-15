@@ -241,8 +241,6 @@
     <Content Include="Vista\CambiarContraseña.aspx" />
     <Content Include="Vista\CambioContraseña.aspx" />
     <Content Include="Vista\ConfirmacionPago.aspx" />
-    <Content Include="Vista\Cosina\Reporte.aspx" />
-    <Content Include="Vista\Cosina\SqlServerTypes\readme.htm" />
     <Content Include="Vista\css\opcionesMesas.css" />
     <Content Include="Vista\css\pedidoFacturas.css" />
     <Content Include="Vista\css\pedidoMesa.css" />

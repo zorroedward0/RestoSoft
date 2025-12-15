@@ -80,6 +80,8 @@
 
                 <div class="modal-body">
                     <div id="listaCarrito" class="table-responsive"></div>
+                    <textarea id="txtDetallePedido" class="form-control textareaModal" rows="3"
+                        placeholder="Escribe el detalle del Pedido.." runat="server"></textarea>
                 </div>
 
                 <div class="modal-footer modalFooter">

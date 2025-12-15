@@ -97,7 +97,10 @@ namespace AppRestoSoft.Vista
                 ClientScript.RegisterStartupScript(this.GetType(), "Felicidades",
                         "Swal.fire({ icon: 'success', title: 'Felicidades', text: 'Se ha reservado correctamente', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
             }
-            cargarReservas();
+            else if(reservado==-3) {ClientScript.RegisterStartupScript(this.GetType(), "Upss",
+                        "Swal.fire({ icon: 'warning', title: 'Upss', text: 'No se pude realizar una resrva con esas condiciones.', confirmButtonText: 'Aceptar',confirmButtonColor: '#000000' });", true);
+        }
+        cargarReservas();
 
         }
 

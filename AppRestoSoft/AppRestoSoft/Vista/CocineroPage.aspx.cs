@@ -17,7 +17,7 @@ namespace AppRestoSoft.Vista
 
         protected void btnCocina_Click(object sender, EventArgs e)
         {
-            Response.Redirect("");
+            Response.Redirect("PlatoVistaCosina.aspx");
 
         }
         protected void btnAsistencia_Click(object sender, EventArgs e)

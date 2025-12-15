@@ -7,7 +7,6 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <title>Registro de empleados | Restaurante</title>
 
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
 
     <style>
@@ -20,7 +19,7 @@
 <body class="bg-light">
     <form id="form1" runat="server">
         <div class="page-wrap d-flex flex-column">
-            <!-- Barra superior -->
+
             <nav class="navbar navbar-expand-lg bg-white shadow-sm">
                 <div class="container-fluid">
                     <span class="navbar-brand brand">Restaurante La Casa</span>
@@ -30,7 +29,7 @@
                 </div>
             </nav>
 
-            <!-- Contenido -->
+
             <main class="container py-4">
                 <div class="row">
                     <div class="col-lg-8 mx-auto">
@@ -42,7 +41,7 @@
                                 </div>
                             </div>
                             <div class="card-body">
-                                <!-- Mensajes -->
+
                                 <asp:ValidationSummary ID="valResumen" runat="server" CssClass="alert alert-warning" HeaderText="Por favor revisa:" />
                                 <asp:Label ID="lblMensaje" runat="server" CssClass="alert d-none" />
 
@@ -109,7 +108,7 @@
                 </div>
             </main>
 
-            <!-- Pie -->
+
             <footer class="mt-auto py-3 bg-white border-top">
                 <div class="container text-center text-muted">
                     © 2025 Restaurante La Casa — Gestión de empleados
@@ -117,7 +116,7 @@
             </footer>
         </div>
 
-        <!-- Bootstrap JS (opcional para componentes interactivos) -->
+
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     </form>
 </body>

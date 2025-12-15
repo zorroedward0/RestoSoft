@@ -87,12 +87,39 @@ namespace AppRestoSoft.Vista
         protected global::System.Web.UI.WebControls.Button btnMenuInsumos;
 
         /// <summary>
-        /// Control btnEditarEmpleado.
+        /// Control btnReporteCocina.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnReporteCocina;
 
+        /// <summary>
+        /// Control btnReporteFactura.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnReporteFactura;
+
+        /// <summary>
+        /// Control btnReporteAsistencia.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnReporteAsistencia;
+
+        /// <summary>
+        /// Control btnReporteInsumos.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnReporteInsumos;
     }
 }

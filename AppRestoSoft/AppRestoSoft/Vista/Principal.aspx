@@ -12,7 +12,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
-<body>
+<body style="background-color:#FFF8E1">
     <form id="form1" runat="server">
         <nav class="navbar navbar-expand-lg px-3">
             <img src="\Vista\Logo\Logo.jpg" alt="logo" width="160" height="160" />
@@ -33,7 +33,9 @@
                         <button class="btn btn-white" type="button" id="dropdownPerfil" data-bs-toggle="dropdown" aria-expanded="false">
                             <i class="bi bi-person-fill fs-4"></i>
                         </button>
-                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownPerfil">
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-mobile-fix" aria-labelledby="dropdownPerfil">
+
+
                             <asp:Button ID="btnLogin" runat="server" Text="Login" CssClass="text-dark dropdown-item" data-bd-target="#Login" OnClientClick="var Login = new bootstrap.Modal(document.getElementById('Login')); Login.show(); return false;" />
                             <asp:Button ID="btnRegister" runat="server" Text="Registrar" CssClass="text-dark dropdown-item" data-bd-target="#Registrar" OnClientClick="var Registrar = new bootstrap.Modal(document.getElementById('Registrar')); Registrar.show(); return false;" />
                             <asp:Button ID="btnSesion" runat="server" Text="Cerrar Sesión" CssClass="text-dark dropdown-item" OnClick="btnSesion_Click" />

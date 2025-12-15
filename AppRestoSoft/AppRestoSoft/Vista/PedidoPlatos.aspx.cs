@@ -72,7 +72,7 @@ namespace AppRestoSoft.Vista
 
             ClPedidoD oPedidoD = new ClPedidoD();
 
-            int idPedido = oPedidoD.CrearPedido(idEmpleado, idCliente);
+            int idPedido = oPedidoD.CrearPedido(idEmpleado, idCliente,txtDetallePedido.Value);
 
 
             if (idPedido > 0)

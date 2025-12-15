@@ -32,12 +32,12 @@ namespace AppRestoSoft.Vista
 
         protected void btnEnviarCocina_Click(object sender, EventArgs e)
         {
-            Response.Redirect("/Vista/Cosina/PlatoVistaCosina.aspx");
+            Response.Redirect("PlatoVistaCosina.aspx");
         }
 
         protected void btnEnviarInventario_Click(object sender, EventArgs e)
         {
-            Response.Redirect("/Vista/InventarioInsumos.aspx");
+            Response.Redirect("InventarioInsumos.aspx");
         }
 
         protected void btnRegitro_Click(object sender, EventArgs e)
@@ -61,6 +61,26 @@ namespace AppRestoSoft.Vista
         protected void btnEditarEmpleado_Click(object sender, EventArgs e)
         {
             Response.Redirect("editarEmpleado.aspx");
+        }
+
+        protected void btnReporteCocina_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Informes/Vinfor/ReporteCocina.aspx");
+        }
+
+        protected void btnReporteFactura_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Informes/Vinfor/ReporteFactura.aspx");
+        }
+
+        protected void btnReporteAsistencia_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Informes/Vinfor/ReporteHora.aspx");
+        }
+
+        protected void btnReporteInsumos_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Informes/Vinfor/ReporteInsumos.aspx");
         }
     }
 }
