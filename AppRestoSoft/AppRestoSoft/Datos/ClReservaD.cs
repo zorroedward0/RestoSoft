@@ -21,7 +21,7 @@ namespace AppRestoSoft.Datos
 
             if (fechaDada < fechaActual)
             {
-                return -2;
+                return -3;
             }
             else
             {
@@ -165,6 +165,11 @@ namespace AppRestoSoft.Datos
             if (reservado == true)
             {
                 return -1;
+            }
+            int fechaAntigua = MtEvaluarFecha(Convert.ToDateTime(reserva.fecha));
+            if (fechaAntigua == -3)
+            {
+                return -3;
             }
             string consulta = $"update reserva set fecha = @fecha,hora= @hora,idMesa= @idMesa where idReserva= @idReserva";
             SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
