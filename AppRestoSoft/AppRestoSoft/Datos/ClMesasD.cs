@@ -35,6 +35,31 @@ namespace AppRestoSoft.Datos
             return listarMesas;
 
         }
+        public List<ClMesa> MtCargarMesasA()
+        {
+            ClConexion oConex = new ClConexion();
+            List<ClMesa> listarMesas = new List<ClMesa>();
+            string consulta = "select numeroMesa,capacidad,estado,idMesa from mesa ";
+
+            SqlDataAdapter adaptador = new SqlDataAdapter(consulta, oConex.MtAbrirConexion());
+
+            DataTable tablaMesas = new DataTable();
+            adaptador.Fill(tablaMesas);
+
+            foreach (DataRow recorrer in tablaMesas.Rows)
+            {
+                ClMesa oMesas = new ClMesa();
+
+                oMesas.capacidadA = ("N°:" + $"{int.Parse(recorrer["numeroMesa"].ToString())}" + " " + $"Capacidad:{int.Parse(recorrer["capacidad"].ToString())}");
+                oMesas.idMesa= int.Parse(recorrer["idMesa"].ToString());
+                oMesas.estado = int.Parse(recorrer["estado"].ToString());
+
+
+                listarMesas.Add(oMesas);
+            }
+            return listarMesas;
+
+        }
         public void MtEstadoMesas(int idMesa, int estado)
         {
             ClConexion oConex = new ClConexion();

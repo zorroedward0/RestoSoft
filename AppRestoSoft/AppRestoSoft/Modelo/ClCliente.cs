@@ -13,5 +13,6 @@ namespace AppRestoSoft.Modelo
         public string telefono { get; set; }
         public string email { get; set; }
         public string contraseña { get; set; }
+        public string nombreC { get; set; }
     }
 }

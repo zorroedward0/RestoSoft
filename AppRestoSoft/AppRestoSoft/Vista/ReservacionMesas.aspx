@@ -89,7 +89,6 @@
                                     <th>Hora</th>
                                     <th>Mesa</th>
                                     <th>N°Reserva</th>
-                                    <th>Capacidad</th>
                                     <th>Función</th>
                                 </tr>
                             </thead>
@@ -106,7 +105,6 @@
                                             <td><strong></strong><%# Eval("hora") %></td>
                                             <td><strong></strong><%# Eval("idMesa") %></td>
                                             <td><strong></strong><%# Eval("idReserva") %></td>
-                                            <td><strong></strong><%# Eval("capacidad") %></td>
                                             <td>
                                                 <button type="button" class="btn btn-warning action-btn-menu me-1"
                                                     data-id='<%# Eval("idMesa") %>'
