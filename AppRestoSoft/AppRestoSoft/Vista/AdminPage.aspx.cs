@@ -82,5 +82,10 @@ namespace AppRestoSoft.Vista
         {
             Response.Redirect("Informes/Vinfor/ReporteInsumos.aspx");
         }
+
+        protected void btnListaReservas_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("ListaReservas.aspx");
+        }
     }
 }

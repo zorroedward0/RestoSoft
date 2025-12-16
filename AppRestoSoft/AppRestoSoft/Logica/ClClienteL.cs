@@ -29,5 +29,13 @@ namespace AppRestoSoft.Logica
             }
             return Ingreso;
         }
+        public List<ClCliente> MtListarClientes()
+        {
+            ClClienteD oUsuarioD = new ClClienteD();
+            List<ClCliente> listaCliente = oUsuarioD.MtListarClientes();
+
+        
+            return listaCliente;
+        }
     }
 }

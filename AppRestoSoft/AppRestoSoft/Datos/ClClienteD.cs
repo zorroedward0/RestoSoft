@@ -11,6 +11,7 @@ namespace AppRestoSoft.Datos
 {
     public class ClClienteD
     {
+        public ClConexion oconex = new ClConexion();
         public ClCliente MtLogin(string user, string pass)
         {
             ClConexion oConexion = new ClConexion();
@@ -43,21 +44,48 @@ namespace AppRestoSoft.Datos
                     oCliente.contraseña = null;
                 }
 
-                
+
             }
             return oCliente;
         }
+        public List<ClCliente> MtListarClientes()
+        {
+            List<ClCliente> listaClientes = new List<ClCliente>();
+
+
+            string consulta = $"select * from cliente";
+
+            SqlCommand cmd = new SqlCommand(consulta, oconex.MtAbrirConexion());
+            SqlDataReader dataReader = cmd.ExecuteReader();
+
+            while (dataReader.Read())
+            {
+                ClCliente cliente = new ClCliente();
+                listaClientes.Add(cliente);
+
+                cliente.idCliente = dataReader.IsDBNull(0) ? 0 : dataReader.GetInt32(0);
+                cliente.nombreC = $"{dataReader.GetString(1).ToString()} {dataReader.GetString(2).ToString()}";
+                cliente.telefono = dataReader.IsDBNull(3) ? "" : dataReader.GetString(3);
+               
+            }
+
+            dataReader.Close();
+            oconex.MtCerrarConexion();
+
+            return listaClientes;
+        }
+
         public bool MtRegistro(ClCliente Registro)
         {
             ClConexion oConexion = new ClConexion();
             SqlConnection conexion = oConexion.MtAbrirConexion();
-            
+
             var hashDatos = new PasswordHasher<string>();
-            string hasContraseña = hashDatos.HashPassword(null, Registro.contraseña); 
+            string hasContraseña = hashDatos.HashPassword(null, Registro.contraseña);
 
             string consulta = $"insert into cliente (nombre,apellido,telefono,email,contraseña) values (@nombre,@apellido,@telefono,@email,@contraseña)";
 
-            SqlCommand registroDatos = new SqlCommand(consulta,conexion);
+            SqlCommand registroDatos = new SqlCommand(consulta, conexion);
             registroDatos.Parameters.AddWithValue("@nombre", Registro.nombre);
             registroDatos.Parameters.AddWithValue("@apellido", Registro.apellido);
             registroDatos.Parameters.AddWithValue("@telefono", Registro.telefono);
@@ -83,18 +111,18 @@ namespace AppRestoSoft.Datos
             da.Fill(tbl);
 
             if (tbl.Rows.Count == 0)
-                return false; 
+                return false;
 
             string hashGuardado = tbl.Rows[0]["contraseña"].ToString();
 
-           
+
             var hasher = new PasswordHasher<string>();
             var verificar = hasher.VerifyHashedPassword(null, hashGuardado, actual);
 
             if (verificar != PasswordVerificationResult.Success)
-                return false; 
+                return false;
 
-          
+
             string nuevoHash = hasher.HashPassword(null, nueva);
 
             string actualizar = "UPDATE cliente SET contraseña = @nueva WHERE idCliente = @id";

@@ -407,3 +407,14 @@
     .btn-dorado:hover {
         background-color: #DAA520;
     }
+
+.btn-gold {
+    background-color: #ad9725; 
+    color: #000; 
+    border-color: #d6b500;
+}
+
+    .btn-gold:hover {
+        background-color: #ffd34d; 
+        border-color: #ffce3b;
+    }

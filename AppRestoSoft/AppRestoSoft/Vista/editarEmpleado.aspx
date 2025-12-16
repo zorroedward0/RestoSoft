@@ -14,7 +14,7 @@
     <link href="css/styles.css" rel="stylesheet" />
 </head>
 
-<body>
+<body  style="background-color:#FFF8E1">
     <form id="form1" runat="server" class="container py-4">
         <h3>Empleados</h3>
 

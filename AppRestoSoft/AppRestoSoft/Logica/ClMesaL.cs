@@ -15,5 +15,11 @@ namespace AppRestoSoft.Logica
             List<ClMesa> listaMesas = oMesas.MtCargarMesas();
             return listaMesas;
         }
+        public List<ClMesa> MtListarMesasLa()
+        {
+            ClMesasD oMesas = new ClMesasD();
+            List<ClMesa> listaMesas = oMesas.MtCargarMesasA();
+            return listaMesas;
+        }
     }
 }

@@ -16,9 +16,9 @@
     <link href="css\stylesMenuPlatos.css" rel="stylesheet" />
 
 </head>
-<body>
+<body  style="background-color:#FFF8E1">
     <form id="form1" runat="server" class="container py-4">
-        <nav class="navbar navbar-expand-lg px-3">
+        <nav class="navbar navbar-expand-lg px-3 "  style="background-color:#FFF8E1">
             <div class="nav-boton-contenedor">
                 <asp:LinkButton ID="lkVolver" runat="server" CssClass="btn-dorado" OnClick="lkVolver_Click">
             <i class="bi bi-arrow-left"></i>
